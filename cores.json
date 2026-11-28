@@ -730,6 +730,43 @@
       "platforms": ["linux-x64"],
       "module_dir": "modules/ardens",
       "version": "1.0.0"
+    },
+    {
+      "id": "scummvm",
+      "source": "buildbot",
+      "buildbot_name": "scummvm_libretro",
+      "platforms": ["linux-x64"],
+      "module_dir": "modules/scummvm",
+      "version": "1.0.0",
+      "system_files": {
+        "url": "https://buildbot.libretro.com/assets/system/ScummVM.zip",
+        "root": "scummvm",
+        "must_contain": ["scummvm/extra/fonts.dat"]
+      }
+    },
+    {
+      "id": "puae",
+      "source": "buildbot",
+      "buildbot_name": "puae_libretro",
+      "platforms": ["linux-x64"],
+      "module_dir": "modules/puae",
+      "version": "1.0.0"
+    },
+    {
+      "id": "vice_x64sc",
+      "source": "buildbot",
+      "buildbot_name": "vice_x64sc_libretro",
+      "platforms": ["linux-x64"],
+      "module_dir": "modules/vice_x64sc",
+      "version": "1.0.0"
+    },
+    {
+      "id": "fuse",
+      "source": "buildbot",
+      "buildbot_name": "fuse_libretro",
+      "platforms": ["linux-x64"],
+      "module_dir": "modules/fuse",
+      "version": "1.0.0"
     }
   ]
 }

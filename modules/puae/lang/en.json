@@ -1,0 +1,22 @@
+{
+  "settings_puae_cd32pad": "CD32 Pad Buttons",
+  "settings_puae_crop": "Crop Borders",
+  "settings_puae_floppy_sound": "Floppy Drive Sound",
+  "settings_puae_floppy_speed": "Floppy Speed",
+  "settings_puae_joyport": "Controller Acts As",
+  "settings_puae_load_fast_forward": "Fast-Forward While Loading",
+  "settings_puae_model": "Amiga Model",
+  "settings_puae_mouse_speed": "Mouse Speed",
+  "settings_puae_resolution": "Resolution",
+  "settings_puae_section_audio": "Sound",
+  "settings_puae_section_input": "Controller",
+  "settings_puae_section_media": "Disks",
+  "settings_puae_section_model": "Model",
+  "settings_puae_section_video": "Video",
+  "settings_puae_tab_input": "Controls",
+  "settings_puae_tab_system": "System",
+  "settings_puae_tab_video": "Video",
+  "settings_puae_video_standard": "Video Standard",
+  "settings_puae_vkbd_transparency": "Virtual Keyboard Transparency",
+  "settings_puae_whdload": "WHDLoad Support"
+}

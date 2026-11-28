@@ -1,0 +1,22 @@
+{
+  "settings_vice_aspect": "Pixel Aspect Ratio",
+  "settings_vice_autostart": "Autostart",
+  "settings_vice_buttons": "Face Buttons",
+  "settings_vice_crop": "Crop Borders",
+  "settings_vice_drive_sound": "Drive Sound",
+  "settings_vice_joyport": "Joystick Port",
+  "settings_vice_load_warp": "Warp While Loading",
+  "settings_vice_model": "C64 Model",
+  "settings_vice_mouse_speed": "Mouse Speed",
+  "settings_vice_palette": "Color Palette",
+  "settings_vice_section_input": "Controller",
+  "settings_vice_section_media": "Disks and Tapes",
+  "settings_vice_section_model": "Model",
+  "settings_vice_section_video": "Video",
+  "settings_vice_sid_model": "SID Chip",
+  "settings_vice_tab_input": "Controls",
+  "settings_vice_tab_system": "System",
+  "settings_vice_tab_video": "Video",
+  "settings_vice_true_drive": "True Drive Emulation",
+  "settings_vice_vkbd_transparency": "Virtual Keyboard Transparency"
+}

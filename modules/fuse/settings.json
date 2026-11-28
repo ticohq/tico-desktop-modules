@@ -1,0 +1,178 @@
+{
+  "core_id": "fuse",
+  "display_name": "Fuse",
+  "config_file": "fuse.jsonc",
+  "slugs": [
+    "zxspectrum"
+  ],
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "tabs": [
+    {
+      "name": "settings_fuse_tab_system",
+      "sections": [
+        {
+          "title": "settings_fuse_section_model",
+          "options": [
+            {
+              "key": "fuse_machine",
+              "label": "settings_fuse_machine",
+              "type": "enum",
+              "default": "Spectrum 48K",
+              "choices": [
+                {
+                  "label": "Spectrum 48K",
+                  "value": "Spectrum 48K"
+                },
+                {
+                  "label": "Spectrum 128K",
+                  "value": "Spectrum 128K"
+                },
+                {
+                  "label": "Spectrum +2",
+                  "value": "Spectrum +2"
+                },
+                {
+                  "label": "Spectrum +2A",
+                  "value": "Spectrum +2A"
+                },
+                {
+                  "label": "Spectrum +3",
+                  "value": "Spectrum +3"
+                },
+                {
+                  "label": "Pentagon 128K",
+                  "value": "Pentagon 128K"
+                },
+                {
+                  "label": "Timex TC2048",
+                  "value": "Timex TC2048"
+                }
+              ],
+              "needs_restart": true
+            },
+            {
+              "key": "fuse_auto_machine",
+              "label": "settings_fuse_auto_machine",
+              "type": "bool",
+              "default": "disabled",
+              "needs_restart": true
+            }
+          ]
+        },
+        {
+          "title": "settings_fuse_section_tape",
+          "options": [
+            {
+              "key": "fuse_auto_load",
+              "label": "settings_fuse_auto_load",
+              "type": "bool",
+              "default": "enabled"
+            },
+            {
+              "key": "fuse_fast_load",
+              "label": "settings_fuse_fast_load",
+              "type": "bool",
+              "default": "enabled"
+            },
+            {
+              "key": "fuse_load_sound",
+              "label": "settings_fuse_load_sound",
+              "type": "bool",
+              "default": "enabled"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "settings_fuse_tab_av",
+      "sections": [
+        {
+          "title": "settings_fuse_section_video",
+          "options": [
+            {
+              "key": "fuse_size_border",
+              "label": "settings_fuse_border",
+              "type": "enum",
+              "default": "full",
+              "choices": [
+                {
+                  "label": "Full",
+                  "value": "full"
+                },
+                {
+                  "label": "Medium",
+                  "value": "medium"
+                },
+                {
+                  "label": "Small",
+                  "value": "small"
+                },
+                {
+                  "label": "Minimum",
+                  "value": "minimum"
+                },
+                {
+                  "label": "None",
+                  "value": "none"
+                }
+              ]
+            },
+            {
+              "key": "fuse_key_ovrlay_transp",
+              "label": "settings_fuse_keyboard_transparent",
+              "type": "bool",
+              "default": "enabled"
+            }
+          ]
+        },
+        {
+          "title": "settings_fuse_section_audio",
+          "options": [
+            {
+              "key": "fuse_speaker_type",
+              "label": "settings_fuse_speaker",
+              "type": "enum",
+              "default": "tv speaker",
+              "choices": [
+                {
+                  "label": "TV speaker",
+                  "value": "tv speaker"
+                },
+                {
+                  "label": "Beeper",
+                  "value": "beeper"
+                },
+                {
+                  "label": "Unfiltered",
+                  "value": "unfiltered"
+                }
+              ]
+            },
+            {
+              "key": "fuse_ay_stereo_separation",
+              "label": "settings_fuse_ay_stereo",
+              "type": "enum",
+              "default": "none",
+              "choices": [
+                {
+                  "label": "Mono",
+                  "value": "none"
+                },
+                {
+                  "label": "ACB",
+                  "value": "acb"
+                },
+                {
+                  "label": "ABC",
+                  "value": "abc"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "core_id": "puae",
+  "display_name": "PUAE",
+  "config_file": "puae.jsonc",
+  "slugs": [
+    "amiga"
+  ],
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "tabs": [
+    {
+      "name": "settings_puae_tab_system",
+      "sections": [
+        {
+          "title": "settings_puae_section_model",
+          "options": [
+            {
+              "key": "puae_model",
+              "label": "settings_puae_model",
+              "type": "enum",
+              "default": "auto",
+              "choices": [
+                {
+                  "label": "Automatic",
+                  "value": "auto"
+                },
+                {
+                  "label": "A500 (v1.3)",
+                  "value": "A500"
+                },
+                {
+                  "label": "A500+ (v2.04)",
+                  "value": "A500PLUS"
+                },
+                {
+                  "label": "A600 (v3.1)",
+                  "value": "A600"
+                },
+                {
+                  "label": "A1200 (v3.1)",
+                  "value": "A1200"
+                },
+                {
+                  "label": "A4000/040 (v3.1)",
+                  "value": "A4040"
+                },
+                {
+                  "label": "CDTV",
+                  "value": "CDTV"
+                },
+                {
+                  "label": "CD32",
+                  "value": "CD32"
+                }
+              ],
+              "needs_restart": true
+            },
+            {
+              "key": "puae_video_standard",
+              "label": "settings_puae_video_standard",
+              "type": "enum",
+              "default": "PAL auto",
+              "choices": [
+                {
+                  "label": "Automatic PAL",
+                  "value": "PAL auto"
+                },
+                {
+                  "label": "Automatic NTSC",
+                  "value": "NTSC auto"
+                },
+                {
+                  "label": "PAL",
+                  "value": "PAL"
+                },
+                {
+                  "label": "NTSC",
+                  "value": "NTSC"
+                }
+              ],
+              "needs_restart": true
+            }
+          ]
+        },
+        {
+          "title": "settings_puae_section_media",
+          "options": [
+            {
+              "key": "puae_use_whdload",
+              "label": "settings_puae_whdload",
+              "type": "bool",
+              "default": "enabled",
+              "needs_restart": true
+            },
+            {
+              "key": "puae_floppy_speed",
+              "label": "settings_puae_floppy_speed",
+              "type": "enum",
+              "default": "100",
+              "choices": [
+                {
+                  "label": "1x",
+                  "value": "100"
+                },
+                {
+                  "label": "2x",
+                  "value": "200"
+                },
+                {
+                  "label": "4x",
+                  "value": "400"
+                },
+                {
+                  "label": "8x",
+                  "value": "800"
+                },
+                {
+                  "label": "Turbo",
+                  "value": "0"
+                }
+              ]
+            },
+            {
+              "key": "puae_autoloadfastforward",
+              "label": "settings_puae_load_fast_forward",
+              "type": "enum",
+              "default": "disabled",
+              "choices": [
+                {
+                  "label": "Off",
+                  "value": "disabled"
+                },
+                {
+                  "label": "On",
+                  "value": "enabled"
+                },
+                {
+                  "label": "Floppy disks only",
+                  "value": "fd"
+                },
+                {
+                  "label": "Hard drives only",
+                  "value": "hd"
+                },
+                {
+                  "label": "CDs only",
+                  "value": "cd"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "settings_puae_tab_video",
+      "sections": [
+        {
+          "title": "settings_puae_section_video",
+          "options": [
+            {
+              "key": "puae_video_resolution",
+              "label": "settings_puae_resolution",
+              "type": "enum",
+              "default": "auto",
+              "choices": [
+                {
+                  "label": "Automatic",
+                  "value": "auto"
+                },
+                {
+                  "label": "Automatic (low)",
+                  "value": "auto-lores"
+                },
+                {
+                  "label": "Low (360 px)",
+                  "value": "lores"
+                },
+                {
+                  "label": "High (720 px)",
+                  "value": "hires"
+                }
+              ]
+            },
+            {
+              "key": "puae_crop",
+              "label": "settings_puae_crop",
+              "type": "enum",
+              "default": "disabled",
+              "choices": [
+                {
+                  "label": "Off",
+                  "value": "disabled"
+                },
+                {
+                  "label": "Automatic",
+                  "value": "auto"
+                },
+                {
+                  "label": "Small",
+                  "value": "small"
+                },
+                {
+                  "label": "Medium",
+                  "value": "medium"
+                },
+                {
+                  "label": "Large",
+                  "value": "large"
+                },
+                {
+                  "label": "Maximum",
+                  "value": "maximum"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "settings_puae_tab_input",
+      "sections": [
+        {
+          "title": "settings_puae_section_input",
+          "options": [
+            {
+              "key": "puae_joyport",
+              "label": "settings_puae_joyport",
+              "type": "enum",
+              "default": "joystick",
+              "choices": [
+                {
+                  "label": "Joystick (port 1)",
+                  "value": "joystick"
+                },
+                {
+                  "label": "Mouse (port 2)",
+                  "value": "mouse"
+                }
+              ]
+            },
+            {
+              "key": "puae_mouse_speed",
+              "label": "settings_puae_mouse_speed",
+              "type": "enum",
+              "default": "100",
+              "choices": [
+                {
+                  "label": "50%",
+                  "value": "50"
+                },
+                {
+                  "label": "100%",
+                  "value": "100"
+                },
+                {
+                  "label": "150%",
+                  "value": "150"
+                },
+                {
+                  "label": "200%",
+                  "value": "200"
+                },
+                {
+                  "label": "300%",
+                  "value": "300"
+                }
+              ]
+            },
+            {
+              "key": "puae_cd32pad_options",
+              "label": "settings_puae_cd32pad",
+              "type": "enum",
+              "default": "disabled",
+              "choices": [
+                {
+                  "label": "B = Red, A = Blue",
+                  "value": "disabled"
+                },
+                {
+                  "label": "B = Red, A = Up",
+                  "value": "jump"
+                },
+                {
+                  "label": "Y = Red, B = Blue",
+                  "value": "rotate"
+                },
+                {
+                  "label": "Y = Red, B = Up",
+                  "value": "rotate_jump"
+                }
+              ]
+            },
+            {
+              "key": "puae_vkbd_transparency",
+              "label": "settings_puae_vkbd_transparency",
+              "type": "enum",
+              "default": "25%",
+              "choices": [
+                {
+                  "label": "0%",
+                  "value": "0%"
+                },
+                {
+                  "label": "25%",
+                  "value": "25%"
+                },
+                {
+                  "label": "50%",
+                  "value": "50%"
+                },
+                {
+                  "label": "75%",
+                  "value": "75%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "settings_puae_section_audio",
+          "options": [
+            {
+              "key": "puae_floppy_sound",
+              "label": "settings_puae_floppy_sound",
+              "type": "enum",
+              "default": "80",
+              "choices": [
+                {
+                  "label": "Off",
+                  "value": "100"
+                },
+                {
+                  "label": "10%",
+                  "value": "90"
+                },
+                {
+                  "label": "20%",
+                  "value": "80"
+                },
+                {
+                  "label": "50%",
+                  "value": "50"
+                },
+                {
+                  "label": "100%",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "settings_puae_cd32pad": "Botões do controle do CD32",
+  "settings_puae_crop": "Cortar as bordas",
+  "settings_puae_floppy_sound": "Som do drive de disquete",
+  "settings_puae_floppy_speed": "Velocidade do disquete",
+  "settings_puae_joyport": "O controle funciona como",
+  "settings_puae_load_fast_forward": "Acelerar o carregamento",
+  "settings_puae_model": "Modelo do Amiga",
+  "settings_puae_mouse_speed": "Velocidade do mouse",
+  "settings_puae_resolution": "Resolução",
+  "settings_puae_section_audio": "Som",
+  "settings_puae_section_input": "Controle",
+  "settings_puae_section_media": "Discos",
+  "settings_puae_section_model": "Modelo",
+  "settings_puae_section_video": "Vídeo",
+  "settings_puae_tab_input": "Controles",
+  "settings_puae_tab_system": "Sistema",
+  "settings_puae_tab_video": "Vídeo",
+  "settings_puae_video_standard": "Padrão de vídeo",
+  "settings_puae_vkbd_transparency": "Transparência do teclado virtual",
+  "settings_puae_whdload": "Suporte a WHDLoad"
+}

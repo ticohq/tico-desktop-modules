@@ -1,0 +1,27 @@
+{
+  "id": "scummvm",
+  "name": "ScummVM",
+  "settings": "settings.json",
+  "config_file": "scummvm.jsonc",
+  "is_libretro": true,
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "achievements": false,
+  "system_dir": "scummvm",
+  "systems": [
+    {
+      "slug": "scummvm",
+      "title": "ScummVM",
+      "short_title": "ScummVM",
+      "extensions": [
+        ".scummvm"
+      ],
+      "colors": {
+        "start": "5DAA3B",
+        "end": "2E5E1C",
+        "start_dark": "4A8830",
+        "end_dark": "1F3F13"
+      }
+    }
+  ]
+}

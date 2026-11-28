@@ -1,0 +1,15 @@
+{
+  "settings_scummvm_analog_response": "Stick Response",
+  "settings_scummvm_cursor_accel": "Cursor Acceleration Time",
+  "settings_scummvm_cursor_speed": "Cursor Speed",
+  "settings_scummvm_deadzone": "Stick Dead Zone",
+  "settings_scummvm_fine_control": "Fine Control Speed",
+  "settings_scummvm_framerate": "Frame Rate Cap",
+  "settings_scummvm_gui_aspect": "Menu Aspect Ratio",
+  "settings_scummvm_gui_res": "Menu Resolution",
+  "settings_scummvm_hw_accel": "Hardware Acceleration",
+  "settings_scummvm_section_gamepad": "Controller as Mouse",
+  "settings_scummvm_section_video": "Video",
+  "settings_scummvm_tab_cursor": "Cursor",
+  "settings_scummvm_tab_video": "Video"
+}

@@ -1,0 +1,17 @@
+{
+  "settings_fuse_auto_load": "Load Tapes Automatically",
+  "settings_fuse_auto_machine": "Pick the 128K Model for 128K Games",
+  "settings_fuse_ay_stereo": "AY Stereo Separation",
+  "settings_fuse_border": "Border Size",
+  "settings_fuse_fast_load": "Fast Tape Loading",
+  "settings_fuse_keyboard_transparent": "Transparent On-Screen Keyboard",
+  "settings_fuse_load_sound": "Tape Loading Sound",
+  "settings_fuse_machine": "Spectrum Model",
+  "settings_fuse_section_audio": "Sound",
+  "settings_fuse_section_model": "Model",
+  "settings_fuse_section_tape": "Tapes",
+  "settings_fuse_section_video": "Video",
+  "settings_fuse_speaker": "Speaker Type",
+  "settings_fuse_tab_av": "Video and Sound",
+  "settings_fuse_tab_system": "System"
+}

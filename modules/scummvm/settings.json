@@ -1,0 +1,237 @@
+{
+  "core_id": "scummvm",
+  "display_name": "ScummVM",
+  "config_file": "scummvm.jsonc",
+  "slugs": [
+    "scummvm"
+  ],
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "tabs": [
+    {
+      "name": "settings_scummvm_tab_cursor",
+      "sections": [
+        {
+          "title": "settings_scummvm_section_gamepad",
+          "options": [
+            {
+              "key": "scummvm_gamepad_cursor_speed",
+              "label": "settings_scummvm_cursor_speed",
+              "type": "enum",
+              "default": "1.0",
+              "choices": [
+                {
+                  "label": "0.5x",
+                  "value": "0.5"
+                },
+                {
+                  "label": "0.75x",
+                  "value": "0.75"
+                },
+                {
+                  "label": "1x",
+                  "value": "1.0"
+                },
+                {
+                  "label": "1.5x",
+                  "value": "1.5"
+                },
+                {
+                  "label": "2x",
+                  "value": "2.0"
+                },
+                {
+                  "label": "3x",
+                  "value": "3.0"
+                }
+              ]
+            },
+            {
+              "key": "scummvm_gamepad_cursor_acceleration_time",
+              "label": "settings_scummvm_cursor_accel",
+              "type": "enum",
+              "default": "0.2",
+              "choices": [
+                {
+                  "label": "Off",
+                  "value": "off"
+                },
+                {
+                  "label": "0.1 s",
+                  "value": "0.1"
+                },
+                {
+                  "label": "0.2 s",
+                  "value": "0.2"
+                },
+                {
+                  "label": "0.3 s",
+                  "value": "0.3"
+                },
+                {
+                  "label": "0.5 s",
+                  "value": "0.5"
+                },
+                {
+                  "label": "1 s",
+                  "value": "1.0"
+                }
+              ]
+            },
+            {
+              "key": "scummvm_analog_response",
+              "label": "settings_scummvm_analog_response",
+              "type": "enum",
+              "default": "linear",
+              "choices": [
+                {
+                  "label": "Linear",
+                  "value": "linear"
+                },
+                {
+                  "label": "Quadratic",
+                  "value": "quadratic"
+                }
+              ]
+            },
+            {
+              "key": "scummvm_analog_deadzone",
+              "label": "settings_scummvm_deadzone",
+              "type": "enum",
+              "default": "15",
+              "choices": [
+                {
+                  "label": "0%",
+                  "value": "0"
+                },
+                {
+                  "label": "5%",
+                  "value": "5"
+                },
+                {
+                  "label": "10%",
+                  "value": "10"
+                },
+                {
+                  "label": "15%",
+                  "value": "15"
+                },
+                {
+                  "label": "20%",
+                  "value": "20"
+                },
+                {
+                  "label": "25%",
+                  "value": "25"
+                },
+                {
+                  "label": "30%",
+                  "value": "30"
+                }
+              ]
+            },
+            {
+              "key": "scummvm_mouse_fine_control_speed_reduction",
+              "label": "settings_scummvm_fine_control",
+              "type": "enum",
+              "default": "4",
+              "choices": [
+                {
+                  "label": "50%",
+                  "value": "2"
+                },
+                {
+                  "label": "20%",
+                  "value": "4"
+                },
+                {
+                  "label": "10%",
+                  "value": "10"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "settings_scummvm_tab_video",
+      "sections": [
+        {
+          "title": "settings_scummvm_section_video",
+          "options": [
+            {
+              "key": "scummvm_video_hw_acceleration",
+              "label": "settings_scummvm_hw_accel",
+              "type": "bool",
+              "default": "enabled",
+              "needs_restart": true
+            },
+            {
+              "key": "scummvm_gui_aspect_ratio",
+              "label": "settings_scummvm_gui_aspect",
+              "type": "enum",
+              "default": "1",
+              "choices": [
+                {
+                  "label": "16:9",
+                  "value": "1"
+                },
+                {
+                  "label": "4:3",
+                  "value": "0"
+                }
+              ],
+              "needs_restart": true
+            },
+            {
+              "key": "scummvm_gui_h_res",
+              "label": "settings_scummvm_gui_res",
+              "type": "enum",
+              "default": "720",
+              "choices": [
+                {
+                  "label": "480p",
+                  "value": "480"
+                },
+                {
+                  "label": "720p",
+                  "value": "720"
+                },
+                {
+                  "label": "1080p",
+                  "value": "1080"
+                }
+              ],
+              "needs_restart": true
+            },
+            {
+              "key": "scummvm_framerate",
+              "label": "settings_scummvm_framerate",
+              "type": "enum",
+              "default": "disabled",
+              "choices": [
+                {
+                  "label": "Off",
+                  "value": "disabled"
+                },
+                {
+                  "label": "60 Hz",
+                  "value": "60 Hz"
+                },
+                {
+                  "label": "50 Hz",
+                  "value": "50 Hz"
+                },
+                {
+                  "label": "30 Hz",
+                  "value": "30 Hz"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

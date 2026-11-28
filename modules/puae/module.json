@@ -1,0 +1,39 @@
+{
+  "id": "puae",
+  "name": "PUAE",
+  "settings": "settings.json",
+  "config_file": "puae.jsonc",
+  "is_libretro": true,
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "achievements": false,
+  "system_dir": "puae",
+  "systems": [
+    {
+      "slug": "amiga",
+      "title": "Amiga",
+      "short_title": "Amiga",
+      "extensions": [
+        ".adf",
+        ".adz",
+        ".dms",
+        ".ipf",
+        ".lha",
+        ".hdf",
+        ".hdz",
+        ".m3u",
+        ".zip",
+        ".7z",
+        ".cue",
+        ".chd",
+        ".iso"
+      ],
+      "colors": {
+        "start": "D9473F",
+        "end": "8F2A24",
+        "start_dark": "B03A33",
+        "end_dark": "5E1C18"
+      }
+    }
+  ]
+}

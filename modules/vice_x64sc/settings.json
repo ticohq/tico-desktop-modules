@@ -1,0 +1,350 @@
+{
+  "core_id": "vice_x64sc",
+  "display_name": "VICE x64sc",
+  "config_file": "vice_x64sc.jsonc",
+  "slugs": [
+    "c64"
+  ],
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "tabs": [
+    {
+      "name": "settings_vice_tab_system",
+      "sections": [
+        {
+          "title": "settings_vice_section_model",
+          "options": [
+            {
+              "key": "vice_c64_model",
+              "label": "settings_vice_model",
+              "type": "enum",
+              "default": "C64 PAL auto",
+              "choices": [
+                {
+                  "label": "C64 PAL (automatic)",
+                  "value": "C64 PAL auto"
+                },
+                {
+                  "label": "C64 NTSC (automatic)",
+                  "value": "C64 NTSC auto"
+                },
+                {
+                  "label": "C64C PAL (automatic)",
+                  "value": "C64C PAL auto"
+                },
+                {
+                  "label": "C64C NTSC (automatic)",
+                  "value": "C64C NTSC auto"
+                },
+                {
+                  "label": "C64 Games System",
+                  "value": "C64 GS PAL"
+                }
+              ],
+              "needs_restart": true
+            },
+            {
+              "key": "vice_sid_model",
+              "label": "settings_vice_sid_model",
+              "type": "enum",
+              "default": "default",
+              "choices": [
+                {
+                  "label": "Default",
+                  "value": "default"
+                },
+                {
+                  "label": "6581",
+                  "value": "6581"
+                },
+                {
+                  "label": "8580",
+                  "value": "8580"
+                },
+                {
+                  "label": "8580 + digi boost",
+                  "value": "8580RD"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "settings_vice_section_media",
+          "options": [
+            {
+              "key": "vice_autostart",
+              "label": "settings_vice_autostart",
+              "type": "enum",
+              "default": "enabled",
+              "choices": [
+                {
+                  "label": "On",
+                  "value": "enabled"
+                },
+                {
+                  "label": "Off",
+                  "value": "disabled"
+                },
+                {
+                  "label": "With warp",
+                  "value": "warp"
+                }
+              ]
+            },
+            {
+              "key": "vice_autoloadwarp",
+              "label": "settings_vice_load_warp",
+              "type": "enum",
+              "default": "disabled",
+              "choices": [
+                {
+                  "label": "Off",
+                  "value": "disabled"
+                },
+                {
+                  "label": "On",
+                  "value": "enabled"
+                },
+                {
+                  "label": "On, without audio",
+                  "value": "mute"
+                },
+                {
+                  "label": "Disks only",
+                  "value": "disk"
+                },
+                {
+                  "label": "Tapes only",
+                  "value": "tape"
+                }
+              ]
+            },
+            {
+              "key": "vice_drive_true_emulation",
+              "label": "settings_vice_true_drive",
+              "type": "bool",
+              "default": "enabled"
+            },
+            {
+              "key": "vice_drive_sound_emulation",
+              "label": "settings_vice_drive_sound",
+              "type": "enum",
+              "default": "20%",
+              "choices": [
+                {
+                  "label": "Off",
+                  "value": "disabled"
+                },
+                {
+                  "label": "10%",
+                  "value": "10%"
+                },
+                {
+                  "label": "20%",
+                  "value": "20%"
+                },
+                {
+                  "label": "50%",
+                  "value": "50%"
+                },
+                {
+                  "label": "100%",
+                  "value": "100%"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "settings_vice_tab_video",
+      "sections": [
+        {
+          "title": "settings_vice_section_video",
+          "options": [
+            {
+              "key": "vice_aspect_ratio",
+              "label": "settings_vice_aspect",
+              "type": "enum",
+              "default": "auto",
+              "choices": [
+                {
+                  "label": "Automatic",
+                  "value": "auto"
+                },
+                {
+                  "label": "PAL",
+                  "value": "pal"
+                },
+                {
+                  "label": "NTSC",
+                  "value": "ntsc"
+                },
+                {
+                  "label": "1:1",
+                  "value": "raw"
+                }
+              ]
+            },
+            {
+              "key": "vice_crop",
+              "label": "settings_vice_crop",
+              "type": "enum",
+              "default": "disabled",
+              "choices": [
+                {
+                  "label": "Off",
+                  "value": "disabled"
+                },
+                {
+                  "label": "Automatic",
+                  "value": "auto"
+                },
+                {
+                  "label": "Small",
+                  "value": "small"
+                },
+                {
+                  "label": "Medium",
+                  "value": "medium"
+                },
+                {
+                  "label": "Maximum",
+                  "value": "maximum"
+                }
+              ]
+            },
+            {
+              "key": "vice_external_palette",
+              "label": "settings_vice_palette",
+              "type": "enum",
+              "default": "default",
+              "choices": [
+                {
+                  "label": "Internal",
+                  "value": "default"
+                },
+                {
+                  "label": "Colodore",
+                  "value": "colodore"
+                },
+                {
+                  "label": "Pepto (PAL)",
+                  "value": "pepto-pal"
+                },
+                {
+                  "label": "Community Colors",
+                  "value": "community-colors"
+                },
+                {
+                  "label": "VICE",
+                  "value": "vice"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "settings_vice_tab_input",
+      "sections": [
+        {
+          "title": "settings_vice_section_input",
+          "options": [
+            {
+              "key": "vice_joyport",
+              "label": "settings_vice_joyport",
+              "type": "enum",
+              "default": "2",
+              "choices": [
+                {
+                  "label": "Port 2",
+                  "value": "2"
+                },
+                {
+                  "label": "Port 1",
+                  "value": "1"
+                }
+              ]
+            },
+            {
+              "key": "vice_retropad_options",
+              "label": "settings_vice_buttons",
+              "type": "enum",
+              "default": "disabled",
+              "choices": [
+                {
+                  "label": "B = Fire, A = 2nd fire",
+                  "value": "disabled"
+                },
+                {
+                  "label": "B = Fire, A = Up",
+                  "value": "jump"
+                },
+                {
+                  "label": "Y = Fire, B = 2nd fire",
+                  "value": "rotate"
+                },
+                {
+                  "label": "Y = Fire, B = Up",
+                  "value": "rotate_jump"
+                }
+              ]
+            },
+            {
+              "key": "vice_mouse_speed",
+              "label": "settings_vice_mouse_speed",
+              "type": "enum",
+              "default": "100",
+              "choices": [
+                {
+                  "label": "50%",
+                  "value": "50"
+                },
+                {
+                  "label": "100%",
+                  "value": "100"
+                },
+                {
+                  "label": "150%",
+                  "value": "150"
+                },
+                {
+                  "label": "200%",
+                  "value": "200"
+                }
+              ]
+            },
+            {
+              "key": "vice_vkbd_transparency",
+              "label": "settings_vice_vkbd_transparency",
+              "type": "enum",
+              "default": "25%",
+              "choices": [
+                {
+                  "label": "0%",
+                  "value": "0%"
+                },
+                {
+                  "label": "25%",
+                  "value": "25%"
+                },
+                {
+                  "label": "50%",
+                  "value": "50%"
+                },
+                {
+                  "label": "75%",
+                  "value": "75%"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

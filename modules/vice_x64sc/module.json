@@ -1,0 +1,40 @@
+{
+  "id": "vice_x64sc",
+  "name": "VICE x64sc",
+  "settings": "settings.json",
+  "config_file": "vice_x64sc.jsonc",
+  "is_libretro": true,
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "achievements": false,
+  "system_dir": "vice_x64sc",
+  "systems": [
+    {
+      "slug": "c64",
+      "title": "Commodore 64",
+      "short_title": "C64",
+      "extensions": [
+        ".d64",
+        ".d71",
+        ".d81",
+        ".g64",
+        ".nib",
+        ".t64",
+        ".tap",
+        ".prg",
+        ".p00",
+        ".crt",
+        ".m3u",
+        ".zip",
+        ".7z",
+        ".gz"
+      ],
+      "colors": {
+        "start": "6C5EB5",
+        "end": "352879",
+        "start_dark": "5A4E99",
+        "end_dark": "231B52"
+      }
+    }
+  ]
+}

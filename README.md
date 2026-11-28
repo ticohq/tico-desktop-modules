@@ -46,6 +46,10 @@ Prebuilt desktop libretro modules for [tico](https://github.com/ticohq/tico), pa
 - `tic80` — TIC-80 (libretro buildbot, Linux only)
 - `wasm4` — WASM-4 (libretro buildbot, Linux only)
 - `ardens` — Arduboy (Ardens, libretro buildbot, Linux only)
+- `scummvm` — ScummVM (libretro buildbot, Linux only)
+- `puae` — Amiga (PUAE, libretro buildbot, Linux only)
+- `vice_x64sc` — Commodore 64 (VICE x64sc, libretro buildbot, Linux only)
+- `fuse` — ZX Spectrum (Fuse, libretro buildbot, Linux only)
 
 ## Modules Built on Another Core's Template
 
@@ -106,12 +110,13 @@ not have are skipped silently.
 
 Some cores need files that are neither BIOS nor part of the `.so`: PPSSPP's
 assets (fonts, `compat.ini`, translations), Dolphin's `Sys` folder
-(`codehandler.bin`, shaders, game settings), and PrBoom's `prboom.wad`.
+(`codehandler.bin`, shaders, game settings), ScummVM's engine data and themes,
+and PrBoom's `prboom.wad`.
 `system_files` in `cores.json` names libretro's pack for them on `linux-x64`:
 
 - `url` — the pack, from `https://buildbot.libretro.com/assets/system/`.
-- `root` — the pack's single top-level folder (`PPSSPP`, `dolphin-emu`), when
-  it has one; `PrBoom.zip` holds `prboom.wad` at its top.
+- `root` — the pack's single top-level folder (`PPSSPP`, `dolphin-emu`,
+  `scummvm`), when it has one; `PrBoom.zip` holds `prboom.wad` at its top.
 - `must_contain` — files the build checks are in the pack.
 
 The pack is unpacked into the module's `system/` folder with its own layout
@@ -123,6 +128,8 @@ The packs carry their own license files: PPSSPP's assets are GPL-2.0-or-later
 Dolphin's `Sys` is GPL-2.0-or-later (`dolphin-emu/license.txt`), with GameCube
 fonts based on Droid Sans under Apache-2.0 (`Sys/GC/font-licenses.txt`).
 `prboom.wad` is PrBoom's own data file, GPL-2.0-or-later like PrBoom.
+ScummVM's engine data and themes come from ScummVM's own distribution
+(GPL-3.0-or-later); that pack carries no license file of its own.
 
 ## Building Locally
 

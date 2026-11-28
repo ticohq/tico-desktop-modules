@@ -1,0 +1,15 @@
+{
+  "settings_scummvm_analog_response": "Resposta do analógico",
+  "settings_scummvm_cursor_accel": "Tempo de aceleração do cursor",
+  "settings_scummvm_cursor_speed": "Velocidade do cursor",
+  "settings_scummvm_deadzone": "Zona morta do analógico",
+  "settings_scummvm_fine_control": "Velocidade do controle fino",
+  "settings_scummvm_framerate": "Limite de quadros",
+  "settings_scummvm_gui_aspect": "Proporção do menu",
+  "settings_scummvm_gui_res": "Resolução do menu",
+  "settings_scummvm_hw_accel": "Aceleração por hardware",
+  "settings_scummvm_section_gamepad": "Controle como mouse",
+  "settings_scummvm_section_video": "Vídeo",
+  "settings_scummvm_tab_cursor": "Cursor",
+  "settings_scummvm_tab_video": "Vídeo"
+}

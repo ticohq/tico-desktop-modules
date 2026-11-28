@@ -1,0 +1,36 @@
+{
+  "id": "fuse",
+  "name": "Fuse",
+  "settings": "settings.json",
+  "config_file": "fuse.jsonc",
+  "is_libretro": true,
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "achievements": false,
+  "system_dir": "fuse",
+  "systems": [
+    {
+      "slug": "zxspectrum",
+      "title": "ZX Spectrum",
+      "short_title": "ZX",
+      "extensions": [
+        ".tzx",
+        ".tap",
+        ".z80",
+        ".rzx",
+        ".sna",
+        ".szx",
+        ".dsk",
+        ".scl",
+        ".trd",
+        ".zip"
+      ],
+      "colors": {
+        "start": "E5332A",
+        "end": "2B2B2B",
+        "start_dark": "B82820",
+        "end_dark": "1A1A1A"
+      }
+    }
+  ]
+}
