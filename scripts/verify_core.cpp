@@ -1,3 +1,4 @@
+#include <cstdarg>
 #include <cstddef>
 #include <cstdint>
 #include <cstdio>
@@ -18,8 +19,17 @@ static size_t dummy_audio_sample_batch(const int16_t *, size_t frames) { return 
 static void dummy_input_poll() {}
 static int16_t dummy_input_state(unsigned, unsigned, unsigned, unsigned) { return 0; }
 
+// Some cores (ScummVM, PUAE, VICE) log from retro_init without checking that
+// the frontend gave them a logger, so the check hands them one, as frontends do.
+struct retro_log_callback { void (*log)(int, const char *, ...); };
+static void quiet_log(int, const char *, ...) {}
+static const char *g_core_path = "";
+
 static bool env_cb(unsigned cmd, void *data) {
   unsigned base = cmd & 0xFFFF;
+  if (base == 27 && data) { ((retro_log_callback *)data)->log = quiet_log; return true; }
+  if (base == 19 && data) { *(const char **)data = g_core_path; return true; }
+  if (base == 30 && data) { *(const char **)data = "/tmp"; return true; }
   if (base == 3 && data) { *(bool *)data = true; return true; }
   if (base == 17 && data) { *(bool *)data = false; return true; }
   if (base == 9 || base == 31) {
@@ -38,6 +48,7 @@ static bool env_cb(unsigned cmd, void *data) {
 
 int main(int argc, char **argv) {
   if (argc < 2) return 2;
+  g_core_path = argv[1];
   void *h = dlopen(argv[1], RTLD_NOW | RTLD_LOCAL);
   if (!h) {
     std::fprintf(stderr, "dlopen failed: %s\n", dlerror());
