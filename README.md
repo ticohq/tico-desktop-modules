@@ -87,6 +87,7 @@ values. `settings_patch` in `cores.json` fixes that on `linux-x64`:
   removes a field), for example a new `key`, `choices` or `default`.
 - `insert` — new options placed right after an option of the template, by its
   key, in the same section. Their labels go in the core's `overlay_dir` `lang/`.
+- `remove_tabs` — tabs of the template dropped whole, by their `name`.
 
 A `settings_patch` at the top of `cores.json` applies to every module before the
 core's own. It removes the Switch display options (screen mode and size, the

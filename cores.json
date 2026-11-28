@@ -302,7 +302,21 @@
           "dolphin_backend_multithreading",
           "dolphin_cpu_cull",
           "dolphin_mipmap_detection_threshold",
-          "dolphin_cap_immediate_xfb"
+          "dolphin_cap_immediate_xfb",
+          "dolphin_wiimote_continuous_scanning",
+          "dolphin_gc_port1_profile",
+          "dolphin_gc_port2_profile",
+          "dolphin_gc_port3_profile",
+          "dolphin_gc_port4_profile",
+          "dolphin_wiimote1_profile",
+          "dolphin_wiimote2_profile",
+          "dolphin_wiimote3_profile",
+          "dolphin_wiimote4_profile",
+          "dolphin_pointer_yaw",
+          "dolphin_calibrate_on_recenter"
+        ],
+        "remove_tabs": [
+          "settings_dolphin_mapping"
         ],
         "options": {
           "dolphin_dual_core": {"key": "dolphin_main_cpu_thread"},

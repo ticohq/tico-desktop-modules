@@ -167,7 +167,8 @@ def apply_settings_patch(path, patch, cid, warn_missing=True):
     reads. "options" maps an option key to fields to set on that option (a null
     value removes the field), for example a new key, choices or default.
     "insert" maps an option key to new options placed right after it, in the
-    same section. A section or tab left without options is dropped.
+    same section. "remove_tabs" lists tabs dropped whole, by their name. A
+    section or tab left without options is dropped.
     warn_missing=False is for the patch every module gets, whose keys are in
     only some of them.
     """
@@ -175,9 +176,13 @@ def apply_settings_patch(path, patch, cid, warn_missing=True):
     remove = set(patch.get("remove", []))
     edits = patch.get("options", {})
     inserts = patch.get("insert", {})
+    remove_tabs = set(patch.get("remove_tabs", []))
     seen = set()
     tabs = []
     for tab in settings.get("tabs", []):
+        if tab.get("name") in remove_tabs:
+            seen.add(tab.get("name"))
+            continue
         sections = []
         for section in tab.get("sections", []):
             options = []
@@ -200,7 +205,7 @@ def apply_settings_patch(path, patch, cid, warn_missing=True):
         if sections:
             tabs.append(tab)
     settings["tabs"] = tabs
-    missing = (remove | set(edits) | set(inserts)) - seen
+    missing = (remove | set(edits) | set(inserts) | remove_tabs) - seen
     for key in sorted(missing if warn_missing else ()):
         print(f"[{cid}] WARNING: settings_patch key not in settings.json: {key}", flush=True)
     kept = {o.get("key") for t in tabs for s in t["sections"] for o in s["options"]}
