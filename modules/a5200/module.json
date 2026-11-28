@@ -1,0 +1,33 @@
+{
+  "id": "a5200",
+  "name": "a5200",
+  "settings": "settings.json",
+  "config_file": "a5200.jsonc",
+  "is_libretro": true,
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "achievements": true,
+  "system_dir": "a5200",
+  "systems": [
+    {
+      "slug": "atari5200",
+      "title": "Atari 5200",
+      "short_title": "5200",
+      "extensions": [
+        ".a52",
+        ".bin",
+        ".zip",
+        ".7z",
+        ".rar"
+      ],
+      "naming": "no-intro",
+      "retroachievements_id": 50,
+      "colors": {
+        "start": "6E6E6E",
+        "end": "2B2B2B",
+        "start_dark": "575757",
+        "end_dark": "1E1E1E"
+      }
+    }
+  ]
+}

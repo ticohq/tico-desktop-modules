@@ -1,0 +1,11 @@
+{
+  "settings_pcfx_cdcache": "Cache CD Image in RAM",
+  "settings_pcfx_chroma": "Smooth Chroma (Rainbow)",
+  "settings_pcfx_clicks": "Suppress Channel Reset Clicks",
+  "settings_pcfx_dotclock": "High Dot Clock Width",
+  "settings_pcfx_mouse": "Mouse Sensitivity",
+  "settings_pcfx_nospritelimit": "No Sprite Limit",
+  "settings_pcfx_section_system": "System",
+  "settings_pcfx_section_video": "Video",
+  "settings_pcfx_tab_main": "PC-FX"
+}

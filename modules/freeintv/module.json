@@ -1,0 +1,46 @@
+{
+  "id": "freeintv",
+  "name": "FreeIntv",
+  "settings": "settings.json",
+  "config_file": "freeintv.jsonc",
+  "is_libretro": true,
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "achievements": true,
+  "system_dir": "freeintv",
+  "systems": [
+    {
+      "slug": "intellivision",
+      "title": "Intellivision",
+      "short_title": "Intv",
+      "extensions": [
+        ".int",
+        ".bin",
+        ".rom",
+        ".zip",
+        ".7z",
+        ".rar"
+      ],
+      "naming": "no-intro",
+      "retroachievements_id": 45,
+      "bios": [
+        {
+          "any_of": [
+            "exec.bin"
+          ]
+        },
+        {
+          "any_of": [
+            "grom.bin"
+          ]
+        }
+      ],
+      "colors": {
+        "start": "C9A86A",
+        "end": "6B4F2A",
+        "start_dark": "A68A55",
+        "end_dark": "4A3720"
+      }
+    }
+  ]
+}

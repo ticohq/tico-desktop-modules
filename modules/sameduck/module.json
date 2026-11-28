@@ -1,0 +1,28 @@
+{
+  "id": "sameduck",
+  "name": "SameDuck",
+  "is_libretro": true,
+  "achievements": true,
+  "system_dir": "sameduck",
+  "systems": [
+    {
+      "slug": "megaduck",
+      "title": "Mega Duck",
+      "short_title": "Duck",
+      "extensions": [
+        ".bin",
+        ".zip",
+        ".7z",
+        ".rar"
+      ],
+      "naming": "no-intro",
+      "retroachievements_id": 69,
+      "colors": {
+        "start": "F2C14E",
+        "end": "8A6A1C",
+        "start_dark": "C29B3E",
+        "end_dark": "5E4813"
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "o2em",
+  "name": "O2EM",
+  "settings": "settings.json",
+  "config_file": "o2em.jsonc",
+  "is_libretro": true,
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "achievements": true,
+  "system_dir": "o2em",
+  "systems": [
+    {
+      "slug": "odyssey2",
+      "title": "Odyssey² / Videopac",
+      "short_title": "O²",
+      "extensions": [
+        ".bin",
+        ".zip",
+        ".7z",
+        ".rar"
+      ],
+      "naming": "no-intro",
+      "retroachievements_id": 23,
+      "bios": [
+        {
+          "any_of": [
+            "o2rom.bin",
+            "c52.bin",
+            "g7400.bin",
+            "jopac.bin"
+          ]
+        }
+      ],
+      "colors": {
+        "start": "D4A017",
+        "end": "7A5C0E",
+        "start_dark": "AD8313",
+        "end_dark": "4E3A09"
+      }
+    }
+  ]
+}

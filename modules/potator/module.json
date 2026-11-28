@@ -1,0 +1,33 @@
+{
+  "id": "potator",
+  "name": "Potator",
+  "settings": "settings.json",
+  "config_file": "potator.jsonc",
+  "is_libretro": true,
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "achievements": true,
+  "system_dir": "potator",
+  "systems": [
+    {
+      "slug": "supervision",
+      "title": "Watara Supervision",
+      "short_title": "SV",
+      "extensions": [
+        ".sv",
+        ".bin",
+        ".zip",
+        ".7z",
+        ".rar"
+      ],
+      "naming": "no-intro",
+      "retroachievements_id": 63,
+      "colors": {
+        "start": "7F9C6B",
+        "end": "3E5233",
+        "start_dark": "667D55",
+        "end_dark": "2B3923"
+      }
+    }
+  ]
+}

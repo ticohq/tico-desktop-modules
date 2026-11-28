@@ -1,0 +1,138 @@
+{
+  "core_id": "o2em",
+  "display_name": "O2EM",
+  "config_file": "o2em.jsonc",
+  "slugs": [
+    "odyssey2"
+  ],
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "tabs": [
+    {
+      "name": "settings_o2em_tab_main",
+      "sections": [
+        {
+          "title": "settings_o2em_section_system",
+          "options": [
+            {
+              "key": "o2em_bios",
+              "label": "settings_o2em_bios",
+              "type": "enum",
+              "default": "o2rom.bin",
+              "choices": [
+                {
+                  "label": "Odyssey² (o2rom.bin)",
+                  "value": "o2rom.bin"
+                },
+                {
+                  "label": "Videopac G7000 (c52.bin)",
+                  "value": "c52.bin"
+                },
+                {
+                  "label": "Videopac+ G7400 (g7400.bin)",
+                  "value": "g7400.bin"
+                },
+                {
+                  "label": "Videopac+ G7400 FR (jopac.bin)",
+                  "value": "jopac.bin"
+                }
+              ],
+              "needs_restart": true
+            },
+            {
+              "key": "o2em_region",
+              "label": "settings_o2em_region",
+              "type": "enum",
+              "default": "auto",
+              "choices": [
+                {
+                  "label": "Auto",
+                  "value": "auto"
+                },
+                {
+                  "label": "NTSC",
+                  "value": "NTSC"
+                },
+                {
+                  "label": "PAL",
+                  "value": "PAL"
+                }
+              ],
+              "needs_restart": true
+            }
+          ]
+        },
+        {
+          "title": "settings_o2em_section_video",
+          "options": [
+            {
+              "key": "o2em_crop_overscan",
+              "label": "settings_o2em_crop",
+              "type": "bool",
+              "default": "disabled"
+            },
+            {
+              "key": "o2em_mix_frames",
+              "label": "settings_o2em_blending",
+              "type": "enum",
+              "default": "disabled",
+              "choices": [
+                {
+                  "label": "Off",
+                  "value": "disabled"
+                },
+                {
+                  "label": "Simple",
+                  "value": "mix"
+                },
+                {
+                  "label": "Ghosting 65%",
+                  "value": "ghost_65"
+                },
+                {
+                  "label": "Ghosting 85%",
+                  "value": "ghost_85"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "settings_o2em_section_input",
+          "options": [
+            {
+              "key": "o2em_swap_gamepads",
+              "label": "settings_o2em_swap",
+              "type": "bool",
+              "default": "disabled"
+            },
+            {
+              "key": "o2em_vkbd_transparency",
+              "label": "settings_o2em_vkbd",
+              "type": "enum",
+              "default": "0",
+              "choices": [
+                {
+                  "label": "0%",
+                  "value": "0"
+                },
+                {
+                  "label": "25%",
+                  "value": "25"
+                },
+                {
+                  "label": "50%",
+                  "value": "50"
+                },
+                {
+                  "label": "75%",
+                  "value": "75"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

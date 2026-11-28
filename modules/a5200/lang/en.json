@@ -1,0 +1,14 @@
+{
+  "settings_a5200_analog_device": "Analog Input",
+  "settings_a5200_analog_response": "Stick Response",
+  "settings_a5200_bios": "BIOS",
+  "settings_a5200_blending": "Frame Blending",
+  "settings_a5200_deadzone": "Stick Dead Zone",
+  "settings_a5200_input_hack": "Controller Hacks",
+  "settings_a5200_pause_reset": "Pause Acts as Reset",
+  "settings_a5200_pokey": "High-Fidelity POKEY Sound",
+  "settings_a5200_section_input": "Controls",
+  "settings_a5200_section_system": "System",
+  "settings_a5200_section_video": "Video",
+  "settings_a5200_tab_main": "Atari 5200"
+}

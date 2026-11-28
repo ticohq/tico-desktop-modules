@@ -1,0 +1,40 @@
+{
+  "id": "beetle_pcfx",
+  "name": "Beetle PC-FX",
+  "settings": "settings.json",
+  "config_file": "beetle_pcfx.jsonc",
+  "is_libretro": true,
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "achievements": true,
+  "system_dir": "beetle_pcfx",
+  "systems": [
+    {
+      "slug": "pcfx",
+      "title": "PC-FX",
+      "short_title": "PC-FX",
+      "extensions": [
+        ".cue",
+        ".ccd",
+        ".toc",
+        ".chd"
+      ],
+      "disc_based": true,
+      "naming": "redump",
+      "retroachievements_id": 49,
+      "bios": [
+        {
+          "any_of": [
+            "pcfx.rom"
+          ]
+        }
+      ],
+      "colors": {
+        "start": "1F4E9C",
+        "end": "0E2A57",
+        "start_dark": "183E7C",
+        "end_dark": "0A1E40"
+      }
+    }
+  ]
+}

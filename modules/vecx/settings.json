@@ -1,0 +1,234 @@
+{
+  "core_id": "vecx",
+  "display_name": "vecx",
+  "config_file": "vecx.jsonc",
+  "slugs": [
+    "vectrex"
+  ],
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "tabs": [
+    {
+      "name": "settings_vecx_tab_video",
+      "sections": [
+        {
+          "title": "settings_vecx_section_renderer",
+          "options": [
+            {
+              "key": "vecx_use_hw",
+              "label": "settings_vecx_renderer",
+              "type": "enum",
+              "default": "Hardware",
+              "choices": [
+                {
+                  "label": "Hardware (OpenGL)",
+                  "value": "Hardware"
+                },
+                {
+                  "label": "Software",
+                  "value": "Software"
+                }
+              ],
+              "needs_restart": true
+            },
+            {
+              "key": "vecx_res_hw",
+              "label": "settings_vecx_hw_resolution",
+              "type": "enum",
+              "default": "824x1024",
+              "choices": [
+                {
+                  "label": "824x1024",
+                  "value": "824x1024"
+                },
+                {
+                  "label": "869x1080",
+                  "value": "869x1080"
+                },
+                {
+                  "label": "1159x1440",
+                  "value": "1159x1440"
+                }
+              ],
+              "needs_restart": true
+            },
+            {
+              "key": "vecx_res_multi",
+              "label": "settings_vecx_sw_scale",
+              "type": "enum",
+              "default": "1",
+              "choices": [
+                {
+                  "label": "1x",
+                  "value": "1"
+                },
+                {
+                  "label": "2x",
+                  "value": "2"
+                },
+                {
+                  "label": "3x",
+                  "value": "3"
+                },
+                {
+                  "label": "4x",
+                  "value": "4"
+                }
+              ],
+              "needs_restart": true
+            }
+          ]
+        },
+        {
+          "title": "settings_vecx_section_lines",
+          "options": [
+            {
+              "key": "vecx_line_color",
+              "label": "settings_vecx_line_color",
+              "type": "enum",
+              "default": "White",
+              "choices": [
+                {
+                  "label": "White",
+                  "value": "White"
+                },
+                {
+                  "label": "Green",
+                  "value": "Green"
+                },
+                {
+                  "label": "Cyan",
+                  "value": "Cyan"
+                },
+                {
+                  "label": "Yellow",
+                  "value": "Yellow"
+                },
+                {
+                  "label": "Magenta",
+                  "value": "Magenta"
+                },
+                {
+                  "label": "Red",
+                  "value": "Red"
+                },
+                {
+                  "label": "Blue",
+                  "value": "Blue"
+                }
+              ]
+            },
+            {
+              "key": "vecx_line_width",
+              "label": "settings_vecx_line_width",
+              "type": "enum",
+              "default": "4",
+              "choices": [
+                {
+                  "label": "2",
+                  "value": "2"
+                },
+                {
+                  "label": "4",
+                  "value": "4"
+                },
+                {
+                  "label": "6",
+                  "value": "6"
+                },
+                {
+                  "label": "8",
+                  "value": "8"
+                }
+              ]
+            },
+            {
+              "key": "vecx_line_brightness",
+              "label": "settings_vecx_line_brightness",
+              "type": "enum",
+              "default": "4",
+              "choices": [
+                {
+                  "label": "2",
+                  "value": "2"
+                },
+                {
+                  "label": "4",
+                  "value": "4"
+                },
+                {
+                  "label": "8",
+                  "value": "8"
+                },
+                {
+                  "label": "12",
+                  "value": "12"
+                },
+                {
+                  "label": "16",
+                  "value": "16"
+                }
+              ]
+            },
+            {
+              "key": "vecx_bloom_brightness",
+              "label": "settings_vecx_bloom_brightness",
+              "type": "enum",
+              "default": "4",
+              "choices": [
+                {
+                  "label": "Off",
+                  "value": "0"
+                },
+                {
+                  "label": "2",
+                  "value": "2"
+                },
+                {
+                  "label": "4",
+                  "value": "4"
+                },
+                {
+                  "label": "6",
+                  "value": "6"
+                },
+                {
+                  "label": "8",
+                  "value": "8"
+                }
+              ]
+            },
+            {
+              "key": "vecx_bloom_width",
+              "label": "settings_vecx_bloom_width",
+              "type": "enum",
+              "default": "8x",
+              "choices": [
+                {
+                  "label": "2x",
+                  "value": "2x"
+                },
+                {
+                  "label": "4x",
+                  "value": "4x"
+                },
+                {
+                  "label": "8x",
+                  "value": "8x"
+                },
+                {
+                  "label": "12x",
+                  "value": "12x"
+                },
+                {
+                  "label": "16x",
+                  "value": "16x"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -52,6 +52,14 @@ Prebuilt desktop libretro modules for [tico](https://github.com/ticohq/tico), pa
 - `fuse` — ZX Spectrum (Fuse, libretro buildbot, Linux only)
 - `doukutsu_rs` — Cave Story (doukutsu-rs, libretro buildbot, Linux only)
 - `easyrpg` — RPG Maker 2000/2003 (EasyRPG Player, libretro buildbot, Linux only)
+- `freeintv` — Intellivision (FreeIntv, libretro buildbot, Linux only)
+- `vecx` — Vectrex (libretro buildbot, Linux only)
+- `o2em` — Odyssey² / Videopac (O2EM, libretro buildbot, Linux only)
+- `a5200` — Atari 5200 (libretro buildbot, Linux only)
+- `beetle_pcfx` — PC-FX (`mednafen_pcfx`, libretro buildbot, Linux only)
+- `freechaf` — Fairchild Channel F (FreeChaF, libretro buildbot, Linux only)
+- `potator` — Watara Supervision (Potator, libretro buildbot, Linux only)
+- `sameduck` — Mega Duck (SameDuck, libretro buildbot, Linux only)
 
 ## Modules Built on Another Core's Template
 

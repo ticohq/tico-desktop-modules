@@ -1,0 +1,33 @@
+{
+  "id": "vecx",
+  "name": "vecx",
+  "settings": "settings.json",
+  "config_file": "vecx.jsonc",
+  "is_libretro": true,
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "achievements": true,
+  "system_dir": "vecx",
+  "systems": [
+    {
+      "slug": "vectrex",
+      "title": "Vectrex",
+      "short_title": "Vectrex",
+      "extensions": [
+        ".vec",
+        ".bin",
+        ".zip",
+        ".7z",
+        ".rar"
+      ],
+      "naming": "no-intro",
+      "retroachievements_id": 46,
+      "colors": {
+        "start": "3A3A3A",
+        "end": "111111",
+        "start_dark": "2E2E2E",
+        "end_dark": "0B0B0B"
+      }
+    }
+  ]
+}

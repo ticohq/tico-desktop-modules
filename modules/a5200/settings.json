@@ -1,0 +1,174 @@
+{
+  "core_id": "a5200",
+  "display_name": "a5200",
+  "config_file": "a5200.jsonc",
+  "slugs": [
+    "atari5200"
+  ],
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "tabs": [
+    {
+      "name": "settings_a5200_tab_main",
+      "sections": [
+        {
+          "title": "settings_a5200_section_system",
+          "options": [
+            {
+              "key": "a5200_bios",
+              "label": "settings_a5200_bios",
+              "type": "enum",
+              "default": "official",
+              "choices": [
+                {
+                  "label": "Official (5200.rom)",
+                  "value": "official"
+                },
+                {
+                  "label": "Built-in (Altirra OS)",
+                  "value": "internal"
+                }
+              ],
+              "needs_restart": true
+            },
+            {
+              "key": "a5200_enable_new_pokey",
+              "label": "settings_a5200_pokey",
+              "type": "bool",
+              "default": "enabled",
+              "needs_restart": true
+            },
+            {
+              "key": "a5200_pause_is_reset",
+              "label": "settings_a5200_pause_reset",
+              "type": "bool",
+              "default": "disabled"
+            }
+          ]
+        },
+        {
+          "title": "settings_a5200_section_video",
+          "options": [
+            {
+              "key": "a5200_mix_frames",
+              "label": "settings_a5200_blending",
+              "type": "enum",
+              "default": "disabled",
+              "choices": [
+                {
+                  "label": "Off",
+                  "value": "disabled"
+                },
+                {
+                  "label": "Simple",
+                  "value": "mix"
+                },
+                {
+                  "label": "Ghosting 65%",
+                  "value": "ghost_65"
+                },
+                {
+                  "label": "Ghosting 85%",
+                  "value": "ghost_85"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "settings_a5200_section_input",
+          "options": [
+            {
+              "key": "a5200_analog_device",
+              "label": "settings_a5200_analog_device",
+              "type": "enum",
+              "default": "analog_stick",
+              "choices": [
+                {
+                  "label": "Analog stick",
+                  "value": "analog_stick"
+                },
+                {
+                  "label": "Mouse",
+                  "value": "mouse"
+                }
+              ]
+            },
+            {
+              "key": "a5200_analog_response",
+              "label": "settings_a5200_analog_response",
+              "type": "enum",
+              "default": "linear",
+              "choices": [
+                {
+                  "label": "Linear",
+                  "value": "linear"
+                },
+                {
+                  "label": "Quadratic",
+                  "value": "quadratic"
+                }
+              ]
+            },
+            {
+              "key": "a5200_analog_deadzone",
+              "label": "settings_a5200_deadzone",
+              "type": "enum",
+              "default": "15",
+              "choices": [
+                {
+                  "label": "0%",
+                  "value": "0"
+                },
+                {
+                  "label": "5%",
+                  "value": "5"
+                },
+                {
+                  "label": "10%",
+                  "value": "10"
+                },
+                {
+                  "label": "15%",
+                  "value": "15"
+                },
+                {
+                  "label": "20%",
+                  "value": "20"
+                },
+                {
+                  "label": "25%",
+                  "value": "25"
+                },
+                {
+                  "label": "30%",
+                  "value": "30"
+                }
+              ]
+            },
+            {
+              "key": "a5200_input_hack",
+              "label": "settings_a5200_input_hack",
+              "type": "enum",
+              "default": "disabled",
+              "choices": [
+                {
+                  "label": "Off",
+                  "value": "disabled"
+                },
+                {
+                  "label": "Dual stick",
+                  "value": "dual_stick"
+                },
+                {
+                  "label": "Swap ports",
+                  "value": "swap_ports"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

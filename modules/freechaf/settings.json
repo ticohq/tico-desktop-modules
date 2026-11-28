@@ -1,0 +1,28 @@
+{
+  "core_id": "freechaf",
+  "display_name": "FreeChaF",
+  "config_file": "freechaf.jsonc",
+  "slugs": [
+    "channelf"
+  ],
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "tabs": [
+    {
+      "name": "settings_freechaf_tab_main",
+      "sections": [
+        {
+          "title": "settings_freechaf_section_video",
+          "options": [
+            {
+              "key": "freechaf_fast_scrclr",
+              "label": "settings_freechaf_fast_clear",
+              "type": "bool",
+              "default": "disabled"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

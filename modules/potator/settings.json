@@ -1,0 +1,82 @@
+{
+  "core_id": "potator",
+  "display_name": "Potator",
+  "config_file": "potator.jsonc",
+  "slugs": [
+    "supervision"
+  ],
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "tabs": [
+    {
+      "name": "settings_potator_tab_main",
+      "sections": [
+        {
+          "title": "settings_potator_section_screen",
+          "options": [
+            {
+              "key": "potator_palette",
+              "label": "settings_potator_palette",
+              "type": "enum",
+              "default": "default",
+              "choices": [
+                {
+                  "label": "Greyscale",
+                  "value": "default"
+                },
+                {
+                  "label": "Amber",
+                  "value": "potator_amber"
+                },
+                {
+                  "label": "Green",
+                  "value": "potator_green"
+                },
+                {
+                  "label": "Blue",
+                  "value": "potator_blue"
+                },
+                {
+                  "label": "Game Boy DMG",
+                  "value": "gb_dmg"
+                },
+                {
+                  "label": "Game Boy Pocket",
+                  "value": "gb_pocket"
+                },
+                {
+                  "label": "Game Boy Light",
+                  "value": "gb_light"
+                }
+              ]
+            },
+            {
+              "key": "potator_lcd_ghosting",
+              "label": "settings_potator_ghosting",
+              "type": "enum",
+              "default": "0",
+              "choices": [
+                {
+                  "label": "Off",
+                  "value": "0"
+                },
+                {
+                  "label": "1 frame",
+                  "value": "1"
+                },
+                {
+                  "label": "2 frames",
+                  "value": "2"
+                },
+                {
+                  "label": "4 frames",
+                  "value": "4"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

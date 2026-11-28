@@ -1,0 +1,47 @@
+{
+  "id": "freechaf",
+  "name": "FreeChaF",
+  "settings": "settings.json",
+  "config_file": "freechaf.jsonc",
+  "is_libretro": true,
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "achievements": true,
+  "system_dir": "freechaf",
+  "systems": [
+    {
+      "slug": "channelf",
+      "title": "Channel F",
+      "short_title": "ChF",
+      "extensions": [
+        ".bin",
+        ".rom",
+        ".chf",
+        ".zip",
+        ".7z",
+        ".rar"
+      ],
+      "naming": "no-intro",
+      "retroachievements_id": 57,
+      "bios": [
+        {
+          "any_of": [
+            "sl31253.bin",
+            "sl90025.bin"
+          ]
+        },
+        {
+          "any_of": [
+            "sl31254.bin"
+          ]
+        }
+      ],
+      "colors": {
+        "start": "8B5A2B",
+        "end": "3E2A14",
+        "start_dark": "704823",
+        "end_dark": "2C1D0E"
+      }
+    }
+  ]
+}

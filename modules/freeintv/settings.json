@@ -1,0 +1,39 @@
+{
+  "core_id": "freeintv",
+  "display_name": "FreeIntv",
+  "config_file": "freeintv.jsonc",
+  "slugs": [
+    "intellivision"
+  ],
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "tabs": [
+    {
+      "name": "settings_freeintv_tab_main",
+      "sections": [
+        {
+          "title": "settings_freeintv_section_controls",
+          "options": [
+            {
+              "key": "default_p1_controller",
+              "label": "settings_freeintv_p1_controller",
+              "type": "enum",
+              "default": "right",
+              "choices": [
+                {
+                  "label": "Right controller",
+                  "value": "right"
+                },
+                {
+                  "label": "Left controller",
+                  "value": "left"
+                }
+              ],
+              "needs_restart": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

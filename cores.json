@@ -783,6 +783,73 @@
       "platforms": ["linux-x64"],
       "module_dir": "modules/easyrpg",
       "version": "1.0.0"
+    },
+    {
+      "id": "freeintv",
+      "source": "buildbot",
+      "buildbot_name": "freeintv_libretro",
+      "platforms": ["linux-x64"],
+      "module_dir": "modules/freeintv",
+      "version": "1.0.0"
+    },
+    {
+      "id": "vecx",
+      "source": "buildbot",
+      "buildbot_name": "vecx_libretro",
+      "platforms": ["linux-x64"],
+      "module_dir": "modules/vecx",
+      "version": "1.0.0",
+      "extra_allowed_libs_linux": [
+        "libGL.so.1"
+      ]
+    },
+    {
+      "id": "o2em",
+      "source": "buildbot",
+      "buildbot_name": "o2em_libretro",
+      "platforms": ["linux-x64"],
+      "module_dir": "modules/o2em",
+      "version": "1.0.0"
+    },
+    {
+      "id": "a5200",
+      "source": "buildbot",
+      "buildbot_name": "a5200_libretro",
+      "platforms": ["linux-x64"],
+      "module_dir": "modules/a5200",
+      "version": "1.0.0"
+    },
+    {
+      "id": "beetle_pcfx",
+      "source": "buildbot",
+      "buildbot_name": "mednafen_pcfx_libretro",
+      "platforms": ["linux-x64"],
+      "module_dir": "modules/beetle_pcfx",
+      "version": "1.0.0"
+    },
+    {
+      "id": "freechaf",
+      "source": "buildbot",
+      "buildbot_name": "freechaf_libretro",
+      "platforms": ["linux-x64"],
+      "module_dir": "modules/freechaf",
+      "version": "1.0.0"
+    },
+    {
+      "id": "potator",
+      "source": "buildbot",
+      "buildbot_name": "potator_libretro",
+      "platforms": ["linux-x64"],
+      "module_dir": "modules/potator",
+      "version": "1.0.0"
+    },
+    {
+      "id": "sameduck",
+      "source": "buildbot",
+      "buildbot_name": "sameduck_libretro",
+      "platforms": ["linux-x64"],
+      "module_dir": "modules/sameduck",
+      "version": "1.0.0"
     }
   ]
 }
