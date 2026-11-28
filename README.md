@@ -50,6 +50,8 @@ Prebuilt desktop libretro modules for [tico](https://github.com/ticohq/tico), pa
 - `puae` — Amiga (PUAE, libretro buildbot, Linux only)
 - `vice_x64sc` — Commodore 64 (VICE x64sc, libretro buildbot, Linux only)
 - `fuse` — ZX Spectrum (Fuse, libretro buildbot, Linux only)
+- `doukutsu_rs` — Cave Story (doukutsu-rs, libretro buildbot, Linux only)
+- `easyrpg` — RPG Maker 2000/2003 (EasyRPG Player, libretro buildbot, Linux only)
 
 ## Modules Built on Another Core's Template
 

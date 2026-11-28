@@ -1,0 +1,32 @@
+{
+  "id": "doukutsu_rs",
+  "name": "doukutsu-rs",
+  "settings": "settings.json",
+  "config_file": "doukutsu_rs.jsonc",
+  "is_libretro": true,
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "achievements": false,
+  "system_dir": "doukutsu_rs",
+  "systems": [
+    {
+      "slug": "cavestory",
+      "title": "Cave Story",
+      "short_title": "Cave Story",
+      "extensions": [
+        ".exe"
+      ],
+      "ignore": {
+        "names": [
+          "DoConfig"
+        ]
+      },
+      "colors": {
+        "start": "C8553D",
+        "end": "5E2A1E",
+        "start_dark": "A0442F",
+        "end_dark": "3D1B13"
+      }
+    }
+  ]
+}

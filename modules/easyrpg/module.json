@@ -1,0 +1,25 @@
+{
+  "id": "easyrpg",
+  "name": "EasyRPG Player",
+  "is_libretro": true,
+  "achievements": false,
+  "system_dir": "easyrpg",
+  "systems": [
+    {
+      "slug": "easyrpg",
+      "title": "RPG Maker",
+      "short_title": "RPG Maker",
+      "extensions": [
+        ".zip",
+        ".easyrpg",
+        ".lzh"
+      ],
+      "colors": {
+        "start": "4C9F70",
+        "end": "1F4D33",
+        "start_dark": "3B7F59",
+        "end_dark": "133222"
+      }
+    }
+  ]
+}

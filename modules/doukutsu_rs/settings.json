@@ -1,0 +1,89 @@
+{
+  "core_id": "doukutsu_rs",
+  "display_name": "doukutsu-rs",
+  "config_file": "doukutsu_rs.jsonc",
+  "slugs": [
+    "cavestory"
+  ],
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "tabs": [
+    {
+      "name": "settings_drs_tab_main",
+      "sections": [
+        {
+          "title": "settings_drs_section_video",
+          "options": [
+            {
+              "key": "d-rs_internal_upscale_factor",
+              "label": "settings_drs_upscale",
+              "type": "enum",
+              "default": "2x (CS+, default)",
+              "choices": [
+                {
+                  "label": "1x (freeware)",
+                  "value": "1x (freeware, fastest)"
+                },
+                {
+                  "label": "2x (Cave Story+)",
+                  "value": "2x (CS+, default)"
+                },
+                {
+                  "label": "3x",
+                  "value": "3x (smoother motion)"
+                },
+                {
+                  "label": "4x",
+                  "value": "4x (smoothest motion)"
+                }
+              ],
+              "needs_restart": true
+            },
+            {
+              "key": "d-rs_screen_ratio",
+              "label": "settings_drs_ratio",
+              "type": "enum",
+              "default": "4:3 (original)",
+              "choices": [
+                {
+                  "label": "4:3 (original)",
+                  "value": "4:3 (original)"
+                },
+                {
+                  "label": "16:9",
+                  "value": "16:9 (switch)"
+                },
+                {
+                  "label": "16:10",
+                  "value": "16:10"
+                },
+                {
+                  "label": "21:9",
+                  "value": "21:9"
+                }
+              ],
+              "needs_restart": true
+            }
+          ]
+        },
+        {
+          "title": "settings_drs_section_cheats",
+          "options": [
+            {
+              "key": "d-rs_god_mode",
+              "label": "settings_drs_god_mode",
+              "type": "bool",
+              "default": "disabled"
+            },
+            {
+              "key": "d-rs_infinite_booster",
+              "label": "settings_drs_infinite_booster",
+              "type": "bool",
+              "default": "disabled"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

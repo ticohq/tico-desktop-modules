@@ -767,6 +767,22 @@
       "platforms": ["linux-x64"],
       "module_dir": "modules/fuse",
       "version": "1.0.0"
+    },
+    {
+      "id": "doukutsu_rs",
+      "source": "buildbot",
+      "buildbot_name": "doukutsu_rs_libretro",
+      "platforms": ["linux-x64"],
+      "module_dir": "modules/doukutsu_rs",
+      "version": "1.0.0"
+    },
+    {
+      "id": "easyrpg",
+      "source": "buildbot",
+      "buildbot_name": "easyrpg_libretro",
+      "platforms": ["linux-x64"],
+      "module_dir": "modules/easyrpg",
+      "version": "1.0.0"
     }
   ]
 }
