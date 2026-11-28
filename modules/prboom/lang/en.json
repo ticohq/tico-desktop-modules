@@ -1,0 +1,14 @@
+{
+  "settings_prboom_complevel": "Compatibility Level",
+  "settings_prboom_deadzone": "Stick Dead Zone",
+  "settings_prboom_decals": "Bullet Decals on Walls",
+  "settings_prboom_find_iwad": "Look for the IWAD in Parent Folders",
+  "settings_prboom_resolution": "Internal Resolution",
+  "settings_prboom_rumble": "Rumble",
+  "settings_prboom_section_controller": "Controller",
+  "settings_prboom_section_game": "Game",
+  "settings_prboom_section_renderer": "Renderer",
+  "settings_prboom_tab_game": "Game",
+  "settings_prboom_tab_video": "Video",
+  "settings_prboom_threads": "Threaded Rendering"
+}

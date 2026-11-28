@@ -1,0 +1,25 @@
+{
+  "id": "ardens",
+  "name": "Ardens",
+  "is_libretro": true,
+  "achievements": true,
+  "system_dir": "ardens",
+  "systems": [
+    {
+      "slug": "arduboy",
+      "title": "Arduboy",
+      "short_title": "Arduboy",
+      "extensions": [
+        ".hex",
+        ".arduboy"
+      ],
+      "retroachievements_id": 71,
+      "colors": {
+        "start": "3DC7C9",
+        "end": "1B6F70",
+        "start_dark": "2B8E8F",
+        "end_dark": "114647"
+      }
+    }
+  ]
+}

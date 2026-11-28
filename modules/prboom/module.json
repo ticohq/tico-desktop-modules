@@ -1,0 +1,30 @@
+{
+  "id": "prboom",
+  "name": "PrBoom",
+  "settings": "settings.json",
+  "config_file": "prboom.jsonc",
+  "is_libretro": true,
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "achievements": false,
+  "system_dir": "prboom",
+  "systems": [
+    {
+      "slug": "doom",
+      "title": "Doom",
+      "short_title": "Doom",
+      "extensions": [
+        ".wad",
+        ".iwad",
+        ".pwad",
+        ".pk3"
+      ],
+      "colors": {
+        "start": "B71C1C",
+        "end": "5D0F0F",
+        "start_dark": "8E1616",
+        "end_dark": "3E0A0A"
+      }
+    }
+  ]
+}

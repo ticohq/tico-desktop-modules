@@ -1,0 +1,29 @@
+{
+  "id": "tic80",
+  "name": "TIC-80",
+  "settings": "settings.json",
+  "config_file": "tic80.jsonc",
+  "is_libretro": true,
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "achievements": true,
+  "system_dir": "tic80",
+  "systems": [
+    {
+      "slug": "tic80",
+      "title": "TIC-80",
+      "short_title": "TIC-80",
+      "extensions": [
+        ".tic",
+        ".png"
+      ],
+      "retroachievements_id": 65,
+      "colors": {
+        "start": "41A6F6",
+        "end": "29366F",
+        "start_dark": "2F7ABF",
+        "end_dark": "1A2447"
+      }
+    }
+  ]
+}

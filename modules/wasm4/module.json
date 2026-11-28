@@ -1,0 +1,24 @@
+{
+  "id": "wasm4",
+  "name": "WASM-4",
+  "is_libretro": true,
+  "achievements": true,
+  "system_dir": "wasm4",
+  "systems": [
+    {
+      "slug": "wasm4",
+      "title": "WASM-4",
+      "short_title": "WASM-4",
+      "extensions": [
+        ".wasm"
+      ],
+      "retroachievements_id": 72,
+      "colors": {
+        "start": "86C06C",
+        "end": "306850",
+        "start_dark": "5E8A4C",
+        "end_dark": "1F4535"
+      }
+    }
+  ]
+}

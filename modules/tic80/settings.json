@@ -1,0 +1,158 @@
+{
+  "core_id": "tic80",
+  "display_name": "TIC-80",
+  "config_file": "tic80.jsonc",
+  "slugs": [
+    "tic80"
+  ],
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "tabs": [
+    {
+      "name": "settings_tic80_tab_main",
+      "sections": [
+        {
+          "title": "settings_tic80_section_screen",
+          "options": [
+            {
+              "key": "tic80_crop_border",
+              "label": "settings_tic80_crop_border",
+              "type": "bool",
+              "default": "disabled"
+            }
+          ]
+        },
+        {
+          "title": "settings_tic80_section_pointer",
+          "options": [
+            {
+              "key": "tic80_pointer_device",
+              "label": "settings_tic80_pointer_device",
+              "type": "enum",
+              "default": "mouse",
+              "choices": [
+                {
+                  "label": "Mouse",
+                  "value": "mouse"
+                },
+                {
+                  "label": "Left stick",
+                  "value": "left_analog"
+                },
+                {
+                  "label": "Right stick",
+                  "value": "right_analog"
+                },
+                {
+                  "label": "D-Pad",
+                  "value": "dpad"
+                }
+              ]
+            },
+            {
+              "key": "tic80_pointer_speed",
+              "label": "settings_tic80_pointer_speed",
+              "type": "enum",
+              "default": "100",
+              "choices": [
+                {
+                  "label": "50%",
+                  "value": "50"
+                },
+                {
+                  "label": "80%",
+                  "value": "80"
+                },
+                {
+                  "label": "100%",
+                  "value": "100"
+                },
+                {
+                  "label": "120%",
+                  "value": "120"
+                },
+                {
+                  "label": "150%",
+                  "value": "150"
+                }
+              ]
+            },
+            {
+              "key": "tic80_mouse_cursor",
+              "label": "settings_tic80_cursor",
+              "type": "enum",
+              "default": "disabled",
+              "choices": [
+                {
+                  "label": "Off",
+                  "value": "disabled"
+                },
+                {
+                  "label": "Dot",
+                  "value": "dot"
+                },
+                {
+                  "label": "Cross",
+                  "value": "cross"
+                },
+                {
+                  "label": "Arrow",
+                  "value": "arrow"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "settings_tic80_section_controller",
+          "options": [
+            {
+              "key": "tic80_analog_deadzone",
+              "label": "settings_tic80_deadzone",
+              "type": "enum",
+              "default": "15",
+              "choices": [
+                {
+                  "label": "0%",
+                  "value": "0"
+                },
+                {
+                  "label": "6%",
+                  "value": "6"
+                },
+                {
+                  "label": "9%",
+                  "value": "9"
+                },
+                {
+                  "label": "12%",
+                  "value": "12"
+                },
+                {
+                  "label": "15%",
+                  "value": "15"
+                },
+                {
+                  "label": "18%",
+                  "value": "18"
+                },
+                {
+                  "label": "21%",
+                  "value": "21"
+                },
+                {
+                  "label": "24%",
+                  "value": "24"
+                },
+                {
+                  "label": "30%",
+                  "value": "30"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

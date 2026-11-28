@@ -643,6 +643,93 @@
       ],
       "verify_docker_image_linux": "ubuntu:24.04",
       "verify_packages_linux": ["liblz4-1", "libfontconfig1"]
+    },
+    {
+      "id": "mame",
+      "source": "buildbot",
+      "buildbot_name": "mame_libretro",
+      "platforms": ["linux-x64"],
+      "switch_repo": "ticohq/tico-fbneo",
+      "overlay_dir": "modules/mame",
+      "module_overrides": {
+        "id": "mame",
+        "name": "MAME",
+        "nro": null,
+        "launch": null,
+        "settings": "settings.json",
+        "config_file": "mame.jsonc",
+        "system_dir": "mame",
+        "list_label": "MAME (Arcade)",
+        "bool_true_value": "enabled",
+        "bool_false_value": "disabled"
+      },
+      "system_overrides": {
+        "fbneo": {
+          "slug": "mame",
+          "title": "MAME",
+          "short_title": "MAME",
+          "ignore": {
+            "names": [
+              "neogeo", "neocdz", "qsound", "pgm", "skns", "isgsm", "decocass", "cchip",
+              "taito_en", "taito_f3", "namcoc69", "namcoc70", "namcoc75", "kaneko16",
+              "igs017", "igs022", "igs025", "midssio", "nmk004", "ym2151", "ym2203",
+              "ym2413", "ym2608", "ym2610", "ym2612", "ym3812", "ymf262", "bubsys",
+              "msm5205", "okim6295", "seibu_sound", "atarijsa", "atarijsa2", "atarijsa3",
+              "k054539", "k053260", "eeprom", "cps3",
+              "naomi", "naomi2", "naomigd", "awbios", "hod2bios", "f355bios", "airlbios",
+              "stvbios", "cpzn1", "cpzn2", "tps", "acpsx", "atpsx", "konamigv", "konamigx",
+              "coh1000c", "coh1000t", "coh1001l", "coh1002e", "coh1002m", "coh3002c", "coh3002t",
+              "sys573", "segasp", "nss", "megaplay", "megatech", "playch10", "pgm2", "hng64",
+              "aleck64", "alg_bios", "ar_bios", "gp_110", "triforce", "chihiro", "hikaru"
+            ]
+          },
+          "colors": {
+            "start": "4A6FA5",
+            "end": "1F3A68",
+            "start_dark": "3A5784",
+            "end_dark": "142A4C"
+          }
+        }
+      },
+      "extra_allowed_libs_linux": [
+        "libutil.so.1"
+      ]
+    },
+    {
+      "id": "prboom",
+      "source": "buildbot",
+      "buildbot_name": "prboom_libretro",
+      "platforms": ["linux-x64"],
+      "module_dir": "modules/prboom",
+      "version": "1.0.0",
+      "system_files": {
+        "url": "https://buildbot.libretro.com/assets/system/PrBoom.zip",
+        "must_contain": ["prboom.wad"]
+      }
+    },
+    {
+      "id": "tic80",
+      "source": "buildbot",
+      "buildbot_name": "tic80_libretro",
+      "platforms": ["linux-x64"],
+      "module_dir": "modules/tic80",
+      "version": "1.0.0"
+    },
+    {
+      "id": "wasm4",
+      "source": "buildbot",
+      "buildbot_name": "wasm4_libretro",
+      "platforms": ["linux-x64"],
+      "module_dir": "modules/wasm4",
+      "version": "1.0.0"
+    },
+    {
+      "id": "ardens",
+      "source": "buildbot",
+      "buildbot_name": "ardens_libretro",
+      "platforms": ["linux-x64"],
+      "module_dir": "modules/ardens",
+      "version": "1.0.0"
     }
   ]
 }

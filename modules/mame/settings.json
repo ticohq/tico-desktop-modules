@@ -1,0 +1,265 @@
+{
+  "core_id": "mame",
+  "display_name": "MAME",
+  "config_file": "mame.jsonc",
+  "slugs": [
+    "mame"
+  ],
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "tabs": [
+    {
+      "name": "settings_mame_tab_video",
+      "sections": [
+        {
+          "title": "settings_mame_section_screen",
+          "options": [
+            {
+              "key": "mame_rotation_mode",
+              "label": "settings_mame_rotation",
+              "type": "enum",
+              "default": "libretro",
+              "choices": [
+                {
+                  "label": "Frontend",
+                  "value": "libretro"
+                },
+                {
+                  "label": "MAME",
+                  "value": "internal"
+                },
+                {
+                  "label": "Vertical (left)",
+                  "value": "tate-rol"
+                },
+                {
+                  "label": "Vertical (right)",
+                  "value": "tate-ror"
+                },
+                {
+                  "label": "Off",
+                  "value": "none"
+                }
+              ],
+              "needs_restart": true
+            },
+            {
+              "key": "mame_alternate_renderer",
+              "label": "settings_mame_alt_renderer",
+              "type": "enum",
+              "default": "disabled",
+              "choices": [
+                {
+                  "label": "Off",
+                  "value": "disabled"
+                },
+                {
+                  "label": "On",
+                  "value": "enabled"
+                },
+                {
+                  "label": "Cropped",
+                  "value": "cropped"
+                }
+              ],
+              "needs_restart": true
+            },
+            {
+              "key": "mame_altres",
+              "label": "settings_mame_alt_resolution",
+              "type": "enum",
+              "default": "640x480",
+              "choices": [
+                {
+                  "label": "640x480",
+                  "value": "640x480"
+                },
+                {
+                  "label": "960x720",
+                  "value": "960x720"
+                },
+                {
+                  "label": "1280x960",
+                  "value": "1280x960"
+                },
+                {
+                  "label": "1280x720",
+                  "value": "1280x720"
+                }
+              ],
+              "needs_restart": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "settings_mame_tab_controls",
+      "sections": [
+        {
+          "title": "settings_mame_section_joystick",
+          "options": [
+            {
+              "key": "mame_joystick_deadzone",
+              "label": "settings_mame_deadzone",
+              "type": "enum",
+              "default": "0.15",
+              "choices": [
+                {
+                  "label": "0%",
+                  "value": "0.00"
+                },
+                {
+                  "label": "5%",
+                  "value": "0.05"
+                },
+                {
+                  "label": "10%",
+                  "value": "0.10"
+                },
+                {
+                  "label": "15%",
+                  "value": "0.15"
+                },
+                {
+                  "label": "20%",
+                  "value": "0.20"
+                },
+                {
+                  "label": "25%",
+                  "value": "0.25"
+                },
+                {
+                  "label": "30%",
+                  "value": "0.30"
+                }
+              ]
+            },
+            {
+              "key": "mame_mame_4way_enable",
+              "label": "settings_mame_4way",
+              "type": "enum",
+              "default": "disabled",
+              "choices": [
+                {
+                  "label": "Off",
+                  "value": "disabled"
+                },
+                {
+                  "label": "4-way",
+                  "value": "4way"
+                },
+                {
+                  "label": "Strict",
+                  "value": "strict"
+                },
+                {
+                  "label": "Q*bert",
+                  "value": "qbert"
+                }
+              ]
+            },
+            {
+              "key": "mame_buttons_profiles",
+              "label": "settings_mame_button_profiles",
+              "type": "bool",
+              "default": "disabled"
+            }
+          ]
+        },
+        {
+          "title": "settings_mame_section_pointer",
+          "options": [
+            {
+              "key": "mame_mouse_enable",
+              "label": "settings_mame_mouse",
+              "type": "bool",
+              "default": "enabled",
+              "needs_restart": true
+            },
+            {
+              "key": "mame_lightgun_mode",
+              "label": "settings_mame_lightgun",
+              "type": "enum",
+              "default": "none",
+              "choices": [
+                {
+                  "label": "Off",
+                  "value": "none"
+                },
+                {
+                  "label": "Light gun",
+                  "value": "lightgun"
+                },
+                {
+                  "label": "Touchscreen",
+                  "value": "touchscreen"
+                }
+              ],
+              "needs_restart": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "settings_mame_tab_system",
+      "sections": [
+        {
+          "title": "settings_mame_section_emulation",
+          "options": [
+            {
+              "key": "mame_thread_mode",
+              "label": "settings_mame_threads",
+              "type": "bool",
+              "default": "enabled",
+              "needs_restart": true
+            },
+            {
+              "key": "mame_cpu_overclock",
+              "label": "settings_mame_overclock",
+              "type": "enum",
+              "default": "default",
+              "choices": [
+                {
+                  "label": "100%",
+                  "value": "default"
+                },
+                {
+                  "label": "50%",
+                  "value": "50"
+                },
+                {
+                  "label": "75%",
+                  "value": "75"
+                },
+                {
+                  "label": "110%",
+                  "value": "110"
+                },
+                {
+                  "label": "120%",
+                  "value": "120"
+                }
+              ],
+              "needs_restart": true
+            },
+            {
+              "key": "mame_cheats_enable",
+              "label": "settings_mame_cheats",
+              "type": "bool",
+              "default": "disabled",
+              "needs_restart": true
+            },
+            {
+              "key": "mame_autoloadfastforward",
+              "label": "settings_mame_load_fast_forward",
+              "type": "bool",
+              "default": "disabled"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

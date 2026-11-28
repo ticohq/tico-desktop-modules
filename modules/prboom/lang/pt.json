@@ -1,0 +1,14 @@
+{
+  "settings_prboom_complevel": "Nível de compatibilidade",
+  "settings_prboom_deadzone": "Zona morta do analógico",
+  "settings_prboom_decals": "Marcas de tiro nas paredes",
+  "settings_prboom_find_iwad": "Procurar o IWAD nas pastas acima",
+  "settings_prboom_resolution": "Resolução interna",
+  "settings_prboom_rumble": "Vibração",
+  "settings_prboom_section_controller": "Controle",
+  "settings_prboom_section_game": "Jogo",
+  "settings_prboom_section_renderer": "Renderização",
+  "settings_prboom_tab_game": "Jogo",
+  "settings_prboom_tab_video": "Vídeo",
+  "settings_prboom_threads": "Renderizar em várias threads"
+}

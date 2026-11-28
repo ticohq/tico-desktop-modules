@@ -1,0 +1,182 @@
+{
+  "core_id": "prboom",
+  "display_name": "PrBoom",
+  "config_file": "prboom.jsonc",
+  "slugs": [
+    "doom"
+  ],
+  "bool_true_value": "enabled",
+  "bool_false_value": "disabled",
+  "tabs": [
+    {
+      "name": "settings_prboom_tab_video",
+      "sections": [
+        {
+          "title": "settings_prboom_section_renderer",
+          "options": [
+            {
+              "key": "prboom-resolution",
+              "label": "settings_prboom_resolution",
+              "type": "enum",
+              "default": "320x200",
+              "choices": [
+                {
+                  "label": "320x200",
+                  "value": "320x200"
+                },
+                {
+                  "label": "640x400",
+                  "value": "640x400"
+                },
+                {
+                  "label": "960x600",
+                  "value": "960x600"
+                },
+                {
+                  "label": "1280x800",
+                  "value": "1280x800"
+                },
+                {
+                  "label": "Auto",
+                  "value": "auto"
+                }
+              ],
+              "needs_restart": true
+            },
+            {
+              "key": "prboom-render_threads",
+              "label": "settings_prboom_threads",
+              "type": "enum",
+              "default": "OFF",
+              "choices": [
+                {
+                  "label": "Off",
+                  "value": "OFF"
+                },
+                {
+                  "label": "Auto",
+                  "value": "Auto"
+                },
+                {
+                  "label": "2",
+                  "value": "2"
+                },
+                {
+                  "label": "4",
+                  "value": "4"
+                }
+              ]
+            },
+            {
+              "key": "prboom-wall_decals",
+              "label": "settings_prboom_decals",
+              "type": "bool",
+              "default": "disabled"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "settings_prboom_tab_game",
+      "sections": [
+        {
+          "title": "settings_prboom_section_game",
+          "options": [
+            {
+              "key": "prboom-complevel",
+              "label": "settings_prboom_complevel",
+              "type": "enum",
+              "default": "-1",
+              "choices": [
+                {
+                  "label": "Auto",
+                  "value": "-1"
+                },
+                {
+                  "label": "Ultimate Doom",
+                  "value": "4"
+                },
+                {
+                  "label": "Final Doom",
+                  "value": "5"
+                },
+                {
+                  "label": "Boom",
+                  "value": "9"
+                },
+                {
+                  "label": "MBF",
+                  "value": "11"
+                },
+                {
+                  "label": "PrBoom",
+                  "value": "17"
+                },
+                {
+                  "label": "MBF21",
+                  "value": "18"
+                }
+              ],
+              "needs_restart": true
+            },
+            {
+              "key": "prboom-find_recursive_on",
+              "label": "settings_prboom_find_iwad",
+              "type": "bool",
+              "default": "enabled",
+              "needs_restart": true
+            }
+          ]
+        },
+        {
+          "title": "settings_prboom_section_controller",
+          "options": [
+            {
+              "key": "prboom-analog_deadzone",
+              "label": "settings_prboom_deadzone",
+              "type": "enum",
+              "default": "15",
+              "choices": [
+                {
+                  "label": "0%",
+                  "value": "0"
+                },
+                {
+                  "label": "5%",
+                  "value": "5"
+                },
+                {
+                  "label": "10%",
+                  "value": "10"
+                },
+                {
+                  "label": "15%",
+                  "value": "15"
+                },
+                {
+                  "label": "20%",
+                  "value": "20"
+                },
+                {
+                  "label": "25%",
+                  "value": "25"
+                },
+                {
+                  "label": "30%",
+                  "value": "30"
+                }
+              ]
+            },
+            {
+              "key": "prboom-rumble",
+              "label": "settings_prboom_rumble",
+              "type": "bool",
+              "default": "disabled"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
