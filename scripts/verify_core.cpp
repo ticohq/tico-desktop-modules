@@ -49,6 +49,13 @@ static bool env_cb(unsigned cmd, void *data) {
 int main(int argc, char **argv) {
   if (argc < 2) return 2;
   g_core_path = argv[1];
+#ifdef __linux__
+  // tico links libm, so its symbols are already loaded when it opens a core.
+  // Some cores (WASM-4, PUAE) call libm without listing it in DT_NEEDED, and
+  // Ubuntu's gcc links this check with --as-needed, which leaves libm out.
+  // Load it globally first, as it is in the frontend's process.
+  dlopen("libm.so.6", RTLD_NOW | RTLD_GLOBAL);
+#endif
   void *h = dlopen(argv[1], RTLD_NOW | RTLD_LOCAL);
   if (!h) {
     std::fprintf(stderr, "dlopen failed: %s\n", dlerror());
