@@ -229,7 +229,13 @@
       "settings_patch": {
         "remove": [
           "reicast_boot_to_bios"
-        ]
+        ],
+        "options": {
+          "dc_map_a": {"default": "B"},
+          "dc_map_b": {"default": "A"},
+          "dc_map_x": {"default": "Y"},
+          "dc_map_y": {"default": "X"}
+        }
       },
       "extra_allowed_libs_linux": [
         "libgomp.so.1"
