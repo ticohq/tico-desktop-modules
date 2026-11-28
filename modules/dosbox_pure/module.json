@@ -16,17 +16,13 @@
       "extensions": [
         ".zip",
         ".dosz",
-        ".exe",
-        ".com",
-        ".bat",
         ".iso",
         ".cue",
         ".chd",
         ".img",
         ".ima",
         ".vhd",
-        ".m3u",
-        ".conf"
+        ".m3u"
       ],
       "colors": {
         "start": "828282",

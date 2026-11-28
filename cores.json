@@ -568,7 +568,7 @@
       "buildbot_name": "dosbox_pure_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/dosbox_pure",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "cemu",
