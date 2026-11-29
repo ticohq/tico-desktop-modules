@@ -53,7 +53,8 @@
       "makefile": "Makefile.libretro",
       "dylib_out": "gambatte_libretro.dylib",
       "so_out": "gambatte_libretro.so",
-      "switch_repo": "ticohq/tico-gambatte"
+      "switch_repo": "ticohq/tico-gambatte",
+      "revision": 1
     },
     {
       "id": "fceumm",
@@ -63,6 +64,7 @@
       "dylib_out": "fceumm_libretro.dylib",
       "so_out": "fceumm_libretro.so",
       "switch_repo": "ticohq/tico-fceumm",
+      "revision": 1,
       "overlay_dir": "modules/fceumm"
     },
     {
@@ -72,7 +74,8 @@
       "makefile": "Makefile",
       "dylib_out": "snes9x_libretro.dylib",
       "so_out": "snes9x_libretro.so",
-      "switch_repo": "ticohq/tico-snes9x"
+      "switch_repo": "ticohq/tico-snes9x",
+      "revision": 1
     },
     {
       "id": "mgba",
@@ -111,6 +114,7 @@
       "dylib_out": "mgba_libretro.dylib",
       "so_out": "mgba_libretro.so",
       "switch_repo": "ticohq/tico-mgba",
+      "revision": 1,
       "settings_patch": {
         "remove": [
           "mgba_gb_colors"
@@ -125,6 +129,7 @@
       "dylib_out": "genesis_plus_gx_libretro.dylib",
       "so_out": "genesis_plus_gx_libretro.so",
       "switch_repo": "ticohq/tico-genesisplusgx",
+      "revision": 1,
       "overlay_dir": "modules/genesis_plus_gx"
     },
     {
@@ -135,7 +140,8 @@
       "makefile": "Makefile.libretro",
       "dylib_out": "picodrive_libretro.dylib",
       "so_out": "picodrive_libretro.so",
-      "switch_repo": "ticohq/tico-picodrive"
+      "switch_repo": "ticohq/tico-picodrive",
+      "revision": 1
     },
     {
       "id": "stella",
@@ -151,6 +157,7 @@
       "dylib_out": "stella_libretro.dylib",
       "so_out": "stella_libretro.so",
       "switch_repo": "ticohq/tico-stella",
+      "revision": 1,
       "settings_patch": {
         "remove": [
           "stella_detect_pal60",
@@ -175,7 +182,8 @@
       "makefile": "Makefile.libretro",
       "dylib_out": "bluemsx_libretro.dylib",
       "so_out": "bluemsx_libretro.so",
-      "switch_repo": "ticohq/tico-blueMSX"
+      "switch_repo": "ticohq/tico-blueMSX",
+      "revision": 1
     },
     {
       "id": "beetle_cygne",
@@ -184,7 +192,8 @@
       "makefile": "Makefile",
       "dylib_out": "mednafen_wswan_libretro.dylib",
       "so_out": "mednafen_wswan_libretro.so",
-      "switch_repo": "ticohq/tico-beetle-cygne"
+      "switch_repo": "ticohq/tico-beetle-cygne",
+      "revision": 1
     },
     {
       "id": "beetle_vb",
@@ -193,7 +202,8 @@
       "makefile": "Makefile",
       "dylib_out": "mednafen_vb_libretro.dylib",
       "so_out": "mednafen_vb_libretro.so",
-      "switch_repo": "ticohq/tico-beetle-vb"
+      "switch_repo": "ticohq/tico-beetle-vb",
+      "revision": 1
     },
     {
       "id": "fbneo",
@@ -203,6 +213,7 @@
       "dylib_out": "fbneo_libretro.dylib",
       "so_out": "fbneo_libretro.so",
       "switch_repo": "ticohq/tico-fbneo",
+      "revision": 1,
       "settings_patch": {
         "options": {
           "fast_forward_hotkey": {"default": "StickR"}
@@ -214,6 +225,7 @@
       "source": "buildbot",
       "buildbot_name": "ppsspp_libretro",
       "switch_repo": "ticohq/tico-ppsspp",
+      "revision": 1,
       "system_files": {
         "url": "https://buildbot.libretro.com/assets/system/PPSSPP.zip",
         "root": "PPSSPP",
@@ -265,6 +277,7 @@
       "source": "buildbot",
       "buildbot_name": "flycast_libretro",
       "switch_repo": "ticohq/tico-flycast",
+      "revision": 1,
       "overlay_dir": "modules/flycast",
       "settings_patch": {
         "remove": [
@@ -311,6 +324,7 @@
       "source": "buildbot",
       "buildbot_name": "mupen64plus_next_libretro",
       "switch_repo": "ticohq/tico-mupen64plus",
+      "revision": 1,
       "overlay_dir": "modules/mupen64plus",
       "settings_patch": {
         "remove": [
@@ -340,6 +354,7 @@
       "source": "buildbot",
       "buildbot_name": "dolphin_libretro",
       "switch_repo": "ticohq/tico-dolphin",
+      "revision": 1,
       "system_overrides": {
         "gc": {
           "menu": null
@@ -468,6 +483,7 @@
       "buildbot_name": "swanstation_libretro",
       "platforms": ["linux-x64"],
       "switch_repo": "ticohq/tico-duckstation",
+      "revision": 1,
       "overlay_dir": "modules/swanstation",
       "module_overrides": {
         "id": "swanstation",
@@ -483,6 +499,7 @@
       "buildbot_name": "melondsds_libretro",
       "platforms": ["linux-x64"],
       "switch_repo": "ticohq/tico-drasticDS",
+      "revision": 1,
       "overlay_dir": "modules/melondsds",
       "module_overrides": {
         "id": "melondsds",
@@ -508,6 +525,7 @@
       "buildbot_name": "azahar_libretro",
       "platforms": ["linux-x64"],
       "switch_repo": "ticohq/tico-azahar",
+      "revision": 1,
       "overlay_dir": "modules/azahar",
       "module_overrides": {
         "settings": "settings.json",
@@ -525,6 +543,7 @@
       "buildbot_name": "yabasanshiro_libretro",
       "platforms": ["linux-x64"],
       "switch_repo": "ticohq/tico-yabasanshiro",
+      "revision": 1,
       "overlay_dir": "modules/yabasanshiro",
       "module_overrides": {
         "settings": "settings.json",
@@ -557,6 +576,7 @@
       "buildbot_name": "pcsx2_libretro",
       "platforms": ["linux-x64"],
       "switch_repo": "ticohq/tico-NetherSX2",
+      "revision": 1,
       "overlay_dir": "modules/pcsx2",
       "module_overrides": {
         "id": "pcsx2",
@@ -714,6 +734,7 @@
       "buildbot_name": "mame_libretro",
       "platforms": ["linux-x64"],
       "switch_repo": "ticohq/tico-fbneo",
+      "revision": 1,
       "remove_files": ["assets"],
       "overlay_dir": "modules/mame",
       "module_overrides": {

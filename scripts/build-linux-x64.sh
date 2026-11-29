@@ -479,6 +479,8 @@ for core in cfg["cores"]:
     else:
         # Fetch Switch module template directly from GitHub Releases
         version, template_url = fetch_template_info(core["switch_repo"])
+        if core.get("revision"):
+            version = f"{version}.{core['revision']}"
         zpath = work / "templates" / f"{cid}.zip"
         if not zpath.exists():
             req = urllib.request.Request(template_url, headers={"User-Agent": "tico-desktop-modules/1.0"})

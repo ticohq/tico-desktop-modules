@@ -77,6 +77,9 @@ console as its template (`switch_repo`) and adds, in `cores.json`:
   at the top of `cores.json` applies to every module and drops the Switch's
   launch fields.
 - `system_overrides` — keys set on one console of `module.json`, by its slug.
+- `revision` — a number added to the template's version (`3.0.2` becomes
+  `3.0.2.1`). Raise it when the module changes here and the template does not:
+  the Store only offers an update when the version differs.
 
 ## Modules Written Here (No Switch Module)
 
