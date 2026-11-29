@@ -16,7 +16,34 @@
       "ppsspp_lsfg",
       "ppsspp_lsfg_flow_scale",
       "ppsspp_lsfg_performance_mode"
-    ]
+    ],
+    "rename_tabs": {
+      "settings_beetle_cygne_tab_display": "settings_beetle_cygne_section_fast_forward",
+      "settings_beetle_vb_tab_display": "settings_beetle_vb_section_fast_forward",
+      "settings_bluemsx_tab_display": "settings_bluemsx_section_fast_forward",
+      "settings_fbneo_tab_display": "settings_fbneo_section_fast_forward",
+      "settings_fceumm_tab_display": "settings_fceumm_section_fast_forward",
+      "settings_gambatte_tab_display": "settings_gambatte_section_fast_forward",
+      "settings_genesis_plus_gx_tab_display": "settings_genesis_plus_gx_section_fast_forward",
+      "settings_mgba_tab_display": "settings_mgba_section_fast_forward",
+      "settings_mupen64plus_tab_display": "settings_mupen64plus_section_fast_forward",
+      "settings_picodrive_tab_display": "settings_picodrive_section_fast_forward",
+      "settings_snes9x_tab_display": "settings_snes9x_section_fast_forward",
+      "settings_stella_tab_display": "settings_stella_section_fast_forward"
+    },
+    "merge_tabs": {
+      "settings_fbneo_tab_input": "settings_fbneo_tab_controls",
+      "settings_fceumm_tab_input": "settings_fceumm_tab_controls",
+      "settings_gambatte_tab_input": "settings_gambatte_tab_controls",
+      "settings_mgba_tab_input": "settings_mgba_tab_controls",
+      "settings_stella_tab_input": "settings_stella_tab_controls"
+    }
+  },
+  "module_overrides": {
+    "nro": null,
+    "launch": null,
+    "profiles": null,
+    "profile_key": null
   },
   "cores": [
     {
@@ -35,7 +62,8 @@
       "makefile": "Makefile.libretro",
       "dylib_out": "fceumm_libretro.dylib",
       "so_out": "fceumm_libretro.so",
-      "switch_repo": "ticohq/tico-fceumm"
+      "switch_repo": "ticohq/tico-fceumm",
+      "overlay_dir": "modules/fceumm"
     },
     {
       "id": "snes9x",
@@ -82,7 +110,12 @@
       ],
       "dylib_out": "mgba_libretro.dylib",
       "so_out": "mgba_libretro.so",
-      "switch_repo": "ticohq/tico-mgba"
+      "switch_repo": "ticohq/tico-mgba",
+      "settings_patch": {
+        "remove": [
+          "mgba_gb_colors"
+        ]
+      }
     },
     {
       "id": "genesis_plus_gx",
@@ -91,7 +124,8 @@
       "makefile": "Makefile.libretro",
       "dylib_out": "genesis_plus_gx_libretro.dylib",
       "so_out": "genesis_plus_gx_libretro.so",
-      "switch_repo": "ticohq/tico-genesisplusgx"
+      "switch_repo": "ticohq/tico-genesisplusgx",
+      "overlay_dir": "modules/genesis_plus_gx"
     },
     {
       "id": "picodrive",
@@ -168,7 +202,12 @@
       "makefile": "Makefile",
       "dylib_out": "fbneo_libretro.dylib",
       "so_out": "fbneo_libretro.so",
-      "switch_repo": "ticohq/tico-fbneo"
+      "switch_repo": "ticohq/tico-fbneo",
+      "settings_patch": {
+        "options": {
+          "fast_forward_hotkey": {"default": "StickR"}
+        }
+      }
     },
     {
       "id": "ppsspp",
@@ -226,6 +265,7 @@
       "source": "buildbot",
       "buildbot_name": "flycast_libretro",
       "switch_repo": "ticohq/tico-flycast",
+      "overlay_dir": "modules/flycast",
       "settings_patch": {
         "remove": [
           "reicast_boot_to_bios"
@@ -234,7 +274,32 @@
           "dc_map_a": {"default": "B"},
           "dc_map_b": {"default": "A"},
           "dc_map_x": {"default": "Y"},
-          "dc_map_y": {"default": "X"}
+          "dc_map_y": {"default": "X"},
+          "arcade_map_start": {"label": "settings_flycast_arcade_start"},
+          "reicast_vmu1_screen_display": {"label": "settings_flycast_vmu1_display"},
+          "reicast_vmu1_screen_position": {"label": "settings_flycast_vmu1_position"},
+          "reicast_vmu1_screen_size_mult": {"label": "settings_flycast_vmu1_size"},
+          "reicast_vmu1_pixel_on_color": {"label": "settings_flycast_vmu1_pixel_on_color"},
+          "reicast_vmu1_pixel_off_color": {"label": "settings_flycast_vmu1_pixel_off_color"},
+          "reicast_vmu1_screen_opacity": {"label": "settings_flycast_vmu1_opacity"},
+          "reicast_vmu2_screen_display": {"label": "settings_flycast_vmu2_display"},
+          "reicast_vmu2_screen_position": {"label": "settings_flycast_vmu2_position"},
+          "reicast_vmu2_screen_size_mult": {"label": "settings_flycast_vmu2_size"},
+          "reicast_vmu2_pixel_on_color": {"label": "settings_flycast_vmu2_pixel_on_color"},
+          "reicast_vmu2_pixel_off_color": {"label": "settings_flycast_vmu2_pixel_off_color"},
+          "reicast_vmu2_screen_opacity": {"label": "settings_flycast_vmu2_opacity"},
+          "reicast_vmu3_screen_display": {"label": "settings_flycast_vmu3_display"},
+          "reicast_vmu3_screen_position": {"label": "settings_flycast_vmu3_position"},
+          "reicast_vmu3_screen_size_mult": {"label": "settings_flycast_vmu3_size"},
+          "reicast_vmu3_pixel_on_color": {"label": "settings_flycast_vmu3_pixel_on_color"},
+          "reicast_vmu3_pixel_off_color": {"label": "settings_flycast_vmu3_pixel_off_color"},
+          "reicast_vmu3_screen_opacity": {"label": "settings_flycast_vmu3_opacity"},
+          "reicast_vmu4_screen_display": {"label": "settings_flycast_vmu4_display"},
+          "reicast_vmu4_screen_position": {"label": "settings_flycast_vmu4_position"},
+          "reicast_vmu4_screen_size_mult": {"label": "settings_flycast_vmu4_size"},
+          "reicast_vmu4_pixel_on_color": {"label": "settings_flycast_vmu4_pixel_on_color"},
+          "reicast_vmu4_pixel_off_color": {"label": "settings_flycast_vmu4_pixel_off_color"},
+          "reicast_vmu4_screen_opacity": {"label": "settings_flycast_vmu4_opacity"}
         }
       },
       "extra_allowed_libs_linux": [
@@ -246,6 +311,7 @@
       "source": "buildbot",
       "buildbot_name": "mupen64plus_next_libretro",
       "switch_repo": "ticohq/tico-mupen64plus",
+      "overlay_dir": "modules/mupen64plus",
       "settings_patch": {
         "remove": [
           "mupen64plus-parallel-rsp-hle-audio",
@@ -274,6 +340,14 @@
       "source": "buildbot",
       "buildbot_name": "dolphin_libretro",
       "switch_repo": "ticohq/tico-dolphin",
+      "system_overrides": {
+        "gc": {
+          "menu": null
+        },
+        "wii": {
+          "menu": null
+        }
+      },
       "system_files": {
         "url": "https://buildbot.libretro.com/assets/system/Dolphin.zip",
         "root": "dolphin-emu",
@@ -398,8 +472,6 @@
       "module_overrides": {
         "id": "swanstation",
         "name": "SwanStation",
-        "nro": null,
-        "launch": null,
         "settings": "settings.json",
         "config_file": "swanstation.jsonc",
         "system_dir": "swanstation"
@@ -415,8 +487,6 @@
       "module_overrides": {
         "id": "melondsds",
         "name": "melonDS DS",
-        "nro": null,
-        "launch": null,
         "settings": "settings.json",
         "config_file": "melondsds.jsonc",
         "system_dir": "melondsds",
@@ -440,8 +510,6 @@
       "switch_repo": "ticohq/tico-azahar",
       "overlay_dir": "modules/azahar",
       "module_overrides": {
-        "nro": null,
-        "launch": null,
         "settings": "settings.json",
         "bool_true_value": "enabled",
         "bool_false_value": "disabled",
@@ -459,8 +527,6 @@
       "switch_repo": "ticohq/tico-yabasanshiro",
       "overlay_dir": "modules/yabasanshiro",
       "module_overrides": {
-        "nro": null,
-        "launch": null,
         "settings": "settings.json",
         "achievements": false,
         "bool_true_value": "enabled",
@@ -495,8 +561,6 @@
       "module_overrides": {
         "id": "pcsx2",
         "name": "ParaLLEl PS2",
-        "nro": null,
-        "launch": null,
         "settings": "settings.json",
         "config_file": "pcsx2.jsonc",
         "system_dir": "pcsx2",
@@ -517,7 +581,7 @@
       "buildbot_name": "mednafen_pce_fast_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/beetle_pce_fast",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "beetle_ngp",
@@ -525,7 +589,7 @@
       "buildbot_name": "mednafen_ngp_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/beetle_ngp",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "handy",
@@ -533,7 +597,7 @@
       "buildbot_name": "handy_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/handy",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "prosystem",
@@ -541,7 +605,7 @@
       "buildbot_name": "prosystem_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/prosystem",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "pokemini",
@@ -549,7 +613,7 @@
       "buildbot_name": "pokemini_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/pokemini",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "neocd",
@@ -557,7 +621,7 @@
       "buildbot_name": "neocd_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/neocd",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "extra_allowed_libs_linux": [
         "libmvec.so.1"
       ]
@@ -568,7 +632,7 @@
       "buildbot_name": "dosbox_pure_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/dosbox_pure",
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "id": "cemu",
@@ -576,7 +640,7 @@
       "buildbot_name": "cemu_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/cemu",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "extra_allowed_libs_linux": [
         "libudev.so.1",
         "libEGL.so.1"
@@ -588,7 +652,7 @@
       "buildbot_name": "vita3k_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/vita3k",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "extra_allowed_libs_linux": [
         "libz.so.1",
         "libssl.so.3",
@@ -603,7 +667,7 @@
       "buildbot_name": "rpcs3_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/rpcs3",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "extra_allowed_libs_linux": [
         "libOpenGL.so.0",
         "libEGL.so.1",
@@ -620,7 +684,7 @@
       "buildbot_name": "xemu_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/xemu",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "extra_allowed_libs_linux": [
         "libepoxy.so.0",
         "libz.so.1",
@@ -636,7 +700,7 @@
       "buildbot_name": "xenia_edge_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/xenia_edge",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "extra_allowed_libs_linux": [
         "liblz4.so.1",
         "libfontconfig.so.1"
@@ -650,12 +714,11 @@
       "buildbot_name": "mame_libretro",
       "platforms": ["linux-x64"],
       "switch_repo": "ticohq/tico-fbneo",
+      "remove_files": ["assets"],
       "overlay_dir": "modules/mame",
       "module_overrides": {
         "id": "mame",
         "name": "MAME",
-        "nro": null,
-        "launch": null,
         "settings": "settings.json",
         "config_file": "mame.jsonc",
         "system_dir": "mame",
@@ -701,7 +764,7 @@
       "buildbot_name": "prboom_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/prboom",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "system_files": {
         "url": "https://buildbot.libretro.com/assets/system/PrBoom.zip",
         "must_contain": ["prboom.wad"]
@@ -713,7 +776,7 @@
       "buildbot_name": "tic80_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/tic80",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "wasm4",
@@ -737,7 +800,7 @@
       "buildbot_name": "scummvm_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/scummvm",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "system_files": {
         "url": "https://buildbot.libretro.com/assets/system/ScummVM.zip",
         "root": "scummvm",
@@ -750,7 +813,7 @@
       "buildbot_name": "puae_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/puae",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "vice_x64sc",
@@ -758,7 +821,7 @@
       "buildbot_name": "vice_x64sc_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/vice_x64sc",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "fuse",
@@ -766,7 +829,7 @@
       "buildbot_name": "fuse_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/fuse",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "doukutsu_rs",
@@ -774,7 +837,7 @@
       "buildbot_name": "doukutsu_rs_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/doukutsu_rs",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "easyrpg",
@@ -790,7 +853,7 @@
       "buildbot_name": "freeintv_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/freeintv",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "vecx",
@@ -798,7 +861,7 @@
       "buildbot_name": "vecx_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/vecx",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "extra_allowed_libs_linux": [
         "libGL.so.1"
       ]
@@ -809,7 +872,7 @@
       "buildbot_name": "o2em_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/o2em",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "a5200",
@@ -817,7 +880,7 @@
       "buildbot_name": "a5200_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/a5200",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "beetle_pcfx",
@@ -825,7 +888,7 @@
       "buildbot_name": "mednafen_pcfx_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/beetle_pcfx",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "freechaf",
@@ -833,7 +896,7 @@
       "buildbot_name": "freechaf_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/freechaf",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "potator",
@@ -841,7 +904,7 @@
       "buildbot_name": "potator_libretro",
       "platforms": ["linux-x64"],
       "module_dir": "modules/potator",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "sameduck",

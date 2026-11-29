@@ -679,12 +679,7 @@
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "name": "settings_duckstation_tab_display",
-      "sections": [
+        },
         {
           "title": "settings_duckstation_section_display",
           "options": [
@@ -724,6 +719,10 @@
               "type": "enum",
               "default": "Libretro",
               "choices": [
+                {
+                  "label": "Libretro (Default)",
+                  "value": "Libretro"
+                },
                 {
                   "label": "No Memory Card",
                   "value": "None"
@@ -819,7 +818,7 @@
           "options": [
             {
               "key": "swanstation_Controller1_VibrationBias",
-              "label": "settings_duckstation_vibration_bias",
+              "label": "settings_swanstation_controller_1_vibration_bias",
               "type": "enum",
               "default": "8",
               "choices": [
@@ -847,13 +846,13 @@
             },
             {
               "key": "swanstation_Controller1_ForceAnalog",
-              "label": "settings_duckstation_force_analog_mode",
+              "label": "settings_swanstation_controller_1_force_analog_mode",
               "type": "bool",
               "default": "false"
             },
             {
               "key": "swanstation_Controller1_AnalogDPadInDigitalMode",
-              "label": "settings_duckstation_analog_d_pad_digital",
+              "label": "settings_swanstation_controller_1_analog_d_pad_digital",
               "type": "bool",
               "default": "true"
             }
@@ -864,7 +863,7 @@
           "options": [
             {
               "key": "swanstation_Controller2_VibrationBias",
-              "label": "settings_duckstation_vibration_bias",
+              "label": "settings_swanstation_controller_2_vibration_bias",
               "type": "enum",
               "default": "8",
               "choices": [
@@ -892,13 +891,13 @@
             },
             {
               "key": "swanstation_Controller2_ForceAnalog",
-              "label": "settings_duckstation_force_analog_mode",
+              "label": "settings_swanstation_controller_2_force_analog_mode",
               "type": "bool",
               "default": "false"
             },
             {
               "key": "swanstation_Controller2_AnalogDPadInDigitalMode",
-              "label": "settings_duckstation_analog_d_pad_digital",
+              "label": "settings_swanstation_controller_2_analog_d_pad_digital",
               "type": "bool",
               "default": "true"
             }

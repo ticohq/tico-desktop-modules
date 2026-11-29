@@ -1,5 +1,5 @@
 {
-  "core_id": "mednafen_pcfx",
+  "core_id": "beetle_pcfx",
   "display_name": "Beetle PC-FX",
   "config_file": "beetle_pcfx.jsonc",
   "slugs": [
