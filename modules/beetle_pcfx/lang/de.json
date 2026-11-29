@@ -1,0 +1,11 @@
+{
+  "settings_pcfx_cdcache": "CD-Abbild im RAM zwischenspeichern",
+  "settings_pcfx_chroma": "Chroma glätten (Rainbow)",
+  "settings_pcfx_clicks": "Knackser beim Kanal-Reset unterdrücken",
+  "settings_pcfx_dotclock": "Breite bei hohem Pixeltakt",
+  "settings_pcfx_mouse": "Mausempfindlichkeit",
+  "settings_pcfx_nospritelimit": "Kein Sprite-Limit",
+  "settings_pcfx_section_system": "System",
+  "settings_pcfx_section_video": "Video",
+  "settings_pcfx_tab_main": "PC-FX"
+}

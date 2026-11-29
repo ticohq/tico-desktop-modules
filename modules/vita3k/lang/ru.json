@@ -1,0 +1,22 @@
+{
+  "settings_vita3k_anisotropic": "Анизотропная фильтрация",
+  "settings_vita3k_async_pipeline": "Асинхронная компиляция конвейеров (Vulkan)",
+  "settings_vita3k_confirm_button": "Кнопка подтверждения",
+  "settings_vita3k_cpu_opt": "Оптимизации процессора",
+  "settings_vita3k_disable_surface_sync": "Отключить синхронизацию поверхностей",
+  "settings_vita3k_fps_hack": "Хак FPS (с 30 до 60)",
+  "settings_vita3k_high_accuracy": "Высокоточный рендеринг (Vulkan)",
+  "settings_vita3k_language": "Язык системы",
+  "settings_vita3k_ngs": "Аудиодвижок NGS",
+  "settings_vita3k_pkg_mode": "Как запускаются игры",
+  "settings_vita3k_psn_signed_in": "Вход в PSN выполнен",
+  "settings_vita3k_pstv_mode": "Режим PS TV",
+  "settings_vita3k_renderer": "Рендерер",
+  "settings_vita3k_resolution": "Внутреннее разрешение",
+  "settings_vita3k_section_console": "Консоль",
+  "settings_vita3k_section_games": "Игры",
+  "settings_vita3k_section_performance": "Производительность",
+  "settings_vita3k_section_renderer": "Рендерер",
+  "settings_vita3k_tab_system": "Система",
+  "settings_vita3k_tab_video": "Видео"
+}

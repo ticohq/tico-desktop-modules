@@ -1,0 +1,14 @@
+{
+  "settings_prboom_complevel": "互換性レベル",
+  "settings_prboom_deadzone": "スティックのデッドゾーン",
+  "settings_prboom_decals": "壁の弾痕",
+  "settings_prboom_find_iwad": "親フォルダーからIWADを探す",
+  "settings_prboom_resolution": "内部解像度",
+  "settings_prboom_rumble": "振動",
+  "settings_prboom_section_controller": "コントローラー",
+  "settings_prboom_section_game": "ゲーム",
+  "settings_prboom_section_renderer": "レンダラー",
+  "settings_prboom_tab_game": "ゲーム",
+  "settings_prboom_tab_video": "映像",
+  "settings_prboom_threads": "マルチスレッドレンダリング"
+}

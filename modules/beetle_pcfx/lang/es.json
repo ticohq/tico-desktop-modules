@@ -1,0 +1,11 @@
+{
+  "settings_pcfx_cdcache": "Cargar el CD en la RAM",
+  "settings_pcfx_chroma": "Suavizar el croma (Rainbow)",
+  "settings_pcfx_clicks": "Suprimir los chasquidos de audio",
+  "settings_pcfx_dotclock": "Anchura con dot clock alto",
+  "settings_pcfx_mouse": "Sensibilidad del ratón",
+  "settings_pcfx_nospritelimit": "Sin límite de sprites",
+  "settings_pcfx_section_system": "Sistema",
+  "settings_pcfx_section_video": "Vídeo",
+  "settings_pcfx_tab_main": "PC-FX"
+}

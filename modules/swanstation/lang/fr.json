@@ -1,0 +1,8 @@
+{
+  "settings_swanstation_controller_1_vibration_bias": "Manette 1 : Intensité des vibrations",
+  "settings_swanstation_controller_1_force_analog_mode": "Manette 1 : Forcer le Mode Analogique",
+  "settings_swanstation_controller_1_analog_d_pad_digital": "Manette 1 : D-Pad Analogique (Digital)",
+  "settings_swanstation_controller_2_vibration_bias": "Manette 2 : Intensité des vibrations",
+  "settings_swanstation_controller_2_force_analog_mode": "Manette 2 : Forcer le Mode Analogique",
+  "settings_swanstation_controller_2_analog_d_pad_digital": "Manette 2 : D-Pad Analogique (Digital)"
+}

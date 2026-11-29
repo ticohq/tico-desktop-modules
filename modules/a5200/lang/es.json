@@ -1,0 +1,14 @@
+{
+  "settings_a5200_analog_device": "Entrada analógica",
+  "settings_a5200_analog_response": "Respuesta del stick",
+  "settings_a5200_bios": "BIOS",
+  "settings_a5200_blending": "Mezcla de fotogramas",
+  "settings_a5200_deadzone": "Zona muerta del stick",
+  "settings_a5200_input_hack": "Ajustes del mando",
+  "settings_a5200_pause_reset": "Pausa actúa como reinicio",
+  "settings_a5200_pokey": "Sonido POKEY de alta fidelidad",
+  "settings_a5200_section_input": "Controles",
+  "settings_a5200_section_system": "Sistema",
+  "settings_a5200_section_video": "Vídeo",
+  "settings_a5200_tab_main": "Atari 5200"
+}

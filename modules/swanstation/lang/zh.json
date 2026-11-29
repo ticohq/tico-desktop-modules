@@ -1,0 +1,8 @@
+{
+  "settings_swanstation_controller_1_vibration_bias": "手柄 1：震动偏置",
+  "settings_swanstation_controller_1_force_analog_mode": "手柄 1：强制模拟模式",
+  "settings_swanstation_controller_1_analog_d_pad_digital": "手柄 1：模拟十字键（数字）",
+  "settings_swanstation_controller_2_vibration_bias": "手柄 2：震动偏置",
+  "settings_swanstation_controller_2_force_analog_mode": "手柄 2：强制模拟模式",
+  "settings_swanstation_controller_2_analog_d_pad_digital": "手柄 2：模拟十字键（数字）"
+}

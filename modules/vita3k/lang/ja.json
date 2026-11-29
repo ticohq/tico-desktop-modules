@@ -1,0 +1,22 @@
+{
+  "settings_vita3k_anisotropic": "異方性フィルタリング",
+  "settings_vita3k_async_pipeline": "パイプラインの非同期コンパイル（Vulkan）",
+  "settings_vita3k_confirm_button": "決定ボタン",
+  "settings_vita3k_cpu_opt": "CPUの最適化",
+  "settings_vita3k_disable_surface_sync": "サーフェス同期を無効にする",
+  "settings_vita3k_fps_hack": "FPSハック（30→60）",
+  "settings_vita3k_high_accuracy": "高精度レンダリング（Vulkan）",
+  "settings_vita3k_language": "本体の言語",
+  "settings_vita3k_ngs": "NGSオーディオエンジン",
+  "settings_vita3k_pkg_mode": "ゲームの実行方法",
+  "settings_vita3k_psn_signed_in": "PSNにサインイン済み",
+  "settings_vita3k_pstv_mode": "PS TVモード",
+  "settings_vita3k_renderer": "レンダラー",
+  "settings_vita3k_resolution": "内部解像度",
+  "settings_vita3k_section_console": "本体",
+  "settings_vita3k_section_games": "ゲーム",
+  "settings_vita3k_section_performance": "パフォーマンス",
+  "settings_vita3k_section_renderer": "レンダラー",
+  "settings_vita3k_tab_system": "システム",
+  "settings_vita3k_tab_video": "映像"
+}

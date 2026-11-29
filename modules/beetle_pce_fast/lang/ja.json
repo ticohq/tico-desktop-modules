@@ -1,0 +1,20 @@
+{
+  "settings_pcefast_cdbios": "CD BIOS（システムカード）",
+  "settings_pcefast_cdimagecache": "CDイメージをメモリに読み込む",
+  "settings_pcefast_cdspeed": "CDの速度",
+  "settings_pcefast_disable_softreset": "ソフトリセットを無効にする（Run + Select）",
+  "settings_pcefast_frameskip": "フレームスキップ",
+  "settings_pcefast_joypad_p1": "プレイヤー1のコントローラー",
+  "settings_pcefast_joypad_p2": "プレイヤー2のコントローラー",
+  "settings_pcefast_nospritelimit": "スプライト制限なし",
+  "settings_pcefast_ocmultiplier": "CPUオーバークロック",
+  "settings_pcefast_palette": "カラーパレット",
+  "settings_pcefast_section_cd": "CDゲーム",
+  "settings_pcefast_section_controllers": "コントローラー",
+  "settings_pcefast_section_display": "表示",
+  "settings_pcefast_section_performance": "パフォーマンス",
+  "settings_pcefast_tab_cd": "CD",
+  "settings_pcefast_tab_input": "入力",
+  "settings_pcefast_tab_video": "映像",
+  "settings_pcefast_turbo_toggling": "連射の切り替え"
+}

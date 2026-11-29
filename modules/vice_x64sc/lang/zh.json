@@ -1,0 +1,22 @@
+{
+  "settings_vice_aspect": "像素宽高比",
+  "settings_vice_autostart": "自动启动",
+  "settings_vice_buttons": "正面按键",
+  "settings_vice_crop": "裁剪边框",
+  "settings_vice_drive_sound": "驱动器声音",
+  "settings_vice_joyport": "摇杆端口",
+  "settings_vice_load_warp": "加速载入",
+  "settings_vice_model": "C64 型号",
+  "settings_vice_mouse_speed": "鼠标速度",
+  "settings_vice_palette": "色板",
+  "settings_vice_section_input": "手柄",
+  "settings_vice_section_media": "磁盘和磁带",
+  "settings_vice_section_model": "型号",
+  "settings_vice_section_video": "视频",
+  "settings_vice_sid_model": "SID 芯片",
+  "settings_vice_tab_input": "控制",
+  "settings_vice_tab_system": "系统",
+  "settings_vice_tab_video": "视频",
+  "settings_vice_true_drive": "真实驱动器模拟",
+  "settings_vice_vkbd_transparency": "虚拟键盘透明度"
+}

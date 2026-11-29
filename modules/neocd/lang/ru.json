@@ -1,0 +1,15 @@
+{
+  "settings_neocd_aspect_ratio": "Соотношение сторон",
+  "settings_neocd_cdspeedhack": "Ускорение CD",
+  "settings_neocd_loadskip": "Пропускать загрузку с CD",
+  "settings_neocd_overclock": "Разгон CPU",
+  "settings_neocd_overscan": "Маска горизонтального оверскана",
+  "settings_neocd_per_game_saves": "Карта памяти для каждой игры",
+  "settings_neocd_region": "Регион консоли",
+  "settings_neocd_section_display": "Экран",
+  "settings_neocd_section_loading": "Загрузка с CD",
+  "settings_neocd_section_performance": "Производительность",
+  "settings_neocd_section_system": "Консоль",
+  "settings_neocd_tab_system": "Система",
+  "settings_neocd_tab_video": "Видео"
+}

@@ -1,0 +1,15 @@
+{
+  "settings_scummvm_analog_response": "Réponse du stick",
+  "settings_scummvm_cursor_accel": "Durée d'accélération du curseur",
+  "settings_scummvm_cursor_speed": "Vitesse du curseur",
+  "settings_scummvm_deadzone": "Zone morte du stick",
+  "settings_scummvm_fine_control": "Vitesse du contrôle précis",
+  "settings_scummvm_framerate": "Limite d'images par seconde",
+  "settings_scummvm_gui_aspect": "Rapport d'aspect du menu",
+  "settings_scummvm_gui_res": "Résolution du menu",
+  "settings_scummvm_hw_accel": "Accélération matérielle",
+  "settings_scummvm_section_gamepad": "Manette comme souris",
+  "settings_scummvm_section_video": "Vidéo",
+  "settings_scummvm_tab_cursor": "Curseur",
+  "settings_scummvm_tab_video": "Vidéo"
+}

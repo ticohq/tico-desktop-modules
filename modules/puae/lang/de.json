@@ -1,0 +1,22 @@
+{
+  "settings_puae_cd32pad": "CD32-Pad-Tasten",
+  "settings_puae_crop": "Ränder abschneiden",
+  "settings_puae_floppy_sound": "Geräusch des Diskettenlaufwerks",
+  "settings_puae_floppy_speed": "Diskettengeschwindigkeit",
+  "settings_puae_joyport": "Controller dient als",
+  "settings_puae_load_fast_forward": "Ladevorgang beschleunigen",
+  "settings_puae_model": "Amiga-Modell",
+  "settings_puae_mouse_speed": "Mausgeschwindigkeit",
+  "settings_puae_resolution": "Auflösung",
+  "settings_puae_section_audio": "Ton",
+  "settings_puae_section_input": "Controller",
+  "settings_puae_section_media": "Disketten",
+  "settings_puae_section_model": "Modell",
+  "settings_puae_section_video": "Video",
+  "settings_puae_tab_input": "Steuerung",
+  "settings_puae_tab_system": "System",
+  "settings_puae_tab_video": "Video",
+  "settings_puae_video_standard": "Videonorm",
+  "settings_puae_vkbd_transparency": "Transparenz der virtuellen Tastatur",
+  "settings_puae_whdload": "WHDLoad-Unterstützung"
+}

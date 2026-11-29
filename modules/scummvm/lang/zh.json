@@ -1,0 +1,15 @@
+{
+  "settings_scummvm_analog_response": "摇杆响应",
+  "settings_scummvm_cursor_accel": "光标加速时间",
+  "settings_scummvm_cursor_speed": "光标速度",
+  "settings_scummvm_deadzone": "摇杆死区",
+  "settings_scummvm_fine_control": "精细控制速度",
+  "settings_scummvm_framerate": "帧率上限",
+  "settings_scummvm_gui_aspect": "菜单宽高比",
+  "settings_scummvm_gui_res": "菜单分辨率",
+  "settings_scummvm_hw_accel": "硬件加速",
+  "settings_scummvm_section_gamepad": "手柄作为鼠标",
+  "settings_scummvm_section_video": "视频",
+  "settings_scummvm_tab_cursor": "光标",
+  "settings_scummvm_tab_video": "视频"
+}

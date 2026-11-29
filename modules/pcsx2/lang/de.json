@@ -1,0 +1,22 @@
+{
+  "settings_pcsx2_analog_mode": "Im Analogmodus starten",
+  "settings_pcsx2_enable_cheats": "Cheats aktivieren",
+  "settings_pcsx2_fastcdvd": "Schneller CD/DVD-Zugriff",
+  "settings_pcsx2_multitap": "Multitap",
+  "settings_nethersx2_section_graphics": "Grafik",
+  "settings_nethersx2_emucore_gs_upscale_multiplier": "Auflösungsskalierung",
+  "settings_nethersx2_emucore_enablewidescreenpatches": "Breitbild-Patch",
+  "settings_nethersx2_emucore_enablenointerlacingpatches": "Patch ohne Interlacing",
+  "settings_nethersx2_section_enhancements": "Verbesserungen",
+  "settings_nethersx2_emucore_gs_filter": "Texturfilterung",
+  "settings_nethersx2_emucore_gs_maxanisotropy": "Anisotrop",
+  "settings_nethersx2_emucore_gs_accurate_blending_unit": "Mischgenauigkeit",
+  "settings_nethersx2_emucore_gs_pcrtc_antiblur": "Anti-Unschärfe",
+  "settings_nethersx2_wrapper_fastboot": "Schnellstart",
+  "settings_nethersx2_emucore_speedhacks_eecyclerate": "EE-Taktrate",
+  "settings_nethersx2_emucore_speedhacks_eecycleskip": "EE-Takte überspringen",
+  "settings_nethersx2_emucore_speedhacks_vuthread": "MTVU (VU in eigenem Thread)",
+  "settings_nethersx2_emucore_speedhacks_vu1instant": "Sofortiges VU1",
+  "settings_nethersx2_tab_controls": "Steuerung",
+  "settings_nethersx2_wrapper_pad1_deadzone": "Stick-Totzone (%)"
+}

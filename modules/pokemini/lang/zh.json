@@ -1,0 +1,14 @@
+{
+  "settings_pokemini_60hz": "60 Hz 模式",
+  "settings_pokemini_lcdfilter": "LCD 滤镜",
+  "settings_pokemini_lcdmode": "LCD 模式",
+  "settings_pokemini_palette": "调色板",
+  "settings_pokemini_piezo": "压电扬声器滤波",
+  "settings_pokemini_rumble": "手柄震动",
+  "settings_pokemini_screen_shake": "屏幕抖动",
+  "settings_pokemini_section_feedback": "震动和声音",
+  "settings_pokemini_section_screen": "画面",
+  "settings_pokemini_tab_feedback": "震动和声音",
+  "settings_pokemini_tab_video": "视频",
+  "settings_pokemini_video_scale": "视频缩放"
+}

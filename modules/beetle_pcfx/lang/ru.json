@@ -1,0 +1,11 @@
+{
+  "settings_pcfx_cdcache": "Кэшировать образ CD в ОЗУ",
+  "settings_pcfx_chroma": "Сглаживание цветности (Rainbow)",
+  "settings_pcfx_clicks": "Подавлять щелчки при сбросе каналов",
+  "settings_pcfx_dotclock": "Ширина при высокой частоте пикселей",
+  "settings_pcfx_mouse": "Чувствительность мыши",
+  "settings_pcfx_nospritelimit": "Без лимита спрайтов",
+  "settings_pcfx_section_system": "Система",
+  "settings_pcfx_section_video": "Видео",
+  "settings_pcfx_tab_main": "PC-FX"
+}

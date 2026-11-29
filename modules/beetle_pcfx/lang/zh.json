@@ -1,0 +1,11 @@
+{
+  "settings_pcfx_cdcache": "将 CD 镜像缓存到内存",
+  "settings_pcfx_chroma": "平滑色度（Rainbow）",
+  "settings_pcfx_clicks": "抑制声道复位爆音",
+  "settings_pcfx_dotclock": "高点时钟宽度",
+  "settings_pcfx_mouse": "鼠标灵敏度",
+  "settings_pcfx_nospritelimit": "无精灵数量限制",
+  "settings_pcfx_section_system": "系统",
+  "settings_pcfx_section_video": "视频",
+  "settings_pcfx_tab_main": "PC-FX"
+}

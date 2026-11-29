@@ -1,0 +1,11 @@
+{
+  "settings_tic80_crop_border": "Rand abschneiden",
+  "settings_tic80_cursor": "Mauszeiger",
+  "settings_tic80_deadzone": "Stick-Totzone",
+  "settings_tic80_pointer_device": "Zeigersteuerung",
+  "settings_tic80_pointer_speed": "Zeigergeschwindigkeit",
+  "settings_tic80_section_controller": "Controller",
+  "settings_tic80_section_pointer": "Zeiger",
+  "settings_tic80_section_screen": "Bild",
+  "settings_tic80_tab_main": "TIC-80"
+}

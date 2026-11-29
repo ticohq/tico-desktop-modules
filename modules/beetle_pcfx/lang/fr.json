@@ -1,0 +1,11 @@
+{
+  "settings_pcfx_cdcache": "Mettre le CD en cache dans la RAM",
+  "settings_pcfx_chroma": "Lisser la chrominance (Rainbow)",
+  "settings_pcfx_clicks": "Supprimer les clics de réinitialisation audio",
+  "settings_pcfx_dotclock": "Largeur en dot clock élevé",
+  "settings_pcfx_mouse": "Sensibilité de la souris",
+  "settings_pcfx_nospritelimit": "Pas de limite de sprites",
+  "settings_pcfx_section_system": "Système",
+  "settings_pcfx_section_video": "Vidéo",
+  "settings_pcfx_tab_main": "PC-FX"
+}

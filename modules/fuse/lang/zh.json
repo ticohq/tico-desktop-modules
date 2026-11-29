@@ -1,0 +1,17 @@
+{
+  "settings_fuse_auto_load": "自动载入磁带",
+  "settings_fuse_auto_machine": "128K 游戏使用 128K 型号",
+  "settings_fuse_ay_stereo": "AY 立体声分离",
+  "settings_fuse_border": "边框大小",
+  "settings_fuse_fast_load": "快速载入磁带",
+  "settings_fuse_keyboard_transparent": "半透明屏幕键盘",
+  "settings_fuse_load_sound": "磁带载入声音",
+  "settings_fuse_machine": "Spectrum 型号",
+  "settings_fuse_section_audio": "声音",
+  "settings_fuse_section_model": "型号",
+  "settings_fuse_section_tape": "磁带",
+  "settings_fuse_section_video": "视频",
+  "settings_fuse_speaker": "扬声器类型",
+  "settings_fuse_tab_av": "视频和声音",
+  "settings_fuse_tab_system": "系统"
+}

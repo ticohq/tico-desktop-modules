@@ -1,0 +1,13 @@
+{
+  "settings_vecx_bloom_brightness": "Brillo del resplandor",
+  "settings_vecx_bloom_width": "Anchura del resplandor",
+  "settings_vecx_hw_resolution": "Resolución (hardware)",
+  "settings_vecx_line_brightness": "Brillo de las líneas",
+  "settings_vecx_line_color": "Color de las líneas",
+  "settings_vecx_line_width": "Grosor de las líneas",
+  "settings_vecx_renderer": "Renderizador",
+  "settings_vecx_section_lines": "Líneas vectoriales",
+  "settings_vecx_section_renderer": "Renderizador",
+  "settings_vecx_sw_scale": "Escala (software)",
+  "settings_vecx_tab_video": "Vídeo"
+}

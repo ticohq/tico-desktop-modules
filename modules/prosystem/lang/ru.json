@@ -1,0 +1,10 @@
+{
+  "settings_prosystem_color_depth": "Глубина цвета",
+  "settings_prosystem_dual_stick": "Контроллер с двумя стиками (Robotron)",
+  "settings_prosystem_low_pass": "Аудиофильтр",
+  "settings_prosystem_low_pass_level": "Сила аудиофильтра",
+  "settings_prosystem_section_audio": "Звук",
+  "settings_prosystem_section_input": "Ввод",
+  "settings_prosystem_section_video": "Видео",
+  "settings_prosystem_tab_general": "Общие"
+}

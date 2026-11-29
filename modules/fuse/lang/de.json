@@ -1,0 +1,17 @@
+{
+  "settings_fuse_auto_load": "Kassetten automatisch laden",
+  "settings_fuse_auto_machine": "128K-Modell für 128K-Spiele verwenden",
+  "settings_fuse_ay_stereo": "AY-Stereotrennung",
+  "settings_fuse_border": "Randgröße",
+  "settings_fuse_fast_load": "Schnelles Laden von Kassetten",
+  "settings_fuse_keyboard_transparent": "Transparente Bildschirmtastatur",
+  "settings_fuse_load_sound": "Ladegeräusch der Kassette",
+  "settings_fuse_machine": "Spectrum-Modell",
+  "settings_fuse_section_audio": "Ton",
+  "settings_fuse_section_model": "Modell",
+  "settings_fuse_section_tape": "Kassetten",
+  "settings_fuse_section_video": "Video",
+  "settings_fuse_speaker": "Lautsprechertyp",
+  "settings_fuse_tab_av": "Video und Ton",
+  "settings_fuse_tab_system": "System"
+}

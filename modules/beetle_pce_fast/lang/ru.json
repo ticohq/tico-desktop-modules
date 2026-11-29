@@ -1,0 +1,20 @@
+{
+  "settings_pcefast_cdbios": "BIOS CD (System Card)",
+  "settings_pcefast_cdimagecache": "Загружать образ CD в память",
+  "settings_pcefast_cdspeed": "Скорость CD",
+  "settings_pcefast_disable_softreset": "Отключить программный сброс (Run + Select)",
+  "settings_pcefast_frameskip": "Пропуск кадров",
+  "settings_pcefast_joypad_p1": "Контроллер игрока 1",
+  "settings_pcefast_joypad_p2": "Контроллер игрока 2",
+  "settings_pcefast_nospritelimit": "Без лимита спрайтов",
+  "settings_pcefast_ocmultiplier": "Разгон CPU",
+  "settings_pcefast_palette": "Цветовая палитра",
+  "settings_pcefast_section_cd": "Игры на CD",
+  "settings_pcefast_section_controllers": "Контроллеры",
+  "settings_pcefast_section_display": "Экран",
+  "settings_pcefast_section_performance": "Производительность",
+  "settings_pcefast_tab_cd": "CD",
+  "settings_pcefast_tab_input": "Ввод",
+  "settings_pcefast_tab_video": "Видео",
+  "settings_pcefast_turbo_toggling": "Переключение турбо"
+}

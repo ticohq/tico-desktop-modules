@@ -1,0 +1,17 @@
+{
+  "settings_fuse_auto_load": "テープを自動で読み込む",
+  "settings_fuse_auto_machine": "128Kのゲームでは128Kモデルを使う",
+  "settings_fuse_ay_stereo": "AYのステレオ分離",
+  "settings_fuse_border": "枠のサイズ",
+  "settings_fuse_fast_load": "テープの高速読み込み",
+  "settings_fuse_keyboard_transparent": "画面キーボードを半透明にする",
+  "settings_fuse_load_sound": "テープ読み込み音",
+  "settings_fuse_machine": "Spectrumのモデル",
+  "settings_fuse_section_audio": "サウンド",
+  "settings_fuse_section_model": "モデル",
+  "settings_fuse_section_tape": "テープ",
+  "settings_fuse_section_video": "映像",
+  "settings_fuse_speaker": "スピーカーの種類",
+  "settings_fuse_tab_av": "映像とサウンド",
+  "settings_fuse_tab_system": "システム"
+}

@@ -1,0 +1,15 @@
+{
+  "settings_fceumm_hdpacks": "HD-Texturpakete",
+  "settings_fceumm_overscan_v_top": "Overscan oben abschneiden",
+  "settings_fceumm_overscan_v_bottom": "Overscan unten abschneiden",
+  "settings_fceumm_overscan_h_left": "Overscan links abschneiden",
+  "settings_fceumm_overscan_h_right": "Overscan rechts abschneiden",
+  "settings_fceumm_removetrianglenoise": "Knacken im Dreieckkanal verringern",
+  "settings_fceumm_reducedmcpopping": "Knacken im DMC-Kanal verringern",
+  "settings_fceumm_apu_fds": "Kanallautstärke (FDS)",
+  "settings_fceumm_apu_mmc5": "Kanallautstärke (MMC5)",
+  "settings_fceumm_apu_vrc6": "Kanallautstärke (VRC6)",
+  "settings_fceumm_apu_vrc7": "Kanallautstärke (VRC7)",
+  "settings_fceumm_apu_n163": "Kanallautstärke (N163)",
+  "settings_fceumm_apu_s5b": "Kanallautstärke (S5B)"
+}

@@ -1,0 +1,8 @@
+{
+  "settings_azahar_lr_analog_deadzone": "スティックのデッドゾーン",
+  "settings_azahar_lr_analog_function": "右スティック",
+  "settings_azahar_lr_audio_emulation": "音声エミュレーション",
+  "settings_azahar_lr_cpu_jit": "CPU JIT",
+  "settings_azahar_lr_enable_motion": "モーション操作",
+  "settings_azahar_lr_swap_screen_mode": "画面入れ替えボタン"
+}

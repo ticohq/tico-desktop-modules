@@ -1,0 +1,15 @@
+{
+  "settings_fceumm_hdpacks": "Pacotes de texturas em HD",
+  "settings_fceumm_overscan_v_top": "Cortar o overscan superior",
+  "settings_fceumm_overscan_v_bottom": "Cortar o overscan inferior",
+  "settings_fceumm_overscan_h_left": "Cortar o overscan esquerdo",
+  "settings_fceumm_overscan_h_right": "Cortar o overscan direito",
+  "settings_fceumm_removetrianglenoise": "Reduzir estalos no canal triangular",
+  "settings_fceumm_reducedmcpopping": "Reduzir estalos no canal DMC",
+  "settings_fceumm_apu_fds": "Volume do canal (FDS)",
+  "settings_fceumm_apu_mmc5": "Volume do canal (MMC5)",
+  "settings_fceumm_apu_vrc6": "Volume do canal (VRC6)",
+  "settings_fceumm_apu_vrc7": "Volume do canal (VRC7)",
+  "settings_fceumm_apu_n163": "Volume do canal (N163)",
+  "settings_fceumm_apu_s5b": "Volume do canal (S5B)"
+}

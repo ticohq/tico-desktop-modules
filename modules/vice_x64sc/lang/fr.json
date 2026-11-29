@@ -1,0 +1,22 @@
+{
+  "settings_vice_aspect": "Rapport d'aspect des pixels",
+  "settings_vice_autostart": "Démarrage automatique",
+  "settings_vice_buttons": "Boutons de façade",
+  "settings_vice_crop": "Rogner les bordures",
+  "settings_vice_drive_sound": "Son du lecteur",
+  "settings_vice_joyport": "Port du joystick",
+  "settings_vice_load_warp": "Accélérer le chargement",
+  "settings_vice_model": "Modèle de C64",
+  "settings_vice_mouse_speed": "Vitesse de la souris",
+  "settings_vice_palette": "Palette de couleurs",
+  "settings_vice_section_input": "Manette",
+  "settings_vice_section_media": "Disquettes et cassettes",
+  "settings_vice_section_model": "Modèle",
+  "settings_vice_section_video": "Vidéo",
+  "settings_vice_sid_model": "Puce SID",
+  "settings_vice_tab_input": "Commandes",
+  "settings_vice_tab_system": "Système",
+  "settings_vice_tab_video": "Vidéo",
+  "settings_vice_true_drive": "Émulation fidèle du lecteur",
+  "settings_vice_vkbd_transparency": "Transparence du clavier virtuel"
+}

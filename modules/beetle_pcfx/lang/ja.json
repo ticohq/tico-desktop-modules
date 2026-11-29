@@ -1,0 +1,11 @@
+{
+  "settings_pcfx_cdcache": "CDイメージをRAMにキャッシュ",
+  "settings_pcfx_chroma": "クロマを滑らかにする（Rainbow）",
+  "settings_pcfx_clicks": "チャンネルリセットのノイズを抑える",
+  "settings_pcfx_dotclock": "高ドットクロック時の幅",
+  "settings_pcfx_mouse": "マウス感度",
+  "settings_pcfx_nospritelimit": "スプライト制限なし",
+  "settings_pcfx_section_system": "システム",
+  "settings_pcfx_section_video": "映像",
+  "settings_pcfx_tab_main": "PC-FX"
+}

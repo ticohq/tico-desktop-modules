@@ -1,0 +1,21 @@
+{
+  "settings_mame_4way": "模拟四向摇杆",
+  "settings_mame_alt_renderer": "备用渲染器",
+  "settings_mame_alt_resolution": "备用渲染器分辨率",
+  "settings_mame_button_profiles": "按游戏设置按键",
+  "settings_mame_cheats": "金手指",
+  "settings_mame_deadzone": "摇杆死区",
+  "settings_mame_lightgun": "光枪模式",
+  "settings_mame_load_fast_forward": "加速读取",
+  "settings_mame_mouse": "鼠标",
+  "settings_mame_overclock": "主 CPU 频率",
+  "settings_mame_rotation": "屏幕旋转",
+  "settings_mame_section_emulation": "模拟",
+  "settings_mame_section_joystick": "摇杆",
+  "settings_mame_section_pointer": "鼠标和光枪",
+  "settings_mame_section_screen": "画面",
+  "settings_mame_tab_controls": "控制",
+  "settings_mame_tab_system": "系统",
+  "settings_mame_tab_video": "视频",
+  "settings_mame_threads": "多线程"
+}

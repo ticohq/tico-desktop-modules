@@ -1,0 +1,13 @@
+{
+  "settings_vecx_bloom_brightness": "Яркость свечения",
+  "settings_vecx_bloom_width": "Ширина свечения",
+  "settings_vecx_hw_resolution": "Разрешение (аппаратное)",
+  "settings_vecx_line_brightness": "Яркость линий",
+  "settings_vecx_line_color": "Цвет линий",
+  "settings_vecx_line_width": "Толщина линий",
+  "settings_vecx_renderer": "Рендерер",
+  "settings_vecx_section_lines": "Векторные линии",
+  "settings_vecx_section_renderer": "Рендерер",
+  "settings_vecx_sw_scale": "Масштаб (программный)",
+  "settings_vecx_tab_video": "Видео"
+}

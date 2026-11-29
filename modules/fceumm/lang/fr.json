@@ -1,0 +1,15 @@
+{
+  "settings_fceumm_hdpacks": "Packs de textures HD",
+  "settings_fceumm_overscan_v_top": "Rogner le surbalayage en haut",
+  "settings_fceumm_overscan_v_bottom": "Rogner le surbalayage en bas",
+  "settings_fceumm_overscan_h_left": "Rogner le surbalayage à gauche",
+  "settings_fceumm_overscan_h_right": "Rogner le surbalayage à droite",
+  "settings_fceumm_removetrianglenoise": "Réduire les craquements du canal triangle",
+  "settings_fceumm_reducedmcpopping": "Réduire les craquements du canal DMC",
+  "settings_fceumm_apu_fds": "Volume du canal (FDS)",
+  "settings_fceumm_apu_mmc5": "Volume du canal (MMC5)",
+  "settings_fceumm_apu_vrc6": "Volume du canal (VRC6)",
+  "settings_fceumm_apu_vrc7": "Volume du canal (VRC7)",
+  "settings_fceumm_apu_n163": "Volume du canal (N163)",
+  "settings_fceumm_apu_s5b": "Volume du canal (S5B)"
+}

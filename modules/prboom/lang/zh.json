@@ -1,0 +1,14 @@
+{
+  "settings_prboom_complevel": "兼容级别",
+  "settings_prboom_deadzone": "摇杆死区",
+  "settings_prboom_decals": "墙面弹痕",
+  "settings_prboom_find_iwad": "在上级文件夹中查找 IWAD",
+  "settings_prboom_resolution": "内部分辨率",
+  "settings_prboom_rumble": "震动",
+  "settings_prboom_section_controller": "手柄",
+  "settings_prboom_section_game": "游戏",
+  "settings_prboom_section_renderer": "渲染器",
+  "settings_prboom_tab_game": "游戏",
+  "settings_prboom_tab_video": "视频",
+  "settings_prboom_threads": "多线程渲染"
+}

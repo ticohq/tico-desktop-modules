@@ -1,0 +1,21 @@
+{
+  "settings_mame_4way": "4-Wege-Joystick simulieren",
+  "settings_mame_alt_renderer": "Alternativer Renderer",
+  "settings_mame_alt_resolution": "Auflösung des alternativen Renderers",
+  "settings_mame_button_profiles": "Tastenbelegung pro Spiel",
+  "settings_mame_cheats": "Cheats",
+  "settings_mame_deadzone": "Stick-Totzone",
+  "settings_mame_lightgun": "Lightgun-Modus",
+  "settings_mame_load_fast_forward": "Ladevorgang beschleunigen",
+  "settings_mame_mouse": "Maus",
+  "settings_mame_overclock": "Takt der Haupt-CPU",
+  "settings_mame_rotation": "Bildschirmdrehung",
+  "settings_mame_section_emulation": "Emulation",
+  "settings_mame_section_joystick": "Joystick",
+  "settings_mame_section_pointer": "Maus und Lightgun",
+  "settings_mame_section_screen": "Bild",
+  "settings_mame_tab_controls": "Steuerung",
+  "settings_mame_tab_system": "System",
+  "settings_mame_tab_video": "Video",
+  "settings_mame_threads": "Multithreading"
+}

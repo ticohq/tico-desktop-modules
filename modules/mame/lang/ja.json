@@ -1,0 +1,21 @@
+{
+  "settings_mame_4way": "4方向レバーの再現",
+  "settings_mame_alt_renderer": "代替レンダラー",
+  "settings_mame_alt_resolution": "代替レンダラーの解像度",
+  "settings_mame_button_profiles": "ゲームごとのボタン配置",
+  "settings_mame_cheats": "チート",
+  "settings_mame_deadzone": "スティックのデッドゾーン",
+  "settings_mame_lightgun": "ガンコントローラーのモード",
+  "settings_mame_load_fast_forward": "読み込みを早送りする",
+  "settings_mame_mouse": "マウス",
+  "settings_mame_overclock": "メインCPUのクロック",
+  "settings_mame_rotation": "画面の回転",
+  "settings_mame_section_emulation": "エミュレーション",
+  "settings_mame_section_joystick": "ジョイスティック",
+  "settings_mame_section_pointer": "マウスとガンコントローラー",
+  "settings_mame_section_screen": "画面",
+  "settings_mame_tab_controls": "操作",
+  "settings_mame_tab_system": "システム",
+  "settings_mame_tab_video": "映像",
+  "settings_mame_threads": "マルチスレッド"
+}

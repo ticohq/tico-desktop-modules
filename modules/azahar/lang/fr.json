@@ -1,0 +1,8 @@
+{
+  "settings_azahar_lr_analog_deadzone": "Zone morte du stick",
+  "settings_azahar_lr_analog_function": "Stick droit",
+  "settings_azahar_lr_audio_emulation": "Émulation audio",
+  "settings_azahar_lr_cpu_jit": "JIT du CPU",
+  "settings_azahar_lr_enable_motion": "Contrôle par mouvement",
+  "settings_azahar_lr_swap_screen_mode": "Bouton d'échange des écrans"
+}

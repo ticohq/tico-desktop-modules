@@ -1,0 +1,22 @@
+{
+  "settings_puae_cd32pad": "Кнопки геймпада CD32",
+  "settings_puae_crop": "Обрезать края",
+  "settings_puae_floppy_sound": "Звук дисковода",
+  "settings_puae_floppy_speed": "Скорость дискеты",
+  "settings_puae_joyport": "Контроллер работает как",
+  "settings_puae_load_fast_forward": "Ускорять загрузку",
+  "settings_puae_model": "Модель Amiga",
+  "settings_puae_mouse_speed": "Скорость мыши",
+  "settings_puae_resolution": "Разрешение",
+  "settings_puae_section_audio": "Звук",
+  "settings_puae_section_input": "Контроллер",
+  "settings_puae_section_media": "Диски",
+  "settings_puae_section_model": "Модель",
+  "settings_puae_section_video": "Видео",
+  "settings_puae_tab_input": "Управление",
+  "settings_puae_tab_system": "Система",
+  "settings_puae_tab_video": "Видео",
+  "settings_puae_video_standard": "Видеостандарт",
+  "settings_puae_vkbd_transparency": "Прозрачность виртуальной клавиатуры",
+  "settings_puae_whdload": "Поддержка WHDLoad"
+}

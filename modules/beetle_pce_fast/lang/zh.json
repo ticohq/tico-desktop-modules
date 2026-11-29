@@ -1,0 +1,20 @@
+{
+  "settings_pcefast_cdbios": "CD BIOS（System Card）",
+  "settings_pcefast_cdimagecache": "将 CD 镜像载入内存",
+  "settings_pcefast_cdspeed": "CD 速度",
+  "settings_pcefast_disable_softreset": "禁用软复位（Run + Select）",
+  "settings_pcefast_frameskip": "跳帧",
+  "settings_pcefast_joypad_p1": "玩家 1 手柄",
+  "settings_pcefast_joypad_p2": "玩家 2 手柄",
+  "settings_pcefast_nospritelimit": "无精灵数量限制",
+  "settings_pcefast_ocmultiplier": "CPU 超频",
+  "settings_pcefast_palette": "色板",
+  "settings_pcefast_section_cd": "CD 游戏",
+  "settings_pcefast_section_controllers": "控制器",
+  "settings_pcefast_section_display": "显示",
+  "settings_pcefast_section_performance": "性能",
+  "settings_pcefast_tab_cd": "CD",
+  "settings_pcefast_tab_input": "输入",
+  "settings_pcefast_tab_video": "视频",
+  "settings_pcefast_turbo_toggling": "连发切换"
+}

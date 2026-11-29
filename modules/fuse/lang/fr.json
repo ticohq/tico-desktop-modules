@@ -1,0 +1,17 @@
+{
+  "settings_fuse_auto_load": "Charger les cassettes automatiquement",
+  "settings_fuse_auto_machine": "Utiliser le modèle 128K pour les jeux 128K",
+  "settings_fuse_ay_stereo": "Séparation stéréo de l'AY",
+  "settings_fuse_border": "Taille de la bordure",
+  "settings_fuse_fast_load": "Chargement rapide des cassettes",
+  "settings_fuse_keyboard_transparent": "Clavier à l'écran transparent",
+  "settings_fuse_load_sound": "Son de chargement de la cassette",
+  "settings_fuse_machine": "Modèle de Spectrum",
+  "settings_fuse_section_audio": "Son",
+  "settings_fuse_section_model": "Modèle",
+  "settings_fuse_section_tape": "Cassettes",
+  "settings_fuse_section_video": "Vidéo",
+  "settings_fuse_speaker": "Type de haut-parleur",
+  "settings_fuse_tab_av": "Vidéo et son",
+  "settings_fuse_tab_system": "Système"
+}

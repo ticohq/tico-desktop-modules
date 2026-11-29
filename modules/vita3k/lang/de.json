@@ -1,0 +1,22 @@
+{
+  "settings_vita3k_anisotropic": "Anisotrope Filterung",
+  "settings_vita3k_async_pipeline": "Pipelines asynchron kompilieren (Vulkan)",
+  "settings_vita3k_confirm_button": "Bestätigungstaste",
+  "settings_vita3k_cpu_opt": "CPU-Optimierungen",
+  "settings_vita3k_disable_surface_sync": "Oberflächensynchronisierung deaktivieren",
+  "settings_vita3k_fps_hack": "FPS-Hack (30 auf 60)",
+  "settings_vita3k_high_accuracy": "Hochpräzises Rendering (Vulkan)",
+  "settings_vita3k_language": "Systemsprache",
+  "settings_vita3k_ngs": "NGS-Audio-Engine",
+  "settings_vita3k_pkg_mode": "So werden Spiele ausgeführt",
+  "settings_vita3k_psn_signed_in": "Bei PSN angemeldet",
+  "settings_vita3k_pstv_mode": "PS-TV-Modus",
+  "settings_vita3k_renderer": "Renderer",
+  "settings_vita3k_resolution": "Interne Auflösung",
+  "settings_vita3k_section_console": "Konsole",
+  "settings_vita3k_section_games": "Spiele",
+  "settings_vita3k_section_performance": "Leistung",
+  "settings_vita3k_section_renderer": "Renderer",
+  "settings_vita3k_tab_system": "System",
+  "settings_vita3k_tab_video": "Video"
+}

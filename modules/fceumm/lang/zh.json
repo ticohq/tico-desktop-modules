@@ -1,0 +1,15 @@
+{
+  "settings_fceumm_hdpacks": "高清纹理包",
+  "settings_fceumm_overscan_v_top": "裁剪上方过扫描",
+  "settings_fceumm_overscan_v_bottom": "裁剪下方过扫描",
+  "settings_fceumm_overscan_h_left": "裁剪左侧过扫描",
+  "settings_fceumm_overscan_h_right": "裁剪右侧过扫描",
+  "settings_fceumm_removetrianglenoise": "减少三角波声道爆音",
+  "settings_fceumm_reducedmcpopping": "减少 DMC 声道爆音",
+  "settings_fceumm_apu_fds": "声道音量（FDS）",
+  "settings_fceumm_apu_mmc5": "声道音量（MMC5）",
+  "settings_fceumm_apu_vrc6": "声道音量（VRC6）",
+  "settings_fceumm_apu_vrc7": "声道音量（VRC7）",
+  "settings_fceumm_apu_n163": "声道音量（N163）",
+  "settings_fceumm_apu_s5b": "声道音量（S5B）"
+}

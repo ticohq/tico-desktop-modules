@@ -1,0 +1,8 @@
+{
+  "settings_swanstation_controller_1_vibration_bias": "Controller 1: Vibrationsstärke",
+  "settings_swanstation_controller_1_force_analog_mode": "Controller 1: Analogmodus erzwingen",
+  "settings_swanstation_controller_1_analog_d_pad_digital": "Controller 1: Analoges Steuerkreuz (digital)",
+  "settings_swanstation_controller_2_vibration_bias": "Controller 2: Vibrationsstärke",
+  "settings_swanstation_controller_2_force_analog_mode": "Controller 2: Analogmodus erzwingen",
+  "settings_swanstation_controller_2_analog_d_pad_digital": "Controller 2: Analoges Steuerkreuz (digital)"
+}

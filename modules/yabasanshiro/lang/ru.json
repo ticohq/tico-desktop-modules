@@ -1,0 +1,7 @@
+{
+  "settings_yabasanshiro_lr_auto_frameskip": "Автопропуск кадров",
+  "settings_yabasanshiro_lr_force_hle_bios": "HLE BIOS (экспериментально, без файла BIOS)",
+  "settings_yabasanshiro_lr_multitap_port1": "Адаптер 6Player в порту 1",
+  "settings_yabasanshiro_lr_multitap_port2": "Адаптер 6Player в порту 2",
+  "settings_yabasanshiro_lr_system_language": "Язык системы"
+}

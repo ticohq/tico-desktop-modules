@@ -1,0 +1,14 @@
+{
+  "settings_prboom_complevel": "Niveau de compatibilité",
+  "settings_prboom_deadzone": "Zone morte du stick",
+  "settings_prboom_decals": "Impacts de balles sur les murs",
+  "settings_prboom_find_iwad": "Chercher l'IWAD dans les dossiers parents",
+  "settings_prboom_resolution": "Résolution Interne",
+  "settings_prboom_rumble": "Vibration",
+  "settings_prboom_section_controller": "Manette",
+  "settings_prboom_section_game": "Jeu",
+  "settings_prboom_section_renderer": "Moteur de rendu",
+  "settings_prboom_tab_game": "Jeu",
+  "settings_prboom_tab_video": "Vidéo",
+  "settings_prboom_threads": "Rendu multithread"
+}

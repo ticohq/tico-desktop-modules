@@ -1,0 +1,14 @@
+{
+  "settings_pokemini_60hz": "Modo 60 Hz",
+  "settings_pokemini_lcdfilter": "Filtro del LCD",
+  "settings_pokemini_lcdmode": "Modo del LCD",
+  "settings_pokemini_palette": "Paleta",
+  "settings_pokemini_piezo": "Filtro del altavoz piezoeléctrico",
+  "settings_pokemini_rumble": "Vibración del mando",
+  "settings_pokemini_screen_shake": "Temblor de pantalla",
+  "settings_pokemini_section_feedback": "Vibración y sonido",
+  "settings_pokemini_section_screen": "Imagen",
+  "settings_pokemini_tab_feedback": "Vibración y sonido",
+  "settings_pokemini_tab_video": "Vídeo",
+  "settings_pokemini_video_scale": "Escala del vídeo"
+}

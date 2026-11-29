@@ -1,0 +1,14 @@
+{
+  "settings_a5200_analog_device": "Аналоговый ввод",
+  "settings_a5200_analog_response": "Отклик стика",
+  "settings_a5200_bios": "BIOS",
+  "settings_a5200_blending": "Смешивание кадров",
+  "settings_a5200_deadzone": "Мёртвая зона стика",
+  "settings_a5200_input_hack": "Настройки контроллера для игр",
+  "settings_a5200_pause_reset": "Пауза работает как сброс",
+  "settings_a5200_pokey": "Качественный звук POKEY",
+  "settings_a5200_section_input": "Управление",
+  "settings_a5200_section_system": "Система",
+  "settings_a5200_section_video": "Видео",
+  "settings_a5200_tab_main": "Atari 5200"
+}

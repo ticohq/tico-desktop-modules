@@ -1,0 +1,14 @@
+{
+  "settings_pokemini_60hz": "Режим 60 Гц",
+  "settings_pokemini_lcdfilter": "Фильтр LCD",
+  "settings_pokemini_lcdmode": "Режим LCD",
+  "settings_pokemini_palette": "Палитра",
+  "settings_pokemini_piezo": "Фильтр пьезодинамика",
+  "settings_pokemini_rumble": "Вибрация контроллера",
+  "settings_pokemini_screen_shake": "Тряска экрана",
+  "settings_pokemini_section_feedback": "Вибрация и звук",
+  "settings_pokemini_section_screen": "Изображение",
+  "settings_pokemini_tab_feedback": "Вибрация и звук",
+  "settings_pokemini_tab_video": "Видео",
+  "settings_pokemini_video_scale": "Масштаб видео"
+}

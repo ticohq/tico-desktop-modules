@@ -1,0 +1,22 @@
+{
+  "settings_vice_aspect": "Соотношение сторон пикселя",
+  "settings_vice_autostart": "Автозапуск",
+  "settings_vice_buttons": "Основные кнопки",
+  "settings_vice_crop": "Обрезать края",
+  "settings_vice_drive_sound": "Звук дисковода",
+  "settings_vice_joyport": "Порт джойстика",
+  "settings_vice_load_warp": "Ускорять загрузку",
+  "settings_vice_model": "Модель C64",
+  "settings_vice_mouse_speed": "Скорость мыши",
+  "settings_vice_palette": "Цветовая палитра",
+  "settings_vice_section_input": "Контроллер",
+  "settings_vice_section_media": "Диски и кассеты",
+  "settings_vice_section_model": "Модель",
+  "settings_vice_section_video": "Видео",
+  "settings_vice_sid_model": "Чип SID",
+  "settings_vice_tab_input": "Управление",
+  "settings_vice_tab_system": "Система",
+  "settings_vice_tab_video": "Видео",
+  "settings_vice_true_drive": "Точная эмуляция дисковода",
+  "settings_vice_vkbd_transparency": "Прозрачность виртуальной клавиатуры"
+}

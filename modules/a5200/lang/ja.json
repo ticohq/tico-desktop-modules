@@ -1,0 +1,14 @@
+{
+  "settings_a5200_analog_device": "アナログ入力",
+  "settings_a5200_analog_response": "スティックの反応",
+  "settings_a5200_bios": "BIOS",
+  "settings_a5200_blending": "フレームブレンド",
+  "settings_a5200_deadzone": "スティックのデッドゾーン",
+  "settings_a5200_input_hack": "コントローラーの特殊設定",
+  "settings_a5200_pause_reset": "ポーズをリセットとして使う",
+  "settings_a5200_pokey": "高音質POKEYサウンド",
+  "settings_a5200_section_input": "操作",
+  "settings_a5200_section_system": "システム",
+  "settings_a5200_section_video": "映像",
+  "settings_a5200_tab_main": "Atari 5200"
+}

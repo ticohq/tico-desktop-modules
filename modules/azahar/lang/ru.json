@@ -1,0 +1,8 @@
+{
+  "settings_azahar_lr_analog_deadzone": "Мёртвая зона стика",
+  "settings_azahar_lr_analog_function": "Правый стик",
+  "settings_azahar_lr_audio_emulation": "Эмуляция звука",
+  "settings_azahar_lr_cpu_jit": "JIT процессора",
+  "settings_azahar_lr_enable_motion": "Управление движением",
+  "settings_azahar_lr_swap_screen_mode": "Кнопка смены экранов"
+}

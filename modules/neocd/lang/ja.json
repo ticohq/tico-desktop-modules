@@ -1,0 +1,15 @@
+{
+  "settings_neocd_aspect_ratio": "アスペクト比",
+  "settings_neocd_cdspeedhack": "CD高速化ハック",
+  "settings_neocd_loadskip": "CDの読み込みをスキップ",
+  "settings_neocd_overclock": "CPUオーバークロック",
+  "settings_neocd_overscan": "横方向のオーバースキャンを隠す",
+  "settings_neocd_per_game_saves": "ゲームごとのメモリーカード",
+  "settings_neocd_region": "コンソールリージョン",
+  "settings_neocd_section_display": "表示",
+  "settings_neocd_section_loading": "CDの読み込み",
+  "settings_neocd_section_performance": "パフォーマンス",
+  "settings_neocd_section_system": "本体",
+  "settings_neocd_tab_system": "システム",
+  "settings_neocd_tab_video": "映像"
+}

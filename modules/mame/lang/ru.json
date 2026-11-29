@@ -1,0 +1,21 @@
+{
+  "settings_mame_4way": "Имитация 4-позиционного джойстика",
+  "settings_mame_alt_renderer": "Альтернативный рендерер",
+  "settings_mame_alt_resolution": "Разрешение альтернативного рендерера",
+  "settings_mame_button_profiles": "Кнопки для каждой игры",
+  "settings_mame_cheats": "Читы",
+  "settings_mame_deadzone": "Мёртвая зона стика",
+  "settings_mame_lightgun": "Режим светового пистолета",
+  "settings_mame_load_fast_forward": "Ускорять загрузку",
+  "settings_mame_mouse": "Мышь",
+  "settings_mame_overclock": "Частота основного процессора",
+  "settings_mame_rotation": "Поворот экрана",
+  "settings_mame_section_emulation": "Эмуляция",
+  "settings_mame_section_joystick": "Джойстик",
+  "settings_mame_section_pointer": "Мышь и световой пистолет",
+  "settings_mame_section_screen": "Изображение",
+  "settings_mame_tab_controls": "Управление",
+  "settings_mame_tab_system": "Система",
+  "settings_mame_tab_video": "Видео",
+  "settings_mame_threads": "Многопоточность"
+}

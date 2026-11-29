@@ -1,0 +1,15 @@
+{
+  "settings_neocd_aspect_ratio": "宽高比",
+  "settings_neocd_cdspeedhack": "CD 加速",
+  "settings_neocd_loadskip": "跳过 CD 读取",
+  "settings_neocd_overclock": "CPU 超频",
+  "settings_neocd_overscan": "水平过扫描遮罩",
+  "settings_neocd_per_game_saves": "每个游戏独立存储卡",
+  "settings_neocd_region": "主机区域",
+  "settings_neocd_section_display": "显示",
+  "settings_neocd_section_loading": "CD 读取",
+  "settings_neocd_section_performance": "性能",
+  "settings_neocd_section_system": "主机",
+  "settings_neocd_tab_system": "系统",
+  "settings_neocd_tab_video": "视频"
+}

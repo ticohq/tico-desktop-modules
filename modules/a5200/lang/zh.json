@@ -1,0 +1,14 @@
+{
+  "settings_a5200_analog_device": "模拟输入",
+  "settings_a5200_analog_response": "摇杆响应",
+  "settings_a5200_bios": "BIOS",
+  "settings_a5200_blending": "帧混合",
+  "settings_a5200_deadzone": "摇杆死区",
+  "settings_a5200_input_hack": "手柄特殊设置",
+  "settings_a5200_pause_reset": "暂停键作为复位键",
+  "settings_a5200_pokey": "高保真 POKEY 声音",
+  "settings_a5200_section_input": "控制",
+  "settings_a5200_section_system": "系统",
+  "settings_a5200_section_video": "视频",
+  "settings_a5200_tab_main": "Atari 5200"
+}

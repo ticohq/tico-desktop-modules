@@ -1,0 +1,10 @@
+{
+  "settings_prosystem_color_depth": "色深",
+  "settings_prosystem_dual_stick": "双摇杆手柄（Robotron）",
+  "settings_prosystem_low_pass": "音频滤波器",
+  "settings_prosystem_low_pass_level": "音频滤波强度",
+  "settings_prosystem_section_audio": "音频",
+  "settings_prosystem_section_input": "输入",
+  "settings_prosystem_section_video": "视频",
+  "settings_prosystem_tab_general": "常规"
+}

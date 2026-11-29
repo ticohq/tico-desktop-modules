@@ -1,0 +1,10 @@
+{
+  "settings_prosystem_color_depth": "色深度",
+  "settings_prosystem_dual_stick": "2スティック操作（Robotron）",
+  "settings_prosystem_low_pass": "オーディオフィルター",
+  "settings_prosystem_low_pass_level": "オーディオフィルターの強さ",
+  "settings_prosystem_section_audio": "オーディオ",
+  "settings_prosystem_section_input": "入力",
+  "settings_prosystem_section_video": "映像",
+  "settings_prosystem_tab_general": "一般"
+}

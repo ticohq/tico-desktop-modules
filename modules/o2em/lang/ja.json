@@ -1,0 +1,12 @@
+{
+  "settings_o2em_bios": "本体のモデル",
+  "settings_o2em_blending": "フレームブレンド",
+  "settings_o2em_crop": "オーバースキャンを切り取る",
+  "settings_o2em_region": "リージョン",
+  "settings_o2em_section_input": "操作",
+  "settings_o2em_section_system": "システム",
+  "settings_o2em_section_video": "映像",
+  "settings_o2em_swap": "コントローラーを入れ替える",
+  "settings_o2em_tab_main": "Odyssey²",
+  "settings_o2em_vkbd": "仮想キーボードの透明度"
+}

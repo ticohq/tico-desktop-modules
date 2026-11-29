@@ -1,0 +1,21 @@
+{
+  "settings_mame_4way": "Simular joystick de 4 direcciones",
+  "settings_mame_alt_renderer": "Renderizador alternativo",
+  "settings_mame_alt_resolution": "Resolución del renderizador alternativo",
+  "settings_mame_button_profiles": "Botones por juego",
+  "settings_mame_cheats": "Trucos",
+  "settings_mame_deadzone": "Zona muerta del stick",
+  "settings_mame_lightgun": "Modo de la pistola",
+  "settings_mame_load_fast_forward": "Acelerar la carga",
+  "settings_mame_mouse": "Ratón",
+  "settings_mame_overclock": "Reloj de la CPU principal",
+  "settings_mame_rotation": "Rotación de la pantalla",
+  "settings_mame_section_emulation": "Emulación",
+  "settings_mame_section_joystick": "Joystick",
+  "settings_mame_section_pointer": "Ratón y pistola",
+  "settings_mame_section_screen": "Imagen",
+  "settings_mame_tab_controls": "Controles",
+  "settings_mame_tab_system": "Sistema",
+  "settings_mame_tab_video": "Vídeo",
+  "settings_mame_threads": "Multihilo"
+}

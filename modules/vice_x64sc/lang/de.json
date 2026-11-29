@@ -1,0 +1,22 @@
+{
+  "settings_vice_aspect": "Pixel-Seitenverhältnis",
+  "settings_vice_autostart": "Autostart",
+  "settings_vice_buttons": "Aktionstasten",
+  "settings_vice_crop": "Ränder abschneiden",
+  "settings_vice_drive_sound": "Laufwerksgeräusch",
+  "settings_vice_joyport": "Joystick-Port",
+  "settings_vice_load_warp": "Warp beim Laden",
+  "settings_vice_model": "C64-Modell",
+  "settings_vice_mouse_speed": "Mausgeschwindigkeit",
+  "settings_vice_palette": "Farbpalette",
+  "settings_vice_section_input": "Controller",
+  "settings_vice_section_media": "Disketten und Kassetten",
+  "settings_vice_section_model": "Modell",
+  "settings_vice_section_video": "Video",
+  "settings_vice_sid_model": "SID-Chip",
+  "settings_vice_tab_input": "Steuerung",
+  "settings_vice_tab_system": "System",
+  "settings_vice_tab_video": "Video",
+  "settings_vice_true_drive": "Echte Laufwerksemulation",
+  "settings_vice_vkbd_transparency": "Transparenz der virtuellen Tastatur"
+}

@@ -1,0 +1,8 @@
+{
+  "settings_swanstation_controller_1_vibration_bias": "Контроллер 1: Смещение вибрации",
+  "settings_swanstation_controller_1_force_analog_mode": "Контроллер 1: Принудительный аналоговый режим",
+  "settings_swanstation_controller_1_analog_d_pad_digital": "Контроллер 1: Аналоговая крестовина (цифровая)",
+  "settings_swanstation_controller_2_vibration_bias": "Контроллер 2: Смещение вибрации",
+  "settings_swanstation_controller_2_force_analog_mode": "Контроллер 2: Принудительный аналоговый режим",
+  "settings_swanstation_controller_2_analog_d_pad_digital": "Контроллер 2: Аналоговая крестовина (цифровая)"
+}

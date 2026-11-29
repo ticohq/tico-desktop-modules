@@ -1,0 +1,7 @@
+{
+  "settings_yabasanshiro_lr_auto_frameskip": "自动跳帧",
+  "settings_yabasanshiro_lr_force_hle_bios": "HLE BIOS（实验性，无需 BIOS 文件）",
+  "settings_yabasanshiro_lr_multitap_port1": "端口 1 使用 6Player 适配器",
+  "settings_yabasanshiro_lr_multitap_port2": "端口 2 使用 6Player 适配器",
+  "settings_yabasanshiro_lr_system_language": "系统语言"
+}

@@ -1,0 +1,15 @@
+{
+  "settings_neocd_aspect_ratio": "Relación de Aspecto",
+  "settings_neocd_cdspeedhack": "Acelerar el CD",
+  "settings_neocd_loadskip": "Saltar la carga del CD",
+  "settings_neocd_overclock": "Overclock de CPU",
+  "settings_neocd_overscan": "Recorte horizontal de los bordes",
+  "settings_neocd_per_game_saves": "Tarjeta de memoria por juego",
+  "settings_neocd_region": "Región de Consola",
+  "settings_neocd_section_display": "Pantalla",
+  "settings_neocd_section_loading": "Carga del CD",
+  "settings_neocd_section_performance": "Rendimiento",
+  "settings_neocd_section_system": "Consola",
+  "settings_neocd_tab_system": "Sistema",
+  "settings_neocd_tab_video": "Vídeo"
+}

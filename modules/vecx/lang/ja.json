@@ -1,0 +1,13 @@
+{
+  "settings_vecx_bloom_brightness": "グローの明るさ",
+  "settings_vecx_bloom_width": "グローの幅",
+  "settings_vecx_hw_resolution": "解像度（ハードウェア）",
+  "settings_vecx_line_brightness": "線の明るさ",
+  "settings_vecx_line_color": "線の色",
+  "settings_vecx_line_width": "線の太さ",
+  "settings_vecx_renderer": "レンダラー",
+  "settings_vecx_section_lines": "ベクター線",
+  "settings_vecx_section_renderer": "レンダラー",
+  "settings_vecx_sw_scale": "倍率（ソフトウェア）",
+  "settings_vecx_tab_video": "映像"
+}

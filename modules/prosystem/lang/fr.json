@@ -1,0 +1,10 @@
+{
+  "settings_prosystem_color_depth": "Profondeur des couleurs",
+  "settings_prosystem_dual_stick": "Manette à deux sticks (Robotron)",
+  "settings_prosystem_low_pass": "Filtre audio",
+  "settings_prosystem_low_pass_level": "Intensité du filtre audio",
+  "settings_prosystem_section_audio": "Audio",
+  "settings_prosystem_section_input": "Contrôles",
+  "settings_prosystem_section_video": "Vidéo",
+  "settings_prosystem_tab_general": "Général"
+}

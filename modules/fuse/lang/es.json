@@ -1,0 +1,17 @@
+{
+  "settings_fuse_auto_load": "Cargar cintas automáticamente",
+  "settings_fuse_auto_machine": "Usar el modelo 128K en los juegos 128K",
+  "settings_fuse_ay_stereo": "Separación estéreo del AY",
+  "settings_fuse_border": "Tamaño del borde",
+  "settings_fuse_fast_load": "Carga rápida de cinta",
+  "settings_fuse_keyboard_transparent": "Teclado en pantalla transparente",
+  "settings_fuse_load_sound": "Sonido de carga de la cinta",
+  "settings_fuse_machine": "Modelo de Spectrum",
+  "settings_fuse_section_audio": "Sonido",
+  "settings_fuse_section_model": "Modelo",
+  "settings_fuse_section_tape": "Cintas",
+  "settings_fuse_section_video": "Vídeo",
+  "settings_fuse_speaker": "Tipo de altavoz",
+  "settings_fuse_tab_av": "Vídeo y sonido",
+  "settings_fuse_tab_system": "Sistema"
+}

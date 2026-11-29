@@ -1,0 +1,8 @@
+{
+  "settings_azahar_lr_analog_deadzone": "摇杆死区",
+  "settings_azahar_lr_analog_function": "右摇杆",
+  "settings_azahar_lr_audio_emulation": "音频模拟",
+  "settings_azahar_lr_cpu_jit": "CPU JIT",
+  "settings_azahar_lr_enable_motion": "体感操作",
+  "settings_azahar_lr_swap_screen_mode": "交换屏幕按键"
+}

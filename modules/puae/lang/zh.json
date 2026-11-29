@@ -1,0 +1,22 @@
+{
+  "settings_puae_cd32pad": "CD32 手柄按键",
+  "settings_puae_crop": "裁剪边框",
+  "settings_puae_floppy_sound": "软驱声音",
+  "settings_puae_floppy_speed": "软盘速度",
+  "settings_puae_joyport": "手柄充当",
+  "settings_puae_load_fast_forward": "加速读取",
+  "settings_puae_model": "Amiga 型号",
+  "settings_puae_mouse_speed": "鼠标速度",
+  "settings_puae_resolution": "分辨率",
+  "settings_puae_section_audio": "声音",
+  "settings_puae_section_input": "手柄",
+  "settings_puae_section_media": "磁盘",
+  "settings_puae_section_model": "型号",
+  "settings_puae_section_video": "视频",
+  "settings_puae_tab_input": "控制",
+  "settings_puae_tab_system": "系统",
+  "settings_puae_tab_video": "视频",
+  "settings_puae_video_standard": "视频制式",
+  "settings_puae_vkbd_transparency": "虚拟键盘透明度",
+  "settings_puae_whdload": "WHDLoad 支持"
+}

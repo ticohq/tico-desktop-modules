@@ -1,0 +1,20 @@
+{
+  "settings_pcefast_cdbios": "BIOS du CD (System Card)",
+  "settings_pcefast_cdimagecache": "Charger l'image du CD en mémoire",
+  "settings_pcefast_cdspeed": "Vitesse du CD",
+  "settings_pcefast_disable_softreset": "Désactiver la réinitialisation logicielle (Run + Select)",
+  "settings_pcefast_frameskip": "Saut d'Images",
+  "settings_pcefast_joypad_p1": "Manette du joueur 1",
+  "settings_pcefast_joypad_p2": "Manette du joueur 2",
+  "settings_pcefast_nospritelimit": "Pas de limite de sprites",
+  "settings_pcefast_ocmultiplier": "Overclock CPU",
+  "settings_pcefast_palette": "Palette de couleurs",
+  "settings_pcefast_section_cd": "Jeux sur CD",
+  "settings_pcefast_section_controllers": "Manettes",
+  "settings_pcefast_section_display": "Affichage",
+  "settings_pcefast_section_performance": "Performances",
+  "settings_pcefast_tab_cd": "CD",
+  "settings_pcefast_tab_input": "Contrôles",
+  "settings_pcefast_tab_video": "Vidéo",
+  "settings_pcefast_turbo_toggling": "Basculer le turbo"
+}

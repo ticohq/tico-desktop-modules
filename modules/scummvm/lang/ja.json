@@ -1,0 +1,15 @@
+{
+  "settings_scummvm_analog_response": "スティックの反応",
+  "settings_scummvm_cursor_accel": "カーソルの加速時間",
+  "settings_scummvm_cursor_speed": "カーソルの速度",
+  "settings_scummvm_deadzone": "スティックのデッドゾーン",
+  "settings_scummvm_fine_control": "微調整の速度",
+  "settings_scummvm_framerate": "フレームレートの上限",
+  "settings_scummvm_gui_aspect": "メニューのアスペクト比",
+  "settings_scummvm_gui_res": "メニューの解像度",
+  "settings_scummvm_hw_accel": "ハードウェアアクセラレーション",
+  "settings_scummvm_section_gamepad": "コントローラーをマウスとして使う",
+  "settings_scummvm_section_video": "映像",
+  "settings_scummvm_tab_cursor": "カーソル",
+  "settings_scummvm_tab_video": "映像"
+}

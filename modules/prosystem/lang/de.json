@@ -1,0 +1,10 @@
+{
+  "settings_prosystem_color_depth": "Farbtiefe",
+  "settings_prosystem_dual_stick": "Controller mit zwei Sticks (Robotron)",
+  "settings_prosystem_low_pass": "Audiofilter",
+  "settings_prosystem_low_pass_level": "Stärke des Audiofilters",
+  "settings_prosystem_section_audio": "Audio",
+  "settings_prosystem_section_input": "Eingabe",
+  "settings_prosystem_section_video": "Video",
+  "settings_prosystem_tab_general": "Allgemein"
+}

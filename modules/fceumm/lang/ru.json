@@ -1,0 +1,15 @@
+{
+  "settings_fceumm_hdpacks": "Наборы HD-текстур",
+  "settings_fceumm_overscan_v_top": "Обрезать оверскан сверху",
+  "settings_fceumm_overscan_v_bottom": "Обрезать оверскан снизу",
+  "settings_fceumm_overscan_h_left": "Обрезать оверскан слева",
+  "settings_fceumm_overscan_h_right": "Обрезать оверскан справа",
+  "settings_fceumm_removetrianglenoise": "Уменьшить щелчки треугольного канала",
+  "settings_fceumm_reducedmcpopping": "Уменьшить щелчки канала DMC",
+  "settings_fceumm_apu_fds": "Громкость канала (FDS)",
+  "settings_fceumm_apu_mmc5": "Громкость канала (MMC5)",
+  "settings_fceumm_apu_vrc6": "Громкость канала (VRC6)",
+  "settings_fceumm_apu_vrc7": "Громкость канала (VRC7)",
+  "settings_fceumm_apu_n163": "Громкость канала (N163)",
+  "settings_fceumm_apu_s5b": "Громкость канала (S5B)"
+}

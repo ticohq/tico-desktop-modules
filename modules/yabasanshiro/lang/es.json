@@ -1,0 +1,7 @@
+{
+  "settings_yabasanshiro_lr_auto_frameskip": "Salto de Cuadros Auto",
+  "settings_yabasanshiro_lr_force_hle_bios": "BIOS HLE (experimental, sin archivo de BIOS)",
+  "settings_yabasanshiro_lr_multitap_port1": "Adaptador 6Player en el puerto 1",
+  "settings_yabasanshiro_lr_multitap_port2": "Adaptador 6Player en el puerto 2",
+  "settings_yabasanshiro_lr_system_language": "Idioma del sistema"
+}

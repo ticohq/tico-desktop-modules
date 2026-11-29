@@ -1,0 +1,17 @@
+{
+  "settings_fuse_auto_load": "Загружать кассеты автоматически",
+  "settings_fuse_auto_machine": "Выбирать модель 128K для игр 128K",
+  "settings_fuse_ay_stereo": "Стереоразделение AY",
+  "settings_fuse_border": "Размер рамки",
+  "settings_fuse_fast_load": "Быстрая загрузка с кассеты",
+  "settings_fuse_keyboard_transparent": "Прозрачная экранная клавиатура",
+  "settings_fuse_load_sound": "Звук загрузки с кассеты",
+  "settings_fuse_machine": "Модель Spectrum",
+  "settings_fuse_section_audio": "Звук",
+  "settings_fuse_section_model": "Модель",
+  "settings_fuse_section_tape": "Кассеты",
+  "settings_fuse_section_video": "Видео",
+  "settings_fuse_speaker": "Тип динамика",
+  "settings_fuse_tab_av": "Видео и звук",
+  "settings_fuse_tab_system": "Система"
+}

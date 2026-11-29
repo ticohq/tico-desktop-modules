@@ -1,0 +1,22 @@
+{
+  "settings_puae_cd32pad": "CD32パッドのボタン",
+  "settings_puae_crop": "枠を切り取る",
+  "settings_puae_floppy_sound": "フロッピードライブの音",
+  "settings_puae_floppy_speed": "フロッピーの速度",
+  "settings_puae_joyport": "コントローラーの役割",
+  "settings_puae_load_fast_forward": "読み込みを早送りする",
+  "settings_puae_model": "Amigaのモデル",
+  "settings_puae_mouse_speed": "マウスの速度",
+  "settings_puae_resolution": "解像度",
+  "settings_puae_section_audio": "サウンド",
+  "settings_puae_section_input": "コントローラー",
+  "settings_puae_section_media": "ディスク",
+  "settings_puae_section_model": "モデル",
+  "settings_puae_section_video": "映像",
+  "settings_puae_tab_input": "操作",
+  "settings_puae_tab_system": "システム",
+  "settings_puae_tab_video": "映像",
+  "settings_puae_video_standard": "映像規格",
+  "settings_puae_vkbd_transparency": "仮想キーボードの透明度",
+  "settings_puae_whdload": "WHDLoad対応"
+}

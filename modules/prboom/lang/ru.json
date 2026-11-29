@@ -1,0 +1,14 @@
+{
+  "settings_prboom_complevel": "Уровень совместимости",
+  "settings_prboom_deadzone": "Мёртвая зона стика",
+  "settings_prboom_decals": "Следы пуль на стенах",
+  "settings_prboom_find_iwad": "Искать IWAD в родительских папках",
+  "settings_prboom_resolution": "Внутреннее разрешение",
+  "settings_prboom_rumble": "Вибрация",
+  "settings_prboom_section_controller": "Контроллер",
+  "settings_prboom_section_game": "Игра",
+  "settings_prboom_section_renderer": "Рендерер",
+  "settings_prboom_tab_game": "Игра",
+  "settings_prboom_tab_video": "Видео",
+  "settings_prboom_threads": "Многопоточный рендеринг"
+}

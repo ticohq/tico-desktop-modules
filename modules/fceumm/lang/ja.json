@@ -1,0 +1,15 @@
+{
+  "settings_fceumm_hdpacks": "HDテクスチャパック",
+  "settings_fceumm_overscan_v_top": "上側のオーバースキャンを切り取る",
+  "settings_fceumm_overscan_v_bottom": "下側のオーバースキャンを切り取る",
+  "settings_fceumm_overscan_h_left": "左側のオーバースキャンを切り取る",
+  "settings_fceumm_overscan_h_right": "右側のオーバースキャンを切り取る",
+  "settings_fceumm_removetrianglenoise": "三角波チャンネルのノイズを減らす",
+  "settings_fceumm_reducedmcpopping": "DMCチャンネルのノイズを減らす",
+  "settings_fceumm_apu_fds": "チャンネル音量（FDS）",
+  "settings_fceumm_apu_mmc5": "チャンネル音量（MMC5）",
+  "settings_fceumm_apu_vrc6": "チャンネル音量（VRC6）",
+  "settings_fceumm_apu_vrc7": "チャンネル音量（VRC7）",
+  "settings_fceumm_apu_n163": "チャンネル音量（N163）",
+  "settings_fceumm_apu_s5b": "チャンネル音量（S5B）"
+}

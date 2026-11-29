@@ -1,0 +1,15 @@
+{
+  "settings_fceumm_hdpacks": "Paquetes de texturas HD",
+  "settings_fceumm_overscan_v_top": "Recortar el sobrebarrido superior",
+  "settings_fceumm_overscan_v_bottom": "Recortar el sobrebarrido inferior",
+  "settings_fceumm_overscan_h_left": "Recortar el sobrebarrido izquierdo",
+  "settings_fceumm_overscan_h_right": "Recortar el sobrebarrido derecho",
+  "settings_fceumm_removetrianglenoise": "Reducir chasquidos del canal triangular",
+  "settings_fceumm_reducedmcpopping": "Reducir chasquidos del canal DMC",
+  "settings_fceumm_apu_fds": "Volumen del canal (FDS)",
+  "settings_fceumm_apu_mmc5": "Volumen del canal (MMC5)",
+  "settings_fceumm_apu_vrc6": "Volumen del canal (VRC6)",
+  "settings_fceumm_apu_vrc7": "Volumen del canal (VRC7)",
+  "settings_fceumm_apu_n163": "Volumen del canal (N163)",
+  "settings_fceumm_apu_s5b": "Volumen del canal (S5B)"
+}

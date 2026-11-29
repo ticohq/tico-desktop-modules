@@ -1,0 +1,14 @@
+{
+  "settings_prboom_complevel": "Kompatibilitätsstufe",
+  "settings_prboom_deadzone": "Stick-Totzone",
+  "settings_prboom_decals": "Einschusslöcher an Wänden",
+  "settings_prboom_find_iwad": "IWAD in übergeordneten Ordnern suchen",
+  "settings_prboom_resolution": "Interne Auflösung",
+  "settings_prboom_rumble": "Vibration",
+  "settings_prboom_section_controller": "Controller",
+  "settings_prboom_section_game": "Spiel",
+  "settings_prboom_section_renderer": "Renderer",
+  "settings_prboom_tab_game": "Spiel",
+  "settings_prboom_tab_video": "Video",
+  "settings_prboom_threads": "Multithread-Rendering"
+}

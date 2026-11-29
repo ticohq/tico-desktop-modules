@@ -1,0 +1,15 @@
+{
+  "settings_scummvm_analog_response": "Отклик стика",
+  "settings_scummvm_cursor_accel": "Время ускорения курсора",
+  "settings_scummvm_cursor_speed": "Скорость курсора",
+  "settings_scummvm_deadzone": "Мёртвая зона стика",
+  "settings_scummvm_fine_control": "Скорость точного управления",
+  "settings_scummvm_framerate": "Ограничение кадров",
+  "settings_scummvm_gui_aspect": "Соотношение сторон меню",
+  "settings_scummvm_gui_res": "Разрешение меню",
+  "settings_scummvm_hw_accel": "Аппаратное ускорение",
+  "settings_scummvm_section_gamepad": "Контроллер как мышь",
+  "settings_scummvm_section_video": "Видео",
+  "settings_scummvm_tab_cursor": "Курсор",
+  "settings_scummvm_tab_video": "Видео"
+}

@@ -1,0 +1,22 @@
+{
+  "settings_puae_cd32pad": "Boutons de la manette CD32",
+  "settings_puae_crop": "Rogner les bordures",
+  "settings_puae_floppy_sound": "Son du lecteur de disquettes",
+  "settings_puae_floppy_speed": "Vitesse de la disquette",
+  "settings_puae_joyport": "La manette agit comme",
+  "settings_puae_load_fast_forward": "Accélérer le chargement",
+  "settings_puae_model": "Modèle d'Amiga",
+  "settings_puae_mouse_speed": "Vitesse de la souris",
+  "settings_puae_resolution": "Résolution",
+  "settings_puae_section_audio": "Son",
+  "settings_puae_section_input": "Manette",
+  "settings_puae_section_media": "Disques",
+  "settings_puae_section_model": "Modèle",
+  "settings_puae_section_video": "Vidéo",
+  "settings_puae_tab_input": "Commandes",
+  "settings_puae_tab_system": "Système",
+  "settings_puae_tab_video": "Vidéo",
+  "settings_puae_video_standard": "Norme vidéo",
+  "settings_puae_vkbd_transparency": "Transparence du clavier virtuel",
+  "settings_puae_whdload": "Prise en charge de WHDLoad"
+}

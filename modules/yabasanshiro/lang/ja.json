@@ -1,0 +1,7 @@
+{
+  "settings_yabasanshiro_lr_auto_frameskip": "自動フレームスキップ",
+  "settings_yabasanshiro_lr_force_hle_bios": "HLE BIOS（実験的、BIOSファイル不要）",
+  "settings_yabasanshiro_lr_multitap_port1": "ポート1に6Playerアダプター",
+  "settings_yabasanshiro_lr_multitap_port2": "ポート2に6Playerアダプター",
+  "settings_yabasanshiro_lr_system_language": "本体の言語"
+}

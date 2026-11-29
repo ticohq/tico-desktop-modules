@@ -1,0 +1,22 @@
+{
+  "settings_vita3k_anisotropic": "各向异性过滤",
+  "settings_vita3k_async_pipeline": "异步编译管线（Vulkan）",
+  "settings_vita3k_confirm_button": "确认键",
+  "settings_vita3k_cpu_opt": "CPU 优化",
+  "settings_vita3k_disable_surface_sync": "禁用表面同步",
+  "settings_vita3k_fps_hack": "FPS 破解（30 变 60）",
+  "settings_vita3k_high_accuracy": "高精度渲染（Vulkan）",
+  "settings_vita3k_language": "系统语言",
+  "settings_vita3k_ngs": "NGS 音频引擎",
+  "settings_vita3k_pkg_mode": "游戏运行方式",
+  "settings_vita3k_psn_signed_in": "已登录 PSN",
+  "settings_vita3k_pstv_mode": "PS TV 模式",
+  "settings_vita3k_renderer": "渲染器",
+  "settings_vita3k_resolution": "内部分辨率",
+  "settings_vita3k_section_console": "主机",
+  "settings_vita3k_section_games": "游戏",
+  "settings_vita3k_section_performance": "性能",
+  "settings_vita3k_section_renderer": "渲染器",
+  "settings_vita3k_tab_system": "系统",
+  "settings_vita3k_tab_video": "视频"
+}
