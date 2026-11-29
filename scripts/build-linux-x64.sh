@@ -167,8 +167,10 @@ def apply_settings_patch(path, patch, cid, warn_missing=True):
     reads. "options" maps an option key to fields to set on that option (a null
     value removes the field), for example a new key, choices or default.
     "insert" maps an option key to new options placed right after it, in the
-    same section. "remove_tabs" lists tabs dropped whole, by their name. A
-    section or tab left without options is dropped.
+    same section. "remove_tabs" lists tabs dropped whole, by their name,
+    "rename_tabs" gives tabs another name (a lang/ key), and "merge_tabs" moves
+    a tab's sections to the end of another tab. A section or tab left without
+    options is dropped.
     warn_missing=False is for the patch every module gets, whose keys are in
     only some of them.
     """
@@ -177,6 +179,8 @@ def apply_settings_patch(path, patch, cid, warn_missing=True):
     edits = patch.get("options", {})
     inserts = patch.get("insert", {})
     remove_tabs = set(patch.get("remove_tabs", []))
+    rename_tabs = patch.get("rename_tabs", {})
+    merge_tabs = patch.get("merge_tabs", {})
     seen = set()
     tabs = []
     for tab in settings.get("tabs", []):
@@ -204,8 +208,19 @@ def apply_settings_patch(path, patch, cid, warn_missing=True):
         tab["sections"] = sections
         if sections:
             tabs.append(tab)
+    by_name = {tab.get("name"): tab for tab in tabs}
+    for name, into in merge_tabs.items():
+        if name in by_name and into in by_name:
+            seen.add(name)
+            by_name[into]["sections"] += by_name[name]["sections"]
+            tabs.remove(by_name[name])
+    for tab in tabs:
+        if tab.get("name") in rename_tabs:
+            seen.add(tab["name"])
+            tab["name"] = rename_tabs[tab["name"]]
     settings["tabs"] = tabs
-    missing = (remove | set(edits) | set(inserts) | remove_tabs) - seen
+    missing = (remove | set(edits) | set(inserts) | remove_tabs
+               | set(rename_tabs) | set(merge_tabs)) - seen
     for key in sorted(missing if warn_missing else ()):
         print(f"[{cid}] WARNING: settings_patch key not in settings.json: {key}", flush=True)
     kept = {o.get("key") for t in tabs for s in t["sections"] for o in s["options"]}
@@ -215,6 +230,85 @@ def apply_settings_patch(path, patch, cid, warn_missing=True):
                 parent = o.get("depends_on", {}).get("key")
                 if parent and parent not in kept:
                     print(f"[{cid}] WARNING: {o.get('key')} depends on removed option {parent}", flush=True)
+    path.write_text(json.dumps(settings, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+LANGS = ("en", "pt", "es", "ja", "fr", "zh", "de", "ru")
+
+def load_value_texts(lang_dir):
+    """This repo's translations of option values: {English label: {lang: text}}."""
+    texts = {}
+    for lang in LANGS[1:]:
+        for label, text in json.loads((lang_dir / f"{lang}.json").read_text(encoding="utf-8")).items():
+            texts.setdefault(label, {})[lang] = text
+    return texts
+
+def finish_settings(stage_dir, path, value_texts, cid):
+    """Fit what is left of the template's settings and strings to the desktop tico.
+
+    - "restart" (the Switch modules' name for it) becomes "needs_restart", which
+      the desktop tico reads to say that a change applies on the next launch.
+    - "mapping" and choice lists that no option uses are dropped.
+    - Option values get translations: the desktop tico looks a choice's label up
+      as a lang/ key, and the modules carry plain English there. A label listed
+      in this repo's lang/ gets a key and those texts. A template's own
+      settings_<core>_value_<label> strings are used for the others.
+    - lang/ keeps only the strings the settings use.
+    """
+    settings = json.loads(strip_jsonc(path.read_text(encoding="utf-8")))
+    options = [o for t in settings.get("tabs", []) for s in t.get("sections", []) for o in s.get("options", [])]
+    for option in options:
+        if "restart" in option:
+            option.setdefault("needs_restart", option["restart"])
+            del option["restart"]
+    settings.pop("mapping", None)
+    sets = settings.get("choice_sets", {})
+    for name in set(sets) - {o.get("choices_ref") for o in options}:
+        del sets[name]
+    if not sets:
+        settings.pop("choice_sets", None)
+
+    lang_dir = stage_dir / "lang"
+    langs = {}
+    for lang in LANGS:
+        src = lang_dir / f"{lang}.json"
+        langs[lang] = json.loads(src.read_text(encoding="utf-8")) if src.is_file() else {}
+    template_keys = {k for texts in langs.values() for k in texts if "_value_" in k}
+    prefixes = sorted({k.split("_value_")[0] for k in template_keys})
+    choices = [c for o in options for c in o.get("choices", [])] + [c for cs in sets.values() for c in cs]
+    for choice in choices:
+        label = choice.get("label", "")
+        if not re.search(r"[A-Za-z]{2}", label) or label in langs["en"]:
+            continue
+        slug = re.sub(r"[^a-z0-9]+", "_", label.lower()).strip("_")
+        if label in value_texts:
+            key = f"settings_value_{slug}"
+            texts = value_texts[label]
+        else:
+            key = next((f"{p}_value_{slug}" for p in prefixes if f"{p}_value_{slug}" in template_keys), "")
+            # Some templates "translate" a name to its own lower case.
+            texts = {l: langs[l][key] for l in LANGS[1:]
+                     if key in langs[l] and langs[l][key].lower() != label.lower()}
+        # One key is one text: a label that another one already took the key of
+        # ("10" and "10%") stays as it is.
+        if not texts or langs["en"].get(key, label).lower() != label.lower():
+            continue
+        langs["en"].setdefault(key, label)
+        for lang in LANGS[1:]:
+            langs[lang][key] = texts.get(lang, label)
+        choice["label"] = key
+
+    used = {c.get("label") for c in choices} | {o.get("label") for o in options}
+    for tab in settings.get("tabs", []):
+        used.add(tab.get("name"))
+        used |= {section.get("title") for section in tab.get("sections", [])}
+    for lang in LANGS:
+        kept = {k: v for k, v in langs[lang].items() if k in used}
+        out = lang_dir / f"{lang}.json"
+        if kept:
+            lang_dir.mkdir(exist_ok=True)
+            out.write_text(json.dumps(kept, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        elif out.is_file():
+            out.unlink()
     path.write_text(json.dumps(settings, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 SYSTEM_STAMP = ".tico-system-files"
@@ -281,6 +375,7 @@ def add_system_files(stage_dir, spec, work, cid):
 
 cfg = json.loads(pathlib.Path(sys.argv[1]).read_text())
 root = pathlib.Path(sys.argv[1]).resolve().parent
+value_texts = load_value_texts(root / "lang")
 work = pathlib.Path(sys.argv[2])
 jobs = str(os.cpu_count() or 4)
 
@@ -409,6 +504,11 @@ for core in cfg["cores"]:
     shutil.copytree(src_template, stage_dir)
     for nro in stage_dir.glob("*.nro"):
         nro.unlink()
+    for name in core.get("remove_files", []):
+        if (stage_dir / name).is_dir():
+            shutil.rmtree(stage_dir / name)
+        else:
+            (stage_dir / name).unlink()
     if core.get("overlay_dir"):
         apply_overlay(stage_dir, root / core["overlay_dir"])
     shutil.copy2(so_dst, stage_dir / so_name)
@@ -416,21 +516,26 @@ for core in cfg["cores"]:
 
     mod_path = stage_dir / "module.json"
     mod = json.loads(strip_jsonc(mod_path.read_text(encoding="utf-8")))
+    apply_overrides(mod, cfg.get("module_overrides", {}))
     apply_overrides(mod, core.get("module_overrides", {}))
+    # The settings file sits beside module.json: use its file name, whatever
+    # path the template's "settings" holds.
+    settings_name = pathlib.PurePosixPath(mod.get("settings") or "settings.json").name
+    settings_path = stage_dir / settings_name
+    if settings_path.is_file():
+        mod["settings"] = settings_name
     for system in mod.get("systems", []):
         apply_overrides(system, core.get("system_overrides", {}).get(system.get("slug", ""), {}))
     mod["version"] = version
     mod["is_libretro"] = True
     mod.setdefault("executables", {})["linux-x64"] = so_name
     mod_path.write_text(json.dumps(mod, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    # The settings file sits beside module.json: use its file name, whatever
-    # path the template's "settings" holds.
-    settings_name = pathlib.PurePosixPath(mod.get("settings") or "settings.json").name
-    settings_path = stage_dir / settings_name
     if cfg.get("settings_patch") and settings_path.is_file():
         apply_settings_patch(settings_path, cfg["settings_patch"], cid, warn_missing=False)
     if core.get("settings_patch"):
         apply_settings_patch(settings_path, core["settings_patch"], cid)
+    if settings_path.is_file():
+        finish_settings(stage_dir, settings_path, value_texts, cid)
     system_files = None
     if core.get("system_files"):
         system_files = add_system_files(stage_dir, core["system_files"], work, cid)

@@ -71,7 +71,11 @@ console as its template (`switch_repo`) and adds, in `cores.json`:
 - `overlay_dir` — files in this repository copied over the template, for example
   a `settings.json` written for the core's own options. Files in `lang/` are
   merged key by key into the template's.
-- `module_overrides` — keys set in `module.json` (`null` removes a key).
+- `remove_files` — files or folders of the template left out, for example
+  another core's art.
+- `module_overrides` — keys set in `module.json` (`null` removes a key). The one
+  at the top of `cores.json` applies to every module and drops the Switch's
+  launch fields.
 - `system_overrides` — keys set on one console of `module.json`, by its slug.
 
 ## Modules Written Here (No Switch Module)
@@ -82,6 +86,10 @@ its entry in `cores.json` names it with `module_dir` and gives the module's own
 `version` instead of `switch_repo`. The build adds `version`, `is_libretro` and
 `executables` to `module.json` as it does for templates. These modules carry no
 console art or game lists yet.
+
+`lang/` has one file for each of tico's languages (`en`, `pt`, `es`, `ja`, `fr`,
+`zh`, `de`, `ru`). tico loads every module's strings into one table and keeps the
+first text of a key, so each key starts with the module's own name.
 
 ## Cores That Need a Newer Linux Than the Build Runner
 
@@ -107,14 +115,35 @@ values. `settings_patch` in `cores.json` fixes that on `linux-x64`:
 - `insert` — new options placed right after an option of the template, by its
   key, in the same section. Their labels go in the core's `overlay_dir` `lang/`.
 - `remove_tabs` — tabs of the template dropped whole, by their `name`.
+- `rename_tabs` — another `name` (a `lang/` key) for a tab. tico's in-game menu
+  already has a Display tab, so the templates' Display tab, left with the
+  fast-forward options, is named after them.
+- `merge_tabs` — a tab whose sections move to the end of another tab.
 
 A `settings_patch` at the top of `cores.json` applies to every module before the
 core's own. It removes the Switch display options (screen mode and size, the
 on-screen counters, integer scale, frame generation).
 
+After the patches, the build also:
+
+- turns `restart` into `needs_restart`, the name tico reads;
+- drops `mapping` and the choice lists that no option uses;
+- gives the options' values their translations (see below);
+- keeps in `lang/` only the strings that the settings use.
+
 The build warns when a listed key is no longer in the template, or when an
 option depends on a removed one. Keys of the top-level patch that a module does
 not have are skipped silently.
+
+## Translations of Option Values
+
+tico looks the label of each choice up as a `lang/` key. The modules carry plain
+English there ("Off", "Automatic"), so `lang/*.json` at the root of this
+repository holds the translations of those labels, by the English label, for
+every module. The build gives a label found there a key
+(`settings_value_<label>`) and adds its texts to the module. For other labels it
+uses the template's own `settings_<core>_value_<label>` strings. Names ("Vulkan",
+"PAL") and numbers stay as they are.
 
 ## Data Files a Core Reads From Its System Folder
 
