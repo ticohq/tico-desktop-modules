@@ -354,7 +354,10 @@
       "source": "buildbot",
       "buildbot_name": "dolphin_libretro",
       "switch_repo": "ticohq/tico-dolphin",
-      "revision": 1,
+      "module_overrides": {
+        "reuse_core": false
+      },
+      "revision": 2,
       "system_overrides": {
         "gc": {
           "menu": null
